@@ -1,5 +1,5 @@
 # KassaKompas testsiteback-up
 
-Broncommit 9060b00c432f6e93ff2daa5485f064bd22e3f02d.
+Broncommit f4b444fbf22f7021111dd1d70176d748339d71a1.
 
-Updates, rebuilds en support naast de dagprijs op Prijzen.
+Dagprijs en toelichting beginnen op dezelfde tekstlijn.
