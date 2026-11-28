@@ -1,5 +1,5 @@
 # KassaKompas testsiteback-up
 
-Broncommit f4b444fbf22f7021111dd1d70176d748339d71a1.
+Broncommit ef3fc67d424956bff428b0f867e84acf1b6f998e.
 
-Dagprijs en toelichting beginnen op dezelfde tekstlijn.
+Compacte blackboxvermelding en grotere DISH-foto in de Shop.
