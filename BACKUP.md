@@ -1,5 +1,5 @@
 # KassaKompas testsiteback-up
 
-Broncommit ee24b7a7ddb6cb0d24352afa6a0412b9708a5f0f.
+Broncommit 179b2a0cb54db15434569f5435341e5a8169f08c.
 
-Drie cijfers op de homepage in drie talen.
+Retailmontage boven het sectoroverzicht op de drie Retail-pagina’s.
