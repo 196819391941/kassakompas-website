@@ -278,28 +278,28 @@
   },
   {
     "id": "los-touchscreen",
-    "name": "All-in-one touchscreenkassa",
+    "name": "DISH-instapkassa",
     "category": "Touchscreens",
-    "image": "/shop/assets/all-in-one-dc3180pos.jpg",
-    "summary": "Een compacte kassa met touchscreen, ingebouwde bonprinter en klantendisplay. Alles netjes in één toestel.",
+    "image": "/assets/prijzen/dish-instapkassa.webp",
+    "summary": "Compacte 10-inch touchscreenkassa met ingebouwde bonprinter en klantendisplay.",
     "features": [
-      "Touchscreen met onze KassaKompas-schermindeling afgebeeld",
-      "Bonprinter ingebouwd in de behuizing",
-      "Klantendisplay inbegrepen",
-      "Hardwareprijs; softwarelicentie afzonderlijk"
+      "10-inch touchscreen",
+      "Ingebouwde bonprinter",
+      "Ingebouwd klantendisplay",
+      "Hardware eenmalig aangekocht, kassalicentie gehuurd"
     ],
     "variants": [
       {
-        "id": "koop",
-        "label": "Aankoop all-in-one toestel",
-        "once": 87900,
-        "month": 0,
+        "id": "dish-hardware-huur",
+        "label": "Hardware met huurlicentie",
+        "once": 108500,
+        "month": 4500,
         "year": 0,
-        "notes": "Touchscreen, ingebouwde bonprinter en klantendisplay. Softwarelicentie afzonderlijk."
+        "notes": "De blackboxverzekering staat los van deze prijs en kost € 13,00 per maand bij de horecamodule."
       }
     ],
     "badge": "",
-    "note": "Oorspronkelijk hardwarebeeld van het all-in-one toestel uit de bijlage, met onze eigen schermindeling. Het scherm toont onze eigen KassaKompas-layout; een softwarelicentie is niet in de hardwareprijs inbegrepen. Exacte uitvoering en compatibiliteit worden vooraf bevestigd."
+    "note": "De blackboxverzekering staat los van deze prijs en kost € 13,00 per maand bij de horecamodule."
   },
   {
     "id": "epson-bonprinter",
