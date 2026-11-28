@@ -1,5 +1,5 @@
 # KassaKompas testsiteback-up
 
-Broncommit 4473ee4550ca4aae94f64c4045548f607908dcc3.
+Broncommit 7b4ec297fe54d5fe5e50417672035ff3d5548016.
 
-Gsm-uitlijning DISH-instapkassa en Epson-bonprinter.
+Label voor huur kassalicentie naast de DISH-dagprijs.
