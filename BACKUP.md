@@ -1,5 +1,5 @@
 # KassaKompas testsiteback-up
 
-Broncommit 45221e2f199104b7f7e68818552056cb61598592.
+Broncommit 56bf47cfb2ababbaf8fbf81025b3a4388a835a64.
 
-Desktopmaat voor de Horecavideo in drie talen.
+Dynamische tellers op de homepage in drie talen.
