@@ -1,5 +1,5 @@
 # KassaKompas testsiteback-up
 
-Broncommit 21e2ef084bf07756e0fa4efd75946a8c3340ba96.
+Broncommit ea60e8e8de6a48102ee034ff26eb28a8dcdc88e4.
 
-Retailmontage met bakkerijscène en aangepaste weergavemaat.
+Retailmontage zonder tafelplan.
