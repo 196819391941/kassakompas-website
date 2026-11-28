@@ -1,5 +1,5 @@
 # KassaKompas testsiteback-up
 
-Broncommit ea60e8e8de6a48102ee034ff26eb28a8dcdc88e4.
+Broncommit 070840dbacc8f6d7585115c25277afe21f6e73e5.
 
-Retailmontage zonder tafelplan.
+Retailvideo zonder keukenschermen.
