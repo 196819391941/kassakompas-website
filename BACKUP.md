@@ -1,5 +1,5 @@
 # KassaKompas testsiteback-up
 
-Broncommit 56bf47cfb2ababbaf8fbf81025b3a4388a835a64.
+Broncommit df4f08446fe5b95b27c76de1681ce4e777f3d93b.
 
-Dynamische tellers op de homepage in drie talen.
+Homepage-teller met label tevreden klanten in drie talen.
