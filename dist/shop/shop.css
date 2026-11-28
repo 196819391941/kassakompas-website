@@ -280,13 +280,20 @@
 /* The two shop hero products face inward. Only the hero DISH image is mirrored. */
 .hero-product-pair{
   display:grid;
-  grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  grid-template-rows:auto auto;
   align-items:stretch;
   gap:clamp(8px,2vw,24px);
   min-width:0;
 }
-.hero-product-pair .hero-price{align-self:stretch;width:100%;margin: auto 0 0;padding:12px}
-.hero-product-pair .hero-product{padding-bottom:0;justify-content:flex-start}
+.hero-product-pair .hero-price{
+  align-self:stretch;width:100%;margin:0;padding:12px;
+  align-content:start;
+}
+.hero-product-pair .hero-product{
+  display:grid;grid-template-rows:subgrid;grid-row:span 2;
+  align-items:start;padding-bottom:0;
+}
 .hero-product-pair .hero-product-dish>img{
   width:100%;height:auto;aspect-ratio:750/610;object-fit:contain;
   transform:scaleX(-1);
@@ -294,7 +301,10 @@
 .hero-product-pair .hero-product .bundle-accessories{max-width:100%}
 .hero-product-pair .hero-product .bundle-accessories img{max-height:clamp(24px,4.5vw,52px)}
 @media(min-width:761px){
-  .shop-hero .hero-grid{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr)}
+  .shop-hero .hero-grid{grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);gap:clamp(18px,2.5vw,36px)}
+}
+@media(min-width:1101px){
+  .shop-hero .hero-grid{width:min(1320px,calc(100% - 48px))}
 }
 @media(max-width:760px){
   .shop-hero .hero-grid{grid-template-columns:minmax(0,1fr)}

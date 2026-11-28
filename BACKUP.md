@@ -1,5 +1,5 @@
 # KassaKompas testsiteback-up
 
-Broncommit a0248bf2b018c6b9c20d69b2e45f3bf5f96e40e7.
+Broncommit a4ce98680c51459bf9d5e2bbf9c4b10c2d98407f.
 
-Installatie en opleiding vermeld op de DISH-detailpagina in drie talen.
+Grotere kassafoto’s en gelijke prijsblokken bovenaan de Shop.
