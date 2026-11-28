@@ -1,5 +1,5 @@
 # KassaKompas testsiteback-up
 
-Broncommit 6b8f08366dcf489458f94bc55f66cfe9ca0046f5.
+Broncommit 1cebdbbe97e17f9881228b32dd1392458d57ffed.
 
-DISH-instapkassa in de Shop en licentiedagprijs op Prijzen.
+Korte tekst in het witte blok bij de DISH-instapkassa.
