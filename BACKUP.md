@@ -1,5 +1,5 @@
 # KassaKompas testsiteback-up
 
-Broncommit 8bea54eac7b7a8ded795a3d78feb775da7f1f61b.
+Broncommit 7d51b87eb91a142689e6f3a94862457c2de5c528.
 
-Doorlopende Retailmontage met frituurfragment, zonder audiospoor of Hendrickx-eindkaart.
+Retailmontage gevolgd door een stil frituurfragment in 1920 × 1080.
