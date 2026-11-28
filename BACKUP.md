@@ -1,5 +1,5 @@
 # KassaKompas testsiteback-up
 
-Broncommit 7e1d0e9b05637c60f15d3a129efd38b1f999397c.
+Broncommit 82677aa45a36a6a4c0460084ffae08c2c1e77d5b.
 
-DISH-instapkassa met hardwareaankoop en licentiehuur op de Prijzen-pagina.
+DISH-schermmaat en uitlijning op de Prijzen-pagina.
