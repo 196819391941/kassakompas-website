@@ -1,5 +1,5 @@
 # KassaKompas testsiteback-up
 
-Broncommit 8bbf77bffbfda7cca96094d77b7a8f9323441079.
+Broncommit 82c71836b283be1262dc356f51ab627cad856521.
 
-HAPOS-afbeeldingen uitgelijnd in de huur- en aankoopkolom.
+iPad-afbeelding bij de prijskiezer in drie talen.
