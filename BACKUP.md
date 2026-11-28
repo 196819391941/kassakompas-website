@@ -1,5 +1,5 @@
 # KassaKompas testsiteback-up
 
-Broncommit 94428c718895d25ecdbf8860a77aa66b2fbf9384.
+Broncommit cdae4cd812706a0359ed2dfd5eaa9b7cf0ed473d.
 
-iPad in originele verhoudingen en eenmalige aankoopprijs van € 2.195 in drie talen.
+Oorspronkelijk compact prijsvak hersteld. Eenmalige aankoop blijft € 2.195 excl. btw.
