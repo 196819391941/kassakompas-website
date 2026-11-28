@@ -1,5 +1,5 @@
 # KassaKompas testsiteback-up
 
-Broncommit 7b4ec297fe54d5fe5e50417672035ff3d5548016.
+Broncommit 964bffd8eb7803a869e75130db096872f13a4e8a.
 
-Label voor huur kassalicentie naast de DISH-dagprijs.
+HAPOS en gespiegelde DISH-instapkassa naast elkaar bovenaan de Shop.
