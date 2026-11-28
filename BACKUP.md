@@ -1,5 +1,5 @@
 # KassaKompas testsiteback-up
 
-Broncommit ef3fc67d424956bff428b0f867e84acf1b6f998e.
+Broncommit 4473ee4550ca4aae94f64c4045548f607908dcc3.
 
-Compacte blackboxvermelding en grotere DISH-foto in de Shop.
+Gsm-uitlijning DISH-instapkassa en Epson-bonprinter.

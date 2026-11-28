@@ -268,3 +268,11 @@
 .card-price .dish-daily,.dish-licence .dish-daily{color:#005bd7;font-weight:800;white-space:nowrap}
 .card-price .dish-daily{font-size:15px}
 .product-grid .product-image>.dish-shop-device{max-width:218px}
+
+@media (350px < width <= 560px){
+  .product-grid > .product-card[data-name="dish-instapkassa"]:nth-child(odd of .product-card:not([hidden])):has(+ .product-card[data-name="epson-bonprinter"]:not([hidden])) > .product-image > .dish-shop-device{
+    align-self:flex-start;
+    height:112px;
+    margin:0;
+  }
+}
