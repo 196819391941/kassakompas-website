@@ -1,5 +1,5 @@
 # KassaKompas testsiteback-up
 
-Broncommit 1cebdbbe97e17f9881228b32dd1392458d57ffed.
+Broncommit 9060b00c432f6e93ff2daa5485f064bd22e3f02d.
 
-Korte tekst in het witte blok bij de DISH-instapkassa.
+Updates, rebuilds en support naast de dagprijs op Prijzen.
