@@ -1,5 +1,5 @@
 # KassaKompas testsiteback-up
 
-Broncommit 070840dbacc8f6d7585115c25277afe21f6e73e5.
+Broncommit e8bf65f65776433cd0e432d0fcd3b1293d1abacd.
 
-Retailvideo zonder keukenschermen.
+Retailvideo zonder de opname met gekleurde keukenbonnen.
