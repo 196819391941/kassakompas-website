@@ -1,5 +1,5 @@
 # KassaKompas testsiteback-up
 
-Broncommit 7d51b87eb91a142689e6f3a94862457c2de5c528.
+Broncommit 8bbf77bffbfda7cca96094d77b7a8f9323441079.
 
-Retailmontage gevolgd door een stil frituurfragment in 1920 × 1080.
+HAPOS-afbeeldingen uitgelijnd in de huur- en aankoopkolom.
