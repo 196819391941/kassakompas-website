@@ -1,5 +1,13 @@
 {
   "fr": {
+    "Bespreek de instapkassa →": "Parlons de la caisse d’entrée de gamme →",
+    "+ Ingebouwde Klantendisplay": "+ Afficheur client intégré",
+    "+ Ingebouwde Bonprinter": "+ Imprimante de tickets intégrée",
+    "Huur Kassalicentie": "Location de la licence de caisse",
+    "Met rebuilds, updates en support 7/7.": "Rebuilds, mises à jour et assistance 7 j/7 inclus.",
+    "Huur kassalicentie: € 45 per maand excl. btw.": "Location de la licence de caisse : 45 € par mois HTVA.",
+    "Koop de hardware en huur de kassalicentie.": "Achetez le matériel et louez la licence de caisse.",
+    "DISH-instapkassa": "Caisse d’entrée de gamme DISH",
     "Frituur in beeld": "Une friterie en images",
     "Retail in beeld": "Le commerce en images",
     "Support bereikbaar": "Assistance disponible",
@@ -2294,6 +2302,14 @@
     "Bevestig je keuze": "Confirmez votre choix"
   },
   "en": {
+    "Bespreek de instapkassa →": "Discuss the entry-level till →",
+    "+ Ingebouwde Klantendisplay": "+ Built-in customer display",
+    "+ Ingebouwde Bonprinter": "+ Built-in receipt printer",
+    "Huur Kassalicentie": "POS licence rental",
+    "Met rebuilds, updates en support 7/7.": "Includes rebuilds, updates and support 7 days a week.",
+    "Huur kassalicentie: € 45 per maand excl. btw.": "POS licence rental: €45 per month excluding VAT.",
+    "Koop de hardware en huur de kassalicentie.": "Buy the hardware and rent the POS licence.",
+    "DISH-instapkassa": "DISH entry-level till",
     "Frituur in beeld": "A chip shop in action",
     "Retail in beeld": "Retail in action",
     "Support bereikbaar": "Support available",

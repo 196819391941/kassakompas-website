@@ -1,5 +1,5 @@
 # KassaKompas testsiteback-up
 
-Broncommit cdae4cd812706a0359ed2dfd5eaa9b7cf0ed473d.
+Broncommit 7e1d0e9b05637c60f15d3a129efd38b1f999397c.
 
-Oorspronkelijk compact prijsvak hersteld. Eenmalige aankoop blijft € 2.195 excl. btw.
+DISH-instapkassa met hardwareaankoop en licentiehuur op de Prijzen-pagina.
