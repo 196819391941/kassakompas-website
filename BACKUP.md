@@ -1,5 +1,5 @@
 # KassaKompas testsiteback-up
 
-Broncommit 179b2a0cb54db15434569f5435341e5a8169f08c.
+Broncommit 21e2ef084bf07756e0fa4efd75946a8c3340ba96.
 
-Retailmontage boven het sectoroverzicht op de drie Retail-pagina’s.
+Retailmontage met bakkerijscène en aangepaste weergavemaat.
