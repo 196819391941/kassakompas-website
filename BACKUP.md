@@ -1,5 +1,5 @@
 # KassaKompas testsiteback-up
 
-Broncommit 82c71836b283be1262dc356f51ab627cad856521.
+Broncommit 94428c718895d25ecdbf8860a77aa66b2fbf9384.
 
-iPad-afbeelding bij de prijskiezer in drie talen.
+iPad in originele verhoudingen en eenmalige aankoopprijs van € 2.195 in drie talen.

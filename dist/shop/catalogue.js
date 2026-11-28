@@ -15,7 +15,7 @@ export const products = [
       {
         "id": "retail",
         "label": "Retail",
-        "once": 249500,
+        "once": 219500,
         "month": 0,
         "year": 0,
         "notes": ""
@@ -23,7 +23,7 @@ export const products = [
       {
         "id": "horeca",
         "label": "Horeca — inclusief blackbox",
-        "once": 249500,
+        "once": 219500,
         "month": 1000,
         "year": 0,
         "notes": "FDM 2.0-blackbox inbegrepen bij horeca. Lifetime garantie / blackboxverzekering: €10 per maand. Support 24/7 in regie."
@@ -455,7 +455,7 @@ export const products = [
       }
     ],
     "badge": "",
-    "note": "Illustratieve foto bij onze installatieservice. Afspraak, locatie en scope worden vooraf bevestigd. Bij de complete HAPOS-kassa van €2.495 zijn installatie en instructie al inbegrepen."
+    "note": "Illustratieve foto bij onze installatieservice. Afspraak, locatie en scope worden vooraf bevestigd. Bij de complete HAPOS-kassa van €2.195 zijn installatie en instructie al inbegrepen."
   },
   {
     "id": "labelprinter",
