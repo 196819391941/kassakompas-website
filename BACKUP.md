@@ -1,5 +1,5 @@
 # KassaKompas testsiteback-up
 
-Broncommit 931aa4270fc2ed69fd1be8d02ee054fbf5716fe1.
+Broncommit 7c991ec0d01b6b392afc8a789f1d9bdf0dc05d11.
 
-Horecavideo met groter videoblok op smalle schermen en openingsbeeld op volledige resolutie.
+Doorlopende, stille Horecavideo op 1200 × 1600 in drie talen.
