@@ -1,5 +1,5 @@
 # KassaKompas testsiteback-up
 
-Broncommit 8e07ab1a8661a5d3ce81ff76cbd1a1b4bf49dada.
+Broncommit 1845c593c54c6b8b516634ca12a78faacc04294b.
 
-Richtprijsknop verschijnt later en geleidelijk.
+Richtprijsknop vervaagt rustig naar zichtbaar en blijft daarna staan.
