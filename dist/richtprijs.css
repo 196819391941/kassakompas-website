@@ -57,3 +57,5 @@
 .estimate-dialog .estimate-gks p { margin: 0 0 .55rem; }
 .estimate-dialog .estimate-gks time { font-weight: 750; }
 .estimate-dialog .estimate-gks a { color: #145d8c; text-decoration: underline; }
+
+.estimate-trigger-sector { margin-inline-end: .7rem; vertical-align: middle; }

@@ -94,10 +94,29 @@ const sectorGrids = {
   'horeca.html': '.categories:has(> .sector-control)',
   'retail.html': '.sectors:has(> .sector)',
 };
-const anchor = sectorIndex === 0
-  ? [...document.querySelectorAll('h2')].find(heading => heading.textContent.replace(/\s+/g, ' ').trim().startsWith(homeHeading))
-  : document.querySelector(sectorGrids[page]);
-
+// Indices follow the options on the corresponding sector overview.
+const sectorDefaults = {
+  'horeca/restaurants/index.html': 0,
+  'horeca/fastfood/index.html': 1,
+  'horeca/koffiebars/index.html': 2,
+  'horeca/bars-clubs/index.html': 3,
+  'horeca/hotels/index.html': 4,
+  'horeca/pretparken/index.html': 5,
+  'retail/kleding/index.html': 0,
+  'retail/bakkerijen/index.html': 1,
+  'retail/slagerijen-viswinkels/index.html': 2,
+  'retail/supermarkten/index.html': 3,
+  'retail/juweliers/index.html': 4,
+  'retail/biowinkels/index.html': 5,
+  'retail/kapsalons-wellness/index.html': 6,
+};
+const isSectorPage = Object.hasOwn(sectorDefaults, page);
+const contact = isSectorPage && document.querySelector('main > :last-child a.btn[href*="/contact/"]');
+const anchor = isSectorPage
+  ? contact || document.querySelector('main > :last-child .wrap')
+  : sectorIndex === 0
+    ? [...document.querySelectorAll('h2')].find(heading => heading.textContent.replace(/\s+/g, ' ').trim().startsWith(homeHeading))
+    : document.querySelector(sectorGrids[page]);
 if (anchor && copy) {
   const stylesheet = document.createElement('link');
   stylesheet.rel = 'stylesheet';
@@ -111,13 +130,20 @@ if (anchor && copy) {
   arrow.setAttribute('aria-hidden', 'true');
   arrow.textContent = '→';
   trigger.append(arrow);
-  anchor.after(trigger);
+  if (contact) {
+    trigger.classList.add('estimate-trigger-sector');
+    contact.before(trigger);
+  } else if (isSectorPage) {
+    anchor.append(trigger);
+  } else {
+    anchor.after(trigger);
+  }
   const dialog = document.createElement('dialog');
   dialog.className = 'estimate-dialog';
   dialog.setAttribute('aria-labelledby', 'estimate-heading');
   let step = 0;
-  let group = sectorIndex === 2 ? 1 : 0;
-  let business = -1;
+  let group = page.startsWith('retail') ? 1 : 0;
+  let business = sectorDefaults[page] ?? -1;
   let situation = -1;
   let purchaseYear = -1;
   let locations = '1';

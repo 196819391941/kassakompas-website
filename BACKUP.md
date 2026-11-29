@@ -1,5 +1,5 @@
 # KassaKompas testsiteback-up
 
-Broncommit 183d28ed89fba3f58183edea91f879ff83fac404.
+Broncommit e577e42c564bbc55ac6203fd9aba0bc761ea6612.
 
-Richtprijsknop direct na de sectoricoontjes op Horeca en Retail.
+Richtprijsknop op 39 sectorpagina’s met vooraf gekozen sector.
