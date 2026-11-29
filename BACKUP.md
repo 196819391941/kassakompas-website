@@ -1,5 +1,5 @@
 # KassaKompas testsiteback-up
 
-Broncommit edfc6ff6be52806847ca9b063eb4eba44934ba13.
+Broncommit 6c12f90de18711fe89f971c291e297728ba9d2f6.
 
-DISH-tabletkassa vervangt het touchscreen van €879. De instapkassa krijgt een blauwe prijsbalk met een open ster.
+Fotomontage van de DISH-tabletkassa in gebruik.
