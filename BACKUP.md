@@ -1,5 +1,5 @@
 # KassaKompas testsiteback-up
 
-Broncommit 2043af1b50fc3cf536aeca762132abf8eb9fe053.
+Broncommit 34d24d2e071ad3a515a3b89f798f214716115009.
 
-Falcon-hardware en schermbeeld samen vergroot binnen de bestaande prijskolommen.
+DISH-instapkassa subtiel vergroot in de prijskolom.
