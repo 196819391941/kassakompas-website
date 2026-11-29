@@ -1,5 +1,5 @@
 # KassaKompas testsiteback-up
 
-Broncommit 0c5197a9821d7b89531e86a41369ae13bd43faea.
+Broncommit 2043af1b50fc3cf536aeca762132abf8eb9fe053.
 
-De twee Falcon-foto’s in de prijskolommen zijn 8% groter weergegeven.
+Falcon-hardware en schermbeeld samen vergroot binnen de bestaande prijskolommen.
