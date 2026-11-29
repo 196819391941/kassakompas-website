@@ -34,3 +34,18 @@
 .estimate-dialog button:not(.estimate-primary) { color: #173e63; background: #fff; border: 1px solid #d6e2ed; border-radius: 6px; min-height: 44px; padding: .45rem .75rem; font: inherit; cursor: pointer; }
 .estimate-dialog .estimate-close { position: absolute; right: .7rem; top: .7rem; }
 .estimate-dialog .estimate-total strong { display: block; font-size: 2rem; }
+.estimate-dialog .estimate-group { margin-bottom: .85rem; }
+.estimate-dialog fieldset legend { margin-bottom: .35rem; }
+.estimate-dialog label img { flex: none; object-fit: contain; }
+.estimate-dialog label:has(input:checked) { border-color: #145d8c; background: #edf5fa; }
+.estimate-dialog .estimate-select { justify-content: space-between; margin-bottom: .85rem; }
+.estimate-dialog select { font: inherit; min-width: 4rem; }
+.estimate-dialog .estimate-primary:disabled { opacity: .55; cursor: default; }
+.estimate-dialog .estimate-total, .estimate-dialog .estimate-gks, .estimate-dialog .estimate-demo {
+  padding: .8rem 1rem;
+  border-radius: 8px;
+  background: #edf5fa;
+}
+.estimate-dialog .estimate-demo { border: 1px solid #d6e2ed; background: #f6f9fc; }
+.estimate-dialog .estimate-demo h3 { margin: 0; }
+.estimate-dialog .estimate-demo p { margin-top: .35rem; }

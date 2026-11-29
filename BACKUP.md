@@ -1,5 +1,5 @@
 # KassaKompas testsiteback-up
 
-Broncommit 92f9220fb015ab9d3670bb51ba423cb1352acbae.
+Broncommit a0f510322ab5fac40e34c2b546b693f8d942f6a6.
 
-Richtprijssimulator op Home, Horeca en Retail in drie talen.
+Richtprijssimulator met vijf stappen, sectoricoontjes en drie demo-opties.

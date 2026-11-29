@@ -67,3 +67,17 @@ const estimateRoutes = {
   '/retail.html': 'retail', '/retail/': 'retail', '/fr/commerce/': 'retail', '/en/retail/': 'retail',
 };
 if (Object.hasOwn(estimateRoutes, location.pathname)) import('/richtprijs.js');
+
+const estimateRequest = new URLSearchParams(location.search).get('richtprijs') === 'demo';
+if (estimateRequest && ['/contact/', '/fr/contact/', '/en/contact/'].includes(location.pathname)) {
+  const message = document.querySelector('#contact-form textarea[name="bericht"]');
+  try {
+    const draft = JSON.parse(sessionStorage.getItem('kk-estimate-request'));
+    if (message && !message.value && draft?.path === location.pathname && typeof draft.summary === 'string') {
+      message.value = draft.summary.slice(0, message.maxLength);
+      sessionStorage.removeItem('kk-estimate-request');
+    }
+  } catch {
+    // The contact form remains available without a saved draft.
+  }
+}
