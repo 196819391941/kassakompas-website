@@ -230,27 +230,27 @@ export const products = [
   },
   {
     "id": "touchscreen-klantendisplay",
-    "name": "Touchscreen + klantendisplay",
+    "name": "DISH-tabletkassa",
     "category": "Touchscreens",
-    "image": "/assets/prijzen/android-kassa.png",
-    "summary": "Een kassascherm met aan de achterkant een display voor je klant.",
+    "image": "/shop/assets/dish-ipad.jpeg",
+    "summary": "DISH-kassasoftware op iPad, met aankoop van de tablet en een maandelijkse kassalicentie.",
     "features": [
-      "Touchscreen voor de medewerker",
-      "Klantendisplay achteraan gemonteerd en inbegrepen",
-      "Losse hardware, zonder softwarelicentie"
+      "iPad als touchscreenkassa",
+      "DISH-kassalicentie voor € 45,00 per maand",
+      "Tablet éénmalig aangekocht"
     ],
     "variants": [
       {
         "id": "koop",
-        "label": "Aankoop",
+        "label": "Tablet met huurlicentie",
         "once": 87900,
-        "month": 0,
+        "month": 4500,
         "year": 0,
         "notes": ""
       }
     ],
     "badge": "",
-    "note": "Illustratief KassaKompas-hardwarebeeld met onze schermindeling. De precieze schermuitvoering en het klantendisplay stemmen we af op je bestelling."
+    "note": "De getoonde afbeelding is illustratief."
   },
   {
     "id": "touchscreen-slim-lcd",

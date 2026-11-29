@@ -2314,7 +2314,14 @@
     "Excl. btw ·": "HTVA ·",
     "excl. btw": "HTVA",
     "prijzen excl. btw": "prix HTVA",
-    "Bevestig je keuze": "Confirmez votre choix"
+    "Bevestig je keuze": "Confirmez votre choix",
+    "DISH-tabletkassa": "Caisse DISH sur iPad",
+    "DISH-kassasoftware op iPad, met aankoop van de tablet en een maandelijkse kassalicentie.": "Logiciel de caisse DISH sur iPad, avec achat de la tablette et licence mensuelle.",
+    "iPad als touchscreenkassa": "iPad comme caisse tactile",
+    "DISH-kassalicentie voor € 45,00 per maand": "Licence DISH à 45,00 € par mois",
+    "Tablet éénmalig aangekocht": "Achat unique de la tablette",
+    "De getoonde afbeelding is illustratief.": "Image à titre indicatif.",
+    "Tablet met huurlicentie": "Tablette avec licence en location"
   },
   "en": {
     "Installatie en opleiding inbegrepen": "Installation and training included",
@@ -4631,6 +4638,13 @@
     "Excl. btw ·": "Excl. VAT ·",
     "excl. btw": "excl. VAT",
     "prijzen excl. btw": "prices excl. VAT",
-    "Bevestig je keuze": "Confirm your choice"
+    "Bevestig je keuze": "Confirm your choice",
+    "DISH-tabletkassa": "DISH iPad POS",
+    "DISH-kassasoftware op iPad, met aankoop van de tablet en een maandelijkse kassalicentie.": "DISH POS software on iPad, with a one-off tablet purchase and monthly POS licence.",
+    "iPad als touchscreenkassa": "iPad as a touchscreen POS",
+    "DISH-kassalicentie voor € 45,00 per maand": "DISH POS licence at €45.00 per month",
+    "Tablet éénmalig aangekocht": "One-off tablet purchase",
+    "De getoonde afbeelding is illustratief.": "Image for illustration.",
+    "Tablet met huurlicentie": "Tablet with rented licence"
   }
 }

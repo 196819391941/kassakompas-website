@@ -1,5 +1,5 @@
 # KassaKompas testsiteback-up
 
-Broncommit 1fc31cab57065856d40d72d535d38928cd76e3d2.
+Broncommit edfc6ff6be52806847ca9b063eb4eba44934ba13.
 
-Het DISH-bestelformulier verwijst naar BOSA Sign.
+DISH-tabletkassa vervangt het touchscreen van €879. De instapkassa krijgt een blauwe prijsbalk met een open ster.

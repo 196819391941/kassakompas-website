@@ -325,3 +325,16 @@
 @media(max-width:560px){
   .dish-order-fields { grid-template-columns: minmax(0,1fr); }
 }
+
+.product-image > .dish-tablet-photo,
+.detail-visual > .dish-tablet-photo {
+  display: block;
+  width: 100%;
+  height: 100%;
+  max-width: 335px;
+  object-fit: contain;
+  margin: auto;
+  mix-blend-mode: multiply;
+}
+.detail-visual > .dish-tablet-photo { height: auto; max-width: 447px; }
+.featured-price > .dish-daily { grid-column: 2; }
