@@ -87,9 +87,9 @@ html[data-language-page="prijzen/index.html"] .request-rail .request-demo {
 .estimate-trigger-floating {
   opacity: 0;
   visibility: hidden;
-  transition: opacity .95s ease-in-out;
+  transition: opacity .95s ease-in-out, visibility 0s linear .95s;
 }
-.estimate-trigger-floating.is-visible { opacity: 1; visibility: visible; }
+.estimate-trigger-floating.is-visible { opacity: 1; visibility: visible; transition-delay: 0s; }
 @media (prefers-reduced-motion: reduce) {
   .estimate-trigger-floating { transition: none; }
 }

@@ -1,5 +1,5 @@
 # KassaKompas testsiteback-up
 
-Broncommit 1845c593c54c6b8b516634ca12a78faacc04294b.
+Broncommit 114eb28f90926e9726ed141218f651a358f6bb76.
 
-Richtprijsknop vervaagt rustig naar zichtbaar en blijft daarna staan.
+Richtprijsknop vervaagt subtiel bij op- en neer scrollen.

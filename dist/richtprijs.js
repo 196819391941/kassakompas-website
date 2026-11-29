@@ -156,10 +156,9 @@ if (copy) {
   function updateFloatingTrigger() {
     const available = document.documentElement.scrollHeight - window.innerHeight;
     const threshold = Math.min(window.innerHeight * 0.38, Math.max(0, available * 0.5));
-    if (window.scrollY <= threshold) return;
-    floatingTrigger.classList.add('is-visible');
-    floatingTrigger.inert = false;
-    window.removeEventListener('scroll', updateFloatingTrigger);
+    const visible = window.scrollY > threshold;
+    floatingTrigger.classList.toggle('is-visible', visible);
+    floatingTrigger.inert = !visible;
   }
   window.addEventListener('scroll', updateFloatingTrigger, { passive: true });
   updateFloatingTrigger();
