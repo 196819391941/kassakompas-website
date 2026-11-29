@@ -1,5 +1,5 @@
 # KassaKompas testsiteback-up
 
-Broncommit f22c0f7a53b2bf02527870f366d0e69579fe7edf.
+Broncommit 7a367a769f168d1487cf633df69f3b48a0c401cd.
 
-De zwevende richtprijsknop wijkt tijdelijk voor zichtbare richtprijsknoppen in de pagina.
+Knopparen bij de bestelzuil en de onderste banner op Home gelijk gemaakt.

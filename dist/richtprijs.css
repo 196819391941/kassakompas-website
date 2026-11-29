@@ -83,8 +83,28 @@ html[data-language-page="prijzen/index.html"] .request-rail .request-demo {
   }
 }
 
-.estimate-home-actions { display: flex; flex-wrap: wrap; align-items: center; gap: .65rem; }
-.estimate-home-actions .estimate-trigger { margin: 0; }
+.estimate-home-actions {
+  display: inline-grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: .65rem;
+  max-width: 100%;
+  vertical-align: middle;
+}
+.estimate-home-actions > :is(.estimate-trigger, .btn) {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 0;
+  margin: 0;
+  text-align: center;
+  white-space: normal;
+}
+@media (max-width: 560px) {
+  .estimate-home-actions {
+    grid-template-columns: minmax(0, 1fr);
+    grid-auto-rows: 1fr;
+  }
+}
 .estimate-trigger-floating {
   opacity: 0;
   visibility: hidden;
