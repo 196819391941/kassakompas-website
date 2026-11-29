@@ -1,5 +1,5 @@
 # KassaKompas testsiteback-up
 
-Broncommit 114eb28f90926e9726ed141218f651a358f6bb76.
+Broncommit 6dfe49c6bdb19e234d79fb1dbaffccd0a2d00744.
 
-Richtprijsknop vervaagt subtiel bij op- en neer scrollen.
+De zwevende richtprijsknop is groter, staat hoger en blijft na verschijnen zichtbaar.

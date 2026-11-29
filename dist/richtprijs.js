@@ -153,15 +153,35 @@ if (copy) {
   if (document.querySelector('.request-rail')) floatingTrigger.classList.add('estimate-trigger-above-rail');
   floatingTrigger.inert = true;
   document.body.append(floatingTrigger);
+  let revealed = false;
+  const inlineVisible = new Set();
   function updateFloatingTrigger() {
-    const available = document.documentElement.scrollHeight - window.innerHeight;
-    const threshold = Math.min(window.innerHeight * 0.38, Math.max(0, available * 0.5));
-    const visible = window.scrollY > threshold;
+    const visible = revealed && inlineVisible.size === 0;
     floatingTrigger.classList.toggle('is-visible', visible);
     floatingTrigger.inert = !visible;
   }
-  window.addEventListener('scroll', updateFloatingTrigger, { passive: true });
-  updateFloatingTrigger();
+  function revealAfterScroll() {
+    const available = document.documentElement.scrollHeight - window.innerHeight;
+    const threshold = Math.min(window.innerHeight * 0.38, Math.max(0, available * 0.5));
+    if (window.scrollY <= threshold) return;
+    revealed = true;
+    updateFloatingTrigger();
+    window.removeEventListener('scroll', revealAfterScroll);
+  }
+  if ('IntersectionObserver' in window) {
+    const observer = new IntersectionObserver(entries => {
+      for (const entry of entries) {
+        if (entry.intersectionRatio >= 0.75) inlineVisible.add(entry.target);
+        else inlineVisible.delete(entry.target);
+      }
+      updateFloatingTrigger();
+    }, { threshold: 0.75 });
+    for (const button of [trigger, ...homeTriggers]) {
+      if (button.isConnected) observer.observe(button);
+    }
+  }
+  window.addEventListener('scroll', revealAfterScroll, { passive: true });
+  revealAfterScroll();
   const dialog = document.createElement('dialog');
   dialog.className = 'estimate-dialog';
   dialog.setAttribute('aria-labelledby', 'estimate-heading');

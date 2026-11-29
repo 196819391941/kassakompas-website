@@ -69,16 +69,17 @@ html[data-language-page="prijzen/index.html"] .request-rail .request-demo {
 .estimate-trigger-floating {
   position: fixed;
   z-index: 19;
-  left: max(12px, env(safe-area-inset-left));
-  bottom: calc(12px + env(safe-area-inset-bottom));
+  left: max(16px, env(safe-area-inset-left));
+  bottom: calc(24px + env(safe-area-inset-bottom));
   margin: 0;
-  font-size: .875rem;
-  min-height: 44px;
+  font-size: 1rem;
+  min-height: 52px;
+  padding-inline: 1.1rem;
   box-shadow: 0 3px 12px #173e6333;
 }
 @media (max-width: 1000px) {
   .estimate-trigger-floating.estimate-trigger-above-rail {
-    bottom: calc(5rem + env(safe-area-inset-bottom));
+    bottom: calc(5.5rem + env(safe-area-inset-bottom));
   }
 }
 
