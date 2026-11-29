@@ -337,4 +337,25 @@
   mix-blend-mode: multiply;
 }
 .detail-visual > .dish-tablet-photo { height: auto; max-width: 560px; aspect-ratio: 3/2; }
-.featured-price > .dish-daily { grid-column: 2; }
+/* Keep the tablet licence on one small line and the starter price inside its blue panel. */
+.product-card[data-name="dish-tabletkassa"] .card-price {
+  grid-template-columns: max-content 1fr;
+  align-items: baseline;
+}
+.product-card[data-name="dish-tabletkassa"] .card-price > :nth-child(-n+2) { grid-column: 1 / -1; }
+.product-card[data-name="dish-tabletkassa"] .card-price > strong:nth-child(3) {
+  font-weight: 400;
+  letter-spacing: normal;
+  color: #617182;
+}
+.product-card[data-name="dish-tabletkassa"] .card-price > strong:nth-child(3),
+.product-card[data-name="dish-tabletkassa"] .card-price > span:nth-child(4) { font-size: 10px; }
+@media (max-width:560px) {
+  .product-card[data-name="dish-tabletkassa"] .card-price > strong:nth-child(3),
+  .product-card[data-name="dish-tabletkassa"] .card-price > span:nth-child(4) { font-size: 9px; }
+}
+.product-copy .featured-price:has(> .dish-daily) {
+  height: auto;
+  padding-block: 8px;
+}
+.featured-price > .dish-daily { grid-column: 1 / -1; }
