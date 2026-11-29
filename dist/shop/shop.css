@@ -257,6 +257,7 @@
 }
 
 .hero-price > small > b,
+.product-card .rental-price > span,
 .featured-price > span > b{
   color:#005bd7;
   font-weight:700;

@@ -1,5 +1,5 @@
 # KassaKompas testsiteback-up
 
-Broncommit 7a367a769f168d1487cf633df69f3b48a0c401cd.
+Broncommit 2739e2f95f2061a2654c9c5f851326f7ce5f38f2.
 
-Knopparen bij de bestelzuil en de onderste banner op Home gelijk gemaakt.
+Het maandlabel van de huurbundel staat in hetzelfde blauw als het aankooplabel.
