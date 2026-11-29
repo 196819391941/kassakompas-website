@@ -60,3 +60,10 @@ if (header && primary && languages) {
     header.replaceChildren(bar, row);
   }
 }
+
+const estimateRoutes = {
+  '/': '', '/fr/': '', '/en/': '',
+  '/horeca.html': 'horeca', '/horeca/': 'horeca', '/fr/horeca/': 'horeca', '/en/hospitality/': 'horeca',
+  '/retail.html': 'retail', '/retail/': 'retail', '/fr/commerce/': 'retail', '/en/retail/': 'retail',
+};
+if (Object.hasOwn(estimateRoutes, location.pathname)) import('/richtprijs.js');

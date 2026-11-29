@@ -1,5 +1,5 @@
 # KassaKompas testsiteback-up
 
-Broncommit 34d24d2e071ad3a515a3b89f798f214716115009.
+Broncommit 92f9220fb015ab9d3670bb51ba423cb1352acbae.
 
-DISH-instapkassa subtiel vergroot in de prijskolom.
+Richtprijssimulator op Home, Horeca en Retail in drie talen.
