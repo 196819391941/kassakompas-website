@@ -7,8 +7,8 @@ const copy = {
     labels:['Bedrijfsnaam','Naam contactpersoon','Btw-/ondernemingsnummer','E-mail','Telefoon','Straat en huisnummer','Postcode','Plaats','Land','Naam rekeninghouder','IBAN','BIC (optioneel)','Plaats van ondertekening'],
     blackbox:'Ik vraag een fiscale datamodule (blackbox) aan', create:'Maak de documenten klaar',
     file:'Download bestelbon met SEPA-mandaat (PDF)',
-    instructions:'Download de bestelbon met het verplichte SEPA-mandaat. Onderteken de pdf via Signing Box met eID of MyGov.be. Voeg de ondertekende pdf zelf toe aan de e-mail en verstuur die naar verkoop@astkassa.com.',
-    sign:'Open Signing Box', mail:'Open e-mail naar verkoop@astkassa.com',
+    instructions:'Download de bestelbon met het verplichte SEPA-mandaat. Onderteken de pdf via BOSA Sign met eID of MyGov.be. Voeg de ondertekende pdf zelf toe aan de e-mail en verstuur die naar verkoop@astkassa.com.',
+    sign:'Open BOSA Sign', mail:'Open e-mail naar verkoop@astkassa.com',
     subject:'DISH-instapkassa – bestelbon en SEPA-mandaat',
     body:'Dag,\n\nIn bijlage bezorg ik mijn ondertekende bestelbon en SEPA-mandaat voor de DISH-instapkassa.\n\nMet vriendelijke groet',
     invalid:'Controleer het IBAN van de rekeninghouder.', error:'De documenten konden niet worden aangemaakt. Probeer opnieuw.',
@@ -19,8 +19,8 @@ const copy = {
     labels:['Entreprise','Personne de contact','Numéro de TVA ou d’entreprise','E-mail','Téléphone','Rue et numéro','Code postal','Localité','Pays','Titulaire du compte','IBAN','BIC (facultatif)','Lieu de signature'],
     blackbox:'Je demande un module de données fiscales (boîte noire)', create:'Préparer les documents',
     file:'Télécharger le bon de commande avec mandat SEPA (PDF)',
-    instructions:'Téléchargez le bon de commande avec le mandat SEPA obligatoire. Signez le PDF dans Signing Box avec votre eID ou MyGov.be. Joignez vous-même le PDF signé au message et envoyez-le à verkoop@astkassa.com.',
-    sign:'Ouvrir Signing Box', mail:'Ouvrir un e-mail à verkoop@astkassa.com',
+    instructions:'Téléchargez le bon de commande avec le mandat SEPA obligatoire. Signez le PDF dans BOSA Sign avec votre eID ou MyGov.be. Joignez vous-même le PDF signé au message et envoyez-le à verkoop@astkassa.com.',
+    sign:'Ouvrir BOSA Sign', mail:'Ouvrir un e-mail à verkoop@astkassa.com',
     subject:'Caisse DISH – bon de commande et mandat SEPA',
     body:'Bonjour,\n\nVeuillez trouver ci-joints mon bon de commande et mon mandat SEPA signés pour la caisse DISH.\n\nBien à vous',
     invalid:'Vérifiez l’IBAN du titulaire du compte.', error:'Les documents n’ont pas pu être créés. Réessayez.',
@@ -31,8 +31,8 @@ const copy = {
     labels:['Company name','Contact name','VAT or company number','Email','Telephone','Street and number','Postcode','City','Country','Account holder','IBAN','BIC (optional)','Place of signature'],
     blackbox:'I request a fiscal data module (black box)', create:'Prepare documents',
     file:'Download order form with SEPA mandate (PDF)',
-    instructions:'Download the order form with the mandatory SEPA mandate. Sign the PDF in Signing Box with eID or MyGov.be. Attach the signed PDF to the email yourself and send it to verkoop@astkassa.com.',
-    sign:'Open Signing Box', mail:'Open email to verkoop@astkassa.com',
+    instructions:'Download the order form with the mandatory SEPA mandate. Sign the PDF in BOSA Sign with eID or MyGov.be. Attach the signed PDF to the email yourself and send it to verkoop@astkassa.com.',
+    sign:'Open BOSA Sign', mail:'Open email to verkoop@astkassa.com',
     subject:'DISH starter POS – order form and SEPA mandate',
     body:'Hello,\n\nPlease find attached my signed order form and SEPA mandate for the DISH starter POS.\n\nKind regards',
     invalid:'Check the account holder’s IBAN.', error:'The documents could not be created. Please try again.',
@@ -114,7 +114,7 @@ function init() {
       const url = URL.createObjectURL(new Blob([pdf], {type:'application/pdf'}));
       urls.push(url);
       link(copy.file, url).download = 'Hendrickx-DISH-bestelbon-met-SEPA.pdf';
-      const sign = link(copy.sign, 'https://sign.belgium.be/');
+      const sign = link(copy.sign, 'https://esign.belgium.be/');
       sign.target = '_blank';
       sign.rel = 'noopener noreferrer';
       link(copy.mail, 'mailto:verkoop@astkassa.com?subject=' + encodeURIComponent(copy.subject) +
