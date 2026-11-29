@@ -65,3 +65,19 @@ html[data-language-page="prijzen/index.html"] .request-rail .request-demo {
   color: #fff;
   text-shadow: 0 1px 2px #682700;
 }
+
+.estimate-trigger-floating {
+  position: fixed;
+  z-index: 19;
+  left: max(12px, env(safe-area-inset-left));
+  bottom: calc(12px + env(safe-area-inset-bottom));
+  margin: 0;
+  font-size: .875rem;
+  min-height: 44px;
+  box-shadow: 0 3px 12px #173e6333;
+}
+@media (max-width: 1000px) {
+  .estimate-trigger-floating.estimate-trigger-above-rail {
+    bottom: calc(5rem + env(safe-area-inset-bottom));
+  }
+}

@@ -61,10 +61,7 @@ if (header && primary && languages) {
   }
 }
 
-const estimatePage = document.documentElement.dataset.languagePage;
-if (estimatePage === 'prijzen/index.html' || /^(?:index|horeca|retail)\.html$|^(?:horeca|retail)\/[^/]+\/index\.html$/.test(estimatePage)) {
-  import('/richtprijs.js');
-}
+if (window.self === window.top) import('/richtprijs.js');
 
 const estimateRequest = new URLSearchParams(location.search).get('richtprijs') === 'demo';
 if (estimateRequest && ['/contact/', '/fr/contact/', '/en/contact/'].includes(location.pathname)) {

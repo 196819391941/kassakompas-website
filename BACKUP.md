@@ -1,5 +1,5 @@
 # KassaKompas testsiteback-up
 
-Broncommit 591cd99f6a487afcc751e3c24811491dfe70f5ab.
+Broncommit ab079171f876c2bffe6216adfa0a1102212d881b.
 
-Richtprijsknop onderaan Prijzen en dezelfde oranje kleur voor Demo aanvragen.
+Vaste richtprijsknop linksonder.

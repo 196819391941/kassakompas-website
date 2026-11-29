@@ -120,7 +120,7 @@ const anchor = isPricingPage
   : sectorIndex === 0
     ? [...document.querySelectorAll('h2')].find(heading => heading.textContent.replace(/\s+/g, ' ').trim().startsWith(homeHeading))
     : document.querySelector(sectorGrids[page]);
-if (anchor && copy) {
+if (copy) {
   const stylesheet = document.createElement('link');
   stylesheet.rel = 'stylesheet';
   stylesheet.href = '/richtprijs.css';
@@ -136,11 +136,15 @@ if (anchor && copy) {
   if (contact) {
     trigger.classList.add('estimate-trigger-sector');
     contact.before(trigger);
-  } else if (isSectorPage || isPricingPage) {
+  } else if (anchor && (isSectorPage || isPricingPage)) {
     anchor.append(trigger);
-  } else {
+  } else if (anchor) {
     anchor.after(trigger);
   }
+  const floatingTrigger = trigger.cloneNode(true);
+  floatingTrigger.className = 'estimate-trigger estimate-trigger-floating';
+  if (document.querySelector('.request-rail')) floatingTrigger.classList.add('estimate-trigger-above-rail');
+  document.body.append(floatingTrigger);
   const dialog = document.createElement('dialog');
   dialog.className = 'estimate-dialog';
   dialog.setAttribute('aria-labelledby', 'estimate-heading');
@@ -289,12 +293,16 @@ if (anchor && copy) {
       location.assign(url);
     }
   });
-  trigger.addEventListener('click', () => {
+  let opener;
+  function openEstimate(event) {
+    opener = event.currentTarget;
     step = 0;
     render();
     dialog.showModal();
     dialog.querySelector('h2').focus();
-  });
-  dialog.addEventListener('close', () => trigger.focus());
+  }
+  trigger.addEventListener('click', openEstimate);
+  floatingTrigger.addEventListener('click', openEstimate);
+  dialog.addEventListener('close', () => opener.focus());
   document.body.append(dialog);
 }
