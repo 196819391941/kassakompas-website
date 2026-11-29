@@ -21,6 +21,7 @@ const copy = {
     request: 'Demo aanvragen',
     situationLabel: 'Situatie', businessLabel: 'Type zaak', estimateLabel: 'Software per maand excl. btw',
     sectors: ['Horeca', 'Retail'],
+    registers: ['Horecakassa', 'Retailkassa'], included: 'Inbegrepen in je basisprijs',
     apps: ['Handheldbestellingen', 'Kiosksoftware', 'Keukenweergave', 'Afroeping', 'Digitale menukaarten', 'Betaalintegratie', 'Online bestellen', 'QR-bestellen', 'Reservaties', 'Klantenloyaliteit', 'Netwerkbeheer'],
     description: 'Elke gekozen applicatie kost voor deze indicatie €10 per maand extra.',
     base: 'Kassasoftware', extras: 'Extra applicaties', unit: 'per maand excl. btw',
@@ -46,6 +47,7 @@ const copy = {
     request: 'Demander une démo',
     situationLabel: 'Projet', businessLabel: 'Type d’activité', estimateLabel: 'Logiciel par mois HTVA',
     sectors: ['Horeca', 'Commerce'],
+    registers: ['Caisse horeca', 'Caisse magasin'], included: 'Inclus dans votre tarif de base',
     apps: ['Prise de commande mobile', 'Logiciel de borne', 'Affichage en cuisine', 'Appel des commandes', 'Menus numériques', 'Intégration des paiements', 'Commande en ligne', 'Commande par QR code', 'Réservations', 'Fidélité', 'Gestion réseau'],
     description: 'Pour cette estimation, chaque application choisie ajoute 10 € par mois.',
     base: 'Logiciel de caisse', extras: 'Applications supplémentaires', unit: 'par mois HTVA',
@@ -71,6 +73,7 @@ const copy = {
     request: 'Request a demo',
     situationLabel: 'Project', businessLabel: 'Business type', estimateLabel: 'Monthly software excluding VAT',
     sectors: ['Hospitality', 'Retail'],
+    registers: ['Hospitality POS', 'Retail POS'], included: 'Included in your base price',
     apps: ['Handheld ordering', 'Kiosk software', 'Kitchen display software', 'Order pickup display', 'Digital menus', 'Payment integration', 'Online ordering', 'QR ordering', 'Reservations', 'Customer loyalty', 'Network management'],
     description: 'Each selected application adds €10 per month to this estimate.',
     base: 'POS software', extras: 'Extra applications', unit: 'per month excluding VAT',
@@ -100,6 +103,10 @@ if (anchor && copy) {
   trigger.type = 'button';
   trigger.className = 'estimate-trigger';
   trigger.textContent = label;
+  const arrow = document.createElement('span');
+  arrow.setAttribute('aria-hidden', 'true');
+  arrow.textContent = '→';
+  trigger.append(arrow);
   anchor.after(trigger);
   const dialog = document.createElement('dialog');
   dialog.className = 'estimate-dialog';
@@ -155,7 +162,7 @@ if (anchor && copy) {
           <div aria-live="polite">${gksDetails()}</div>` : ''}`;
     }
     if (step === 2) {
-      return `<p>${copy.description}</p><fieldset aria-labelledby="estimate-heading">${copy.apps.map((app, i) =>
+      return `<p class="estimate-base"><strong>${copy.registers[group]}</strong> · ${copy.included} (${money.format([39, 19][group])} ${copy.unit})</p><p>${copy.description}</p><fieldset aria-labelledby="estimate-heading">${copy.apps.map((app, i) =>
         `<label><input type="checkbox" value="${i}" ${selected.has(i) ? 'checked' : ''}> ${app}</label>`).join('')}</fieldset>`;
     }
     if (step === 3) {
@@ -165,7 +172,7 @@ if (anchor && copy) {
     }
     return `
       <p class="estimate-total"><strong>${money.format(total())}</strong> ${copy.unit}</p>
-      <ul><li>${copy.base} (${copy.sectors[group]}): ${money.format([39, 19][group])}</li><li>${copy.extras} (${selected.size}): ${money.format(selected.size * 10)}</li></ul>
+      <ul><li>${copy.registers[group]}: ${money.format([39, 19][group])}</li><li>${copy.extras} (${selected.size}): ${money.format(selected.size * 10)}</li></ul>
       <p>${copy.note}</p>
       ${locations !== '1' ? `<p>${copy.locationNote}</p>` : ''}
       ${situation === 1 ? gksDetails() : ''}
