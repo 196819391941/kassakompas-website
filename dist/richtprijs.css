@@ -49,3 +49,9 @@
 .estimate-dialog .estimate-demo { border: 1px solid #d6e2ed; background: #f6f9fc; }
 .estimate-dialog .estimate-demo h3 { margin: 0; }
 .estimate-dialog .estimate-demo p { margin-top: .35rem; }
+.estimate-trigger { background: #ff6920; border-color: #ff6920; color: #16283b; }
+.estimate-trigger:hover { background: #f95e15; border-color: #f95e15; }
+.estimate-dialog .estimate-year, .estimate-dialog .estimate-gks { margin-top: .85rem; }
+.estimate-dialog .estimate-gks p { margin: 0 0 .55rem; }
+.estimate-dialog .estimate-gks time { font-weight: 750; }
+.estimate-dialog .estimate-gks a { color: #145d8c; text-decoration: underline; }

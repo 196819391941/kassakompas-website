@@ -6,7 +6,12 @@ const copy = {
     steps: ['Wat voor zaak heb je?', 'Wat wil je doen?', 'Welke applicaties heb je nodig?', 'Waar en wanneer wil je starten?', 'Jouw richtprijs'],
     other: 'Andere zaak',
     situations: ['Een nieuwe zaak openen', 'Overstappen op GKS 2.0', 'Mijn kassa vervangen', 'Mijn opstelling uitbreiden'],
-    gks: 'We bekijken samen welke GKS 2.0-vereisten op jouw zaak van toepassing zijn.',
+    purchase: 'Wanneer kocht je je meest recente geregistreerde kassa?',
+    years: ['Vóór 2018', '2018 t/m 2021', 'Vanaf 2022', 'Weet ik niet'],
+    deadline: 'Uiterste overstapdatum voor je bestaande GKS',
+    unknown: 'Controleer de datum voor jouw vestiging in de e-service GKS.',
+    rule: 'De FOD kijkt naar je meest recente geregistreerde kassa. De GKS-plicht geldt in principe boven €25.000 jaaromzet excl. btw uit restaurant- en cateringdiensten. Dranken en gewone afhaalmaaltijden tellen niet mee.',
+    source: 'Overgangsregels · FOD Financiën',
     locations: 'Aantal vestigingen', timing: 'Wanneer wil je starten?',
     times: ['Zo snel mogelijk', 'Binnen drie maanden', 'Ik oriënteer me nog'],
     locationNote: 'Bij meerdere vestigingen rekenen we de opstelling samen verder uit.',
@@ -26,7 +31,12 @@ const copy = {
     steps: ['Quel type d’activité exercez-vous ?', 'Quel est votre projet ?', 'De quelles applications avez-vous besoin ?', 'Où et quand souhaitez-vous démarrer ?', 'Votre estimation'],
     other: 'Autre activité',
     situations: ['Ouvrir un établissement', 'Passer au SCE 2.0', 'Remplacer ma caisse', 'Étendre mon installation'],
-    gks: 'Nous vérifions ensemble quelles exigences du SCE 2.0 s’appliquent à votre établissement.',
+    purchase: 'Quand avez-vous acheté votre dernière caisse enregistreuse ?',
+    years: ['Avant 2018', 'De 2018 à 2021', 'À partir de 2022', 'Je ne sais pas'],
+    deadline: 'Date limite de transition pour votre SCE existant',
+    unknown: 'Consultez la date applicable à votre établissement dans l’e-service SCE.',
+    rule: 'Le SPF tient compte de votre dernière caisse enregistrée. Le SCE est en principe obligatoire au-delà de 25 000 € de chiffre d’affaires annuel HTVA en services de restaurant et de restauration. Les boissons et les repas à emporter ordinaires sont exclus.',
+    source: 'Règles de transition · SPF Finances',
     locations: 'Nombre d’établissements', timing: 'Quand souhaitez-vous démarrer ?',
     times: ['Dès que possible', 'Dans les trois mois', 'Je me renseigne'],
     locationNote: 'Pour plusieurs établissements, nous calculons ensemble le budget de votre installation.',
@@ -46,7 +56,12 @@ const copy = {
     steps: ['What kind of business do you run?', 'What would you like to do?', 'Which applications do you need?', 'Where and when would you like to start?', 'Your estimate'],
     other: 'Other business',
     situations: ['Open a new business', 'Move to GKS 2.0', 'Replace my POS', 'Expand my setup'],
-    gks: 'We’ll check together which GKS 2.0 requirements apply to your business.',
+    purchase: 'When did you buy your most recent registered POS?',
+    years: ['Before 2018', '2018 to 2021', 'From 2022', 'I don’t know'],
+    deadline: 'Transition deadline for your existing registered POS',
+    unknown: 'Check the deadline for your location in the GKS e-service.',
+    rule: 'FPS Finance uses your most recent registered POS. A registered POS is generally required above €25,000 in annual turnover excluding VAT from restaurant and catering services. Drinks and ordinary takeaway meals are excluded.',
+    source: 'Transition rules · FPS Finance',
     locations: 'Number of locations', timing: 'When would you like to start?',
     times: ['As soon as possible', 'Within three months', 'I’m exploring my options'],
     locationNote: 'For multiple locations, we’ll work out the full setup and budget together.',
@@ -93,6 +108,7 @@ if (anchor && copy) {
   let group = sectorIndex === 2 ? 1 : 0;
   let business = -1;
   let situation = -1;
+  let purchaseYear = -1;
   let locations = '1';
   let timing = -1;
   let format = -1;
@@ -105,7 +121,25 @@ if (anchor && copy) {
     options.map((option, i) => `<label><input type="radio" name="${name}" value="${i}" ${i === picked ? 'checked' : ''}> ${option}</label>`).join('');
   const total = () => [39, 19][group] + selected.size * 10;
   const businessName = () => sectors[language][group][business]?.[0] ?? copy.other;
-  const canContinue = () => [business >= 0, situation >= 0, true, timing >= 0, false][step];
+  const canContinue = () => [business >= 0, situation >= 0 && (situation !== 1 || purchaseYear >= 0), true, timing >= 0, false][step];
+
+  const gksSource = language === 'fr'
+    ? 'https://www.systemedecaisseenregistreuse.be/fr/actualites/le-nouveau-systeme-de-caisse-enregistreuse-sce-20-devient-obligatoire-partir-du-1er'
+    : 'https://www.geregistreerdkassasysteem.be/nl/nieuws/het-nieuw-geregistreerd-kassasysteem-gks-20-wordt-verplicht-vanaf-1-juli-2026';
+  const cutoffs = ['2027-07-01', '2028-07-01', '2029-01-01'];
+  const dateFormat = new Intl.DateTimeFormat(document.documentElement.lang, {
+    day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC',
+  });
+
+  function gksDetails() {
+    if (purchaseYear < 0) return '';
+    const cutoff = cutoffs[purchaseYear];
+    const result = cutoff
+      ? `<strong>${copy.deadline}</strong><br><time datetime="${cutoff}">${dateFormat.format(new Date(cutoff))}</time>`
+      : `<strong>${copy.unknown}</strong>`;
+    return `<div class="estimate-gks"><p>${result}</p><p>${copy.rule}</p>
+      <a href="${gksSource}" target="_blank" rel="noopener">${copy.source}</a></div>`;
+  }
 
   function stepBody() {
     if (step === 0) {
@@ -114,7 +148,12 @@ if (anchor && copy) {
       return `<fieldset class="estimate-group" aria-labelledby="estimate-heading">${choices('group', copy.sectors, group)}</fieldset>
         <fieldset aria-labelledby="estimate-heading">${choices('business', cards, business)}</fieldset>`;
     }
-    if (step === 1) return `<fieldset aria-labelledby="estimate-heading">${choices('situation', copy.situations, situation)}</fieldset>`;
+    if (step === 1) {
+      return `<fieldset aria-labelledby="estimate-heading">${choices('situation', copy.situations, situation)}</fieldset>
+        ${situation === 1 ? `<fieldset class="estimate-year"><legend>${copy.purchase}</legend>
+          ${choices('purchaseYear', copy.years, purchaseYear)}</fieldset>
+          <div aria-live="polite">${gksDetails()}</div>` : ''}`;
+    }
     if (step === 2) {
       return `<p>${copy.description}</p><fieldset aria-labelledby="estimate-heading">${copy.apps.map((app, i) =>
         `<label><input type="checkbox" value="${i}" ${selected.has(i) ? 'checked' : ''}> ${app}</label>`).join('')}</fieldset>`;
@@ -129,7 +168,7 @@ if (anchor && copy) {
       <ul><li>${copy.base} (${copy.sectors[group]}): ${money.format([39, 19][group])}</li><li>${copy.extras} (${selected.size}): ${money.format(selected.size * 10)}</li></ul>
       <p>${copy.note}</p>
       ${locations !== '1' ? `<p>${copy.locationNote}</p>` : ''}
-      ${situation === 1 ? `<p class="estimate-gks">${copy.gks}</p>` : ''}
+      ${situation === 1 ? gksDetails() : ''}
       <section class="estimate-demo">
         <h3 id="estimate-demo-label">${copy.demo}</h3><p>${copy.demoNote}</p>
         <fieldset aria-labelledby="estimate-demo-label">${choices('format', copy.formats, format)}</fieldset>
@@ -161,7 +200,13 @@ if (anchor && copy) {
         dialog.querySelector('input[name="group"]:checked').focus();
         return;
       case 'business': business = id; break;
-      case 'situation': situation = id; break;
+      case 'situation':
+      case 'purchaseYear':
+        if (target.name === 'situation') situation = id;
+        else purchaseYear = id;
+        render(false);
+        dialog.querySelector(`input[name="${target.name}"]:checked`).focus();
+        return;
       case 'locations': locations = target.value; break;
       case 'timing': timing = id; break;
       case 'format': format = id; break;
@@ -187,6 +232,7 @@ if (anchor && copy) {
         subject,
         `${copy.businessLabel}: ${businessName()} (${copy.sectors[group]})`,
         `${copy.situationLabel}: ${copy.situations[situation]}`,
+        ...(situation === 1 ? [`${copy.purchase} ${copy.years[purchaseYear]}`] : []),
         `${copy.locations}: ${locations}`,
         `${copy.timing} ${copy.times[timing]}`,
         `${copy.extras} (${selected.size})${selected.size ? ': ' + [...selected].sort((a, b) => a - b).map(i => copy.apps[i]).join(', ') : ''}`,

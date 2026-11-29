@@ -1,5 +1,5 @@
 # KassaKompas testsiteback-up
 
-Broncommit a0f510322ab5fac40e34c2b546b693f8d942f6a6.
+Broncommit 4f8430bec0e7aee75472d85b7e615d5e7c4022a4.
 
-Richtprijssimulator met vijf stappen, sectoricoontjes en drie demo-opties.
+Oranje ingangsknop en GKS 2.0-overgangsdata in de richtprijssimulator.
