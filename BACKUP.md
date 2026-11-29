@@ -1,5 +1,5 @@
-# KassaKompas testsiteback-up
+# KassaKompas websiteback-up
 
-Broncommit 6d012cc91de255ae735753a78632ac53400fc967.
+Broncommit a0f2d71a7f71dec41b2e1c6d5f7d09f9b34909b8.
 
-DISH-tabletfoto met duidelijk bredere kassabon.
+Zoekmachine-instellingen voor kassakompas.be.

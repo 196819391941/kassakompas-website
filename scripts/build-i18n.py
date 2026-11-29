@@ -5,7 +5,7 @@ from urllib.parse import urljoin,urlsplit,urlunsplit
 import json,re
 ROOT=Path(__file__).resolve().parents[1];DIST=ROOT/'dist'
 TRANSLATIONS=json.loads((ROOT/'locales/site.json').read_text())
-ORIGIN='https://kassakompas-publicatietest-20261113.bluishcity.chatgpt.site'
+ORIGIN='https://kassakompas.be'
 PAGES=json.loads((ROOT/'locales/routes.json').read_text())
 LOCALES={'nl':'nl-BE','fr':'fr-BE','en':'en'}
 EXEMPT={'KassaKompas','Kassa','Kompas','Cooking Corner','Joachim Verbrugge','’t Oud Scheepken','Walter van de Winkel','Timoda','0472 60 57 58','sales@kassakompas.com','Mispelstraat 107','9100 Sint-Niklaas','→','✓','+','/','0','€ 2.195,00','›','↓','↗'}
