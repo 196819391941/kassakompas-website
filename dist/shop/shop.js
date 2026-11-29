@@ -17,6 +17,7 @@ function summary(cart,checkout=false){const t=totals(cart),delivery=document.que
 function thumb(p,key){if(p.id==='los-touchscreen')return `<img src="${p.image}" alt="" width="76" height="76">`;if(p.category==='Kassasystemen'||p.category==='Touchscreens')return registerMarkup('cart-'+key.replace(/[^a-z0-9]/gi,''));if(p.image.startsWith('/'))return `<img src="${p.image}" alt="" width="76" height="76">`;return `<div class="product-symbol"><svg viewBox="0 0 100 85" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="18" y="10" width="64" height="48" rx="4"/><path d="M50 58v15M35 74h30M30 26h40M30 37h26"/></svg></div>`;}
 function describe(v,quantity=1){return [v.once?money(v.once*quantity)+t(' eenmalig'):'',v.month?money(v.month*quantity)+t(' / maand'):'',v.year?money(v.year*quantity)+t(' / jaar'):''].filter(Boolean).join(' + ');}
 function renderCart(){const target=document.querySelector('#cart-content');if(!target)return;const data=lines(cart());
+ if(data.some(row=>row.product==='los-touchscreen')||document.querySelector('.dish-order'))import('./dish-order.js').then(module=>module.renderDishOrder(target,lines(cart())));
  if(!data.length){target.innerHTML='<div class="empty-state"><h2>Je winkelmandje is nog leeg</h2><p>Bekijk ons assortiment en stel je kassaopstelling samen.</p><a class="button primary" href="/shop/">Verder winkelen →</a></div>';return;}
  target.innerHTML='<div class="cart-grid"><div>'+data.map(r=>`<article class="cart-line" data-key="${r.key}"><a href="/shop/${r.product}/" class="cart-thumbnail" aria-label="${escape(r.productInfo.name)}">${thumb(r.productInfo,r.key)}</a><div><h2><a href="/shop/${r.product}/">${escape(r.productInfo.name)}</a></h2><p>${escape(r.variantInfo.label)}</p><p class="line-price">${describe(r.variantInfo,r.quantity)}</p><p>Excl. btw · ${escape(r.variantInfo.notes)}</p><div class="quantity-controls"><button type="button" data-change="-1" aria-label="Minder ${escape(r.productInfo.name)}" ${r.quantity===1?'disabled':''}>−</button><output aria-label="Aantal ${escape(r.productInfo.name)}">${r.quantity}</output><button type="button" data-change="1" aria-label="Meer ${escape(r.productInfo.name)}" ${r.quantity===99?'disabled':''}>+</button><button type="button" class="remove-item" data-remove aria-label="Verwijder ${escape(r.productInfo.name)}">Verwijderen</button></div></div></article>`).join('')+'<a class="cart-continue" href="/shop/">← Verder winkelen</a></div><aside class="order-summary">'+summary(cart())+'</aside></div>';
  initRegisterScreens(target);
@@ -42,11 +43,25 @@ if(search){let category='Alle producten';const buttons=[...document.querySelecto
  buttons.forEach(b=>b.addEventListener('click',()=>{category=b.dataset.filter;buttons.forEach(x=>x.setAttribute('aria-pressed',String(x===b)));filter();}));search.addEventListener('input',filter);document.querySelector('#reset-search').addEventListener('click',()=>{search.value='';buttons[0].click();search.focus();});
 }
 renderCart();
-function renderCheckout(){const target=document.querySelector('#checkout-summary');if(!target)return;const empty=!cart().length;document.querySelector('#checkout-empty').hidden=!empty;document.querySelector('#checkout-layout').hidden=empty;target.innerHTML=empty?'':summary(cart(),true);}
+function renderCheckout(){
+ const target=document.querySelector('#checkout-summary');if(!target)return;
+ const rows=lines(cart()),empty=!rows.length;
+ const dishOnly=!empty&&rows.every(row=>row.product==='los-touchscreen');
+ const form=document.querySelector('#checkout-form');
+ document.querySelector('#checkout-empty').hidden=!empty;
+ document.querySelector('#checkout-layout').hidden=empty;
+ form.hidden=dishOnly;
+ form.inert=dishOnly;
+ target.innerHTML=empty?'':summary(cart(),true);
+ if(dishOnly||document.querySelector('.dish-order'))import('./dish-order.js').then(module=>{
+  const current=lines(cart());
+  module.renderDishOrder(form,current.every(row=>row.product==='los-touchscreen')?current:[]);
+ });
+}
 renderCheckout();
 const checkoutForm=document.querySelector('#checkout-form');
 if(checkoutForm){checkoutForm.querySelectorAll('[name="delivery"]').forEach(x=>x.addEventListener('change',renderCheckout));checkoutForm.addEventListener('submit',event=>{
- event.preventDefault();if(!checkoutForm.reportValidity()||!cart().length)return;
+ event.preventDefault();if(checkoutForm.hidden||!checkoutForm.reportValidity()||!cart().length)return;
  const d=new FormData(checkoutForm),orderTotals=totals(cart());const sections=[t('BESTELAANVRAAG KASSAKOMPAS — nog te bevestigen'),'',t('Bedrijf: ')+d.get('company'),t('Contact: ')+d.get('name'),t('Btw-/ondernemingsnummer: ')+d.get('vat'),t('E-mail: ')+d.get('email'),t('Telefoon: ')+d.get('phone'),t('Facturatieadres: ')+[d.get('address'),d.get('postcode'),d.get('city'),d.get('country')].join(', '),t('Afhandeling: ')+(d.get('delivery')==='pickup'?t('Afhalen op afspraak (€0)'):t('Levering bespreken — kosten op bevestiging')),'',t('PRODUCTEN')];
  lines(cart()).forEach(r=>sections.push(r.quantity+' × '+t(r.productInfo.name)+' — '+t(r.variantInfo.label),describe(r.variantInfo,r.quantity)+' excl. btw',t(r.variantInfo.notes),''));sections.push(t('Eenmalig excl. btw: ')+money(orderTotals.once),t('Eerste maand excl. btw: ')+money(orderTotals.month),t('Eerste jaar excl. btw: ')+money(orderTotals.year),t('Subtotaal excl. btw: ')+money(orderTotals.net),t('Btw (21%): ')+money(orderTotals.vat),t('Bij start incl. btw: ')+money(orderTotals.gross),t('Daarna per maand excl. btw: ')+money(orderTotals.month),t('Jaarbedrag excl. btw: ')+money(orderTotals.year),t('Eventuele leveringskosten nog te bevestigen.'),'',t('Opmerking: ')+(d.get('message')||'—'),'',t('Dit is een aanvraag. Er werd geen online betaling uitgevoerd. Graag uw bevestiging van beschikbaarheid, uitvoering, eventuele leveringskosten en abonnementsvoorwaarden.'));
  const body=sections.join('\r\n'),status=document.querySelector('#checkout-status');status.hidden=false;status.textContent='Je e-mail is voorbereid. Verstuur hem in je e-mailprogramma; wij hebben je aanvraag pas na verzending ontvangen. Er is nog niets betaald. Je winkelmandje blijft bewaard.';

@@ -1,5 +1,5 @@
 # KassaKompas testsiteback-up
 
-Broncommit 2739e2f95f2061a2654c9c5f851326f7ce5f38f2.
+Broncommit cdf8644b1f658e5d1717949c9e5ecc0a8e3dd2b5.
 
-Het maandlabel van de huurbundel staat in hetzelfde blauw als het aankooplabel.
+Testproces voor een DISH-bestelbon en SEPA-mandaat met PDF-download, Signing Box en e-mailconcept.

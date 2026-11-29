@@ -315,3 +315,13 @@
   .hero-product-pair .hero-price{padding:8px}
   .hero-product-pair .hero-price strong{font-size:22px}
 }
+
+.dish-order { margin-block: 24px; }
+.dish-order[hidden], .dish-order-results[hidden] { display: none; }
+.dish-order-fields { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 12px; }
+.dish-order-fields input { min-width: 0; }
+.dish-order-results { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px; }
+.dish-order-results p { flex-basis: 100%; }
+@media(max-width:560px){
+  .dish-order-fields { grid-template-columns: minmax(0,1fr); }
+}
