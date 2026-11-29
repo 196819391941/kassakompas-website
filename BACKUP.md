@@ -1,5 +1,5 @@
 # KassaKompas testsiteback-up
 
-Broncommit 6d7386b6fa6b1040464ec1896991e6856460d52d.
+Broncommit 6d012cc91de255ae735753a78632ac53400fc967.
 
-DISH-tablet met breder bonnetje en aangepaste prijsweergave op beide DISH-kaarten.
+DISH-tabletfoto met duidelijk bredere kassabon.
