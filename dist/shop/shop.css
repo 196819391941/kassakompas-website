@@ -296,7 +296,8 @@
 }
 .hero-product-pair .hero-product-dish>img{
   width:72%;height:auto;aspect-ratio:750/610;object-fit:contain;justify-self:center;
-  transform:translateY(clamp(6px,1vw,14px)) scaleX(-1);
+  /* Align the solid DISH base with the Falcon foot, excluding its shadow. */
+  transform:translateY(12.3%) scaleX(-1);
 }
 .hero-product-pair .hero-product .bundle-accessories{max-width:100%}
 .hero-product-pair .hero-product .bundle-accessories img{max-height:clamp(24px,4.5vw,52px)}
