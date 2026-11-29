@@ -87,14 +87,13 @@ const labels = {
   fr: ['Estimez votre budget', 'Un système de caisse adapté', 'Une solution adaptée', 'À quels magasins'],
   en: ['Calculate your estimate', 'A POS system that fits', 'A solution that fits', 'Which shops is'],
 };
-const [label, home, horeca, retail] = labels[language];
-const headings = [home, horeca, retail];
+const [label, ...headings] = labels[language];
+const sectorIndex = ['index.html', 'horeca.html', 'retail.html'].indexOf(document.documentElement.dataset.languagePage);
 const anchor = [...document.querySelectorAll('h2')].find(
-  heading => headings.some(text => heading.textContent.trim().startsWith(text)),
+  heading => heading.textContent.replace(/\s+/g, ' ').trim().startsWith(headings[sectorIndex]),
 );
 
 if (anchor && copy) {
-  const sectorIndex = headings.findIndex(text => anchor.textContent.trim().startsWith(text));
   const stylesheet = document.createElement('link');
   stylesheet.rel = 'stylesheet';
   stylesheet.href = '/richtprijs.css';

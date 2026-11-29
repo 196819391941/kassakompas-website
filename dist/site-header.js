@@ -61,12 +61,9 @@ if (header && primary && languages) {
   }
 }
 
-const estimateRoutes = {
-  '/': '', '/fr/': '', '/en/': '',
-  '/horeca.html': 'horeca', '/horeca/': 'horeca', '/fr/horeca/': 'horeca', '/en/hospitality/': 'horeca',
-  '/retail.html': 'retail', '/retail/': 'retail', '/fr/commerce/': 'retail', '/en/retail/': 'retail',
-};
-if (Object.hasOwn(estimateRoutes, location.pathname)) import('/richtprijs.js');
+if (['index.html', 'horeca.html', 'retail.html'].includes(document.documentElement.dataset.languagePage)) {
+  import('/richtprijs.js');
+}
 
 const estimateRequest = new URLSearchParams(location.search).get('richtprijs') === 'demo';
 if (estimateRequest && ['/contact/', '/fr/contact/', '/en/contact/'].includes(location.pathname)) {

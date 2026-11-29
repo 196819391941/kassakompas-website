@@ -1,5 +1,5 @@
 # KassaKompas testsiteback-up
 
-Broncommit 8a5044475522553f277f8edfe65cb98f7b724f17.
+Broncommit 64ef943ef686fdd59f0212cf32c79c0ddb9d94c6.
 
-Witte tekst en pijl op de richtprijsknop, met horeca- en retailkassa in het prijsoverzicht.
+Richtprijsknop op Home, Horeca en Retail op basis van de pagina-identiteit.
