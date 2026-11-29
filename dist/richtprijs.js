@@ -82,16 +82,21 @@ const copy = {
   },
 }[language];
 
-const labels = {
-  nl: ['Bereken je richtprijs', 'Een kassasysteem dat past', 'Een oplossing die past', 'Voor welke winkels'],
-  fr: ['Estimez votre budget', 'Un système de caisse adapté', 'Une solution adaptée', 'À quels magasins'],
-  en: ['Calculate your estimate', 'A POS system that fits', 'A solution that fits', 'Which shops is'],
+const entry = {
+  nl: ['Bereken je richtprijs', 'Een kassasysteem dat past'],
+  fr: ['Estimez votre budget', 'Un système de caisse adapté'],
+  en: ['Calculate your estimate', 'A POS system that fits'],
 };
-const [label, ...headings] = labels[language];
-const sectorIndex = ['index.html', 'horeca.html', 'retail.html'].indexOf(document.documentElement.dataset.languagePage);
-const anchor = [...document.querySelectorAll('h2')].find(
-  heading => heading.textContent.replace(/\s+/g, ' ').trim().startsWith(headings[sectorIndex]),
-);
+const [label, homeHeading] = entry[language];
+const page = document.documentElement.dataset.languagePage;
+const sectorIndex = ['index.html', 'horeca.html', 'retail.html'].indexOf(page);
+const sectorGrids = {
+  'horeca.html': '.categories:has(> .sector-control)',
+  'retail.html': '.sectors:has(> .sector)',
+};
+const anchor = sectorIndex === 0
+  ? [...document.querySelectorAll('h2')].find(heading => heading.textContent.replace(/\s+/g, ' ').trim().startsWith(homeHeading))
+  : document.querySelector(sectorGrids[page]);
 
 if (anchor && copy) {
   const stylesheet = document.createElement('link');
