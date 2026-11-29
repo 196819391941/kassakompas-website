@@ -1,5 +1,5 @@
 # KassaKompas testsiteback-up
 
-Broncommit a4ce98680c51459bf9d5e2bbf9c4b10c2d98407f.
+Broncommit ec7c7a6e298ed87f3669b513dcacbb6c0c838928.
 
-Grotere kassafoto’s en gelijke prijsblokken bovenaan de Shop.
+Verhouding van Falcon en DISH bovenaan de Shop afgestemd op hun zichtbare formaat.

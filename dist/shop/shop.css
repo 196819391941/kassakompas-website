@@ -295,7 +295,7 @@
   align-items:start;padding-bottom:0;
 }
 .hero-product-pair .hero-product-dish>img{
-  width:100%;height:auto;aspect-ratio:750/610;object-fit:contain;
+  width:72%;height:auto;aspect-ratio:750/610;object-fit:contain;justify-self:center;
   transform:scaleX(-1);
 }
 .hero-product-pair .hero-product .bundle-accessories{max-width:100%}
