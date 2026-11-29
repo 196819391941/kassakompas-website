@@ -1,168 +1,104 @@
-import terms from './dish-terms.js';
-
-const encode = new TextEncoder();
-const euro = cents => new Intl.NumberFormat('nl-BE', {
-  style: 'currency', currency: 'EUR',
+const euro = cents => '€ ' + new Intl.NumberFormat('nl-BE', {
+  minimumFractionDigits: 2, maximumFractionDigits: 2,
 }).format(cents / 100);
-const winAnsi = '€‚ƒ„…†‡ˆ‰Š‹ŒŽ‘’“”•–—˜™š›œžŸ';
-const winCodes = [128,130,131,132,133,134,135,136,137,138,139,140,142,145,146,147,148,149,150,151,152,153,154,155,156,158,159];
-
-function literal(value) {
-  return [...value.normalize('NFC')].map(char => {
-    const code = char.charCodeAt(0);
-    const extra = winCodes[winAnsi.indexOf(char)];
-    if ('()\\'.includes(char)) return '\\' + char;
-    if (code < 32 || code === 127) return ' ';
-    if (code < 127) return char;
-    return '\\' + (extra ?? (code <= 255 ? code : 63)).toString(8).padStart(3, '0');
-  }).join('');
-}
-
-function wrap(text, width) {
-  return text.split('\n').flatMap(paragraph => {
-    const lines = [];
-    let line = '';
-    for (const word of paragraph.trim().split(/\s+/).flatMap(word => word.match(new RegExp('.{1,' + width + '}', 'gu')) ?? [''])) {
-      if (line && line.length + word.length + 1 > width) {
-        lines.push(line);
-        line = '';
-      }
-      line += (line ? ' ' : '') + word;
-    }
-    return [...lines, line];
-  });
-}
-
-function documentWriter() {
-  const pages = [];
-  let page, y;
-  function nextPage() {
-    page = [];
-    pages.push(page);
-    y = 798;
-  }
-  function line(value, size, leading) {
-    if (y < 53) nextPage();
-    page.push('0.10 0.22 0.33 rg BT /F ' + size + ' Tf 44 ' + y + ' Td (' + literal(value) + ') Tj ET');
-    y -= leading;
-  }
-  function paragraph(value, size = 10, leading = 14) {
-    for (const row of wrap(value, Math.floor(505 / (size * 0.6)))) line(row, size, leading);
-  }
-  function signature(label) {
-    if (y < 125) nextPage();
-    paragraph(label);
-    page.push('1 0.96 0.75 rg 44 ' + (y - 42) + ' 250 38 re f');
-    y -= 58;
-  }
-  function start(title) {
-    nextPage();
-    paragraph(title, 17, 24);
-    paragraph('Hendrickx NV | Industrieweg 1074 | 3540 Herk-De-Stad | BE0424.438.346');
-    y -= 13;
-  }
-  function output() {
-    const font = '<< /Type /Font /Subtype /Type1 /BaseFont /Courier /Encoding /WinAnsiEncoding >>';
-    const objects = ['<< /Type /Catalog /Pages 2 0 R >>',
-      '<< /Type /Pages /Count ' + pages.length + ' /Kids [' +
-      pages.map((_, i) => (4 + 2 * i) + ' 0 R').join(' ') + '] >>', font];
-    pages.forEach((commands, i) => {
-      const stream = commands.join('\n') + '\n';
-      objects.push('<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F 3 0 R >> >> /Contents ' + (5 + 2 * i) + ' 0 R >>');
-      objects.push('<< /Length ' + stream.length + ' >>\nstream\n' + stream + 'endstream');
-    });
-    let pdf = '%PDF-1.4\n';
-    const offsets = [];
-    for (const [i, object] of objects.entries()) {
-      offsets.push(pdf.length);
-      pdf += (i + 1) + ' 0 obj\n' + object + '\nendobj\n';
-    }
-    const xref = pdf.length;
-    pdf += 'xref\n0 ' + (objects.length + 1) + '\n0000000000 65535 f \n' +
-      offsets.map(offset => String(offset).padStart(10, '0') + ' 00000 n \n').join('') +
-      'trailer\n<< /Size ' + (objects.length + 1) + ' /Root 1 0 R >>\nstartxref\n' + xref + '\n%%EOF\n';
-    return encode.encode(pdf);
-  }
-  return { start, paragraph, signature, output };
-}
 
 export function amounts(net) {
   const vat = Math.round(net * 0.21);
   const total = net + vat;
-  const deposit = Math.round(total * 0.20);
-  return { vat, total, deposit, remaining: total - deposit };
+  const deposit = Math.ceil(total / 2);
+  return {vat, total, deposit, remaining: total - deposit};
 }
 
-export function orderDocuments(customer, order) {
-  const { vat, total, deposit, remaining } = amounts(order.net);
-  const address = customer.address + ', ' + customer.postcode + ' ' + customer.city + ', ' + customer.country;
-  const orderPdf = documentWriter();
-  orderPdf.start('Bestelbon DISH-instapkassa');
-  orderPdf.paragraph([
-    'Voorbeeld via de testshop · ter controle door Hendrickx NV',
-    '',
-    'Bedrijf: ' + customer.company,
-    'Contactpersoon: ' + customer.name,
-    'BTW-/ondernemingsnummer: ' + customer.vat,
-    'Adres: ' + address,
-    'E-mail: ' + customer.email,
-    'Telefoon: ' + customer.phone,
-    '',
-    order.quantity + ' × DISH D3 mini: toestel met printer, gateway, configuratie en opleiding',
-    'Eenmalig excl. btw: ' + euro(order.net),
-    'Btw (21%): ' + euro(vat),
-    'Eenmalig incl. btw: ' + euro(total),
-    'Voorschot (20%): ' + euro(deposit),
-    'Saldo bij levering: ' + euro(remaining),
-    '',
-    'Ik aanvaard de bijgevoegde algemene verkoopsvoorwaarden.',
-  ].join('\n'));
-  orderPdf.signature('Handtekening klant');
-  orderPdf.signature('Handtekening Hendrickx NV');
-  orderPdf.start('Software- en Tele-Support-Overeenkomst');
-  orderPdf.paragraph('Klant: ' + customer.company + ' · ' + customer.name);
-  orderPdf.paragraph('Huur kassalicentie DISH Light (incl. backoffice) en ondersteuning: ' + euro(order.month) + ' per maand excl. btw.');
-  if (order.blackbox) {
-    orderPdf.paragraph('Op aanvraag: BMC Fiscale Data Module 2.0 Lite · € 156,00 per jaar excl. btw per module. Aantal en ingangsdatum te bevestigen door Hendrickx NV.');
-  }
-  orderPdf.paragraph('Ik aanvaard de bijgevoegde voorwaarden voor garantie, service, software en huur.');
-  orderPdf.signature('Handtekening klant · software en ondersteuning');
-  orderPdf.signature('Handtekening Hendrickx NV');
-  orderPdf.paragraph('Betaling hardware: ' + euro(deposit) + ' voorschot en ' + euro(remaining) + ' bij levering.');
-  orderPdf.signature('Handtekening klant · betalingsoverzicht');
-  orderPdf.signature('Handtekening Hendrickx NV');
-  orderPdf.start('Algemene verkoopsvoorwaarden');
-  orderPdf.paragraph(terms.general.replace(/^ALGEMENE VERKOOPSVOORWAARDEN\s*/, ''), 9, 12);
-  orderPdf.start('Garantie-, service-, software- en huurvoorwaarden');
-  orderPdf.paragraph(terms.service, 9, 12);
-  if (order.blackbox) {
-    orderPdf.start('Voorwaarden fiscale datamodule');
-    orderPdf.paragraph(terms.fdm, 9, 12);
+function dates(now) {
+  const parts = new Intl.DateTimeFormat('en-GB', {
+    timeZone: 'Europe/Brussels', year: 'numeric', month: '2-digit', day: '2-digit',
+  }).formatToParts(now);
+  const [year, month, day] = ['year', 'month', 'day'].map(type => Number(parts.find(p => p.type === type).value));
+  const next = new Date(Date.UTC(year, month, 1));
+  const last = new Date(Date.UTC(next.getUTCFullYear(), next.getUTCMonth() + 1, 0)).getUTCDate();
+  const format = (y, m, d) => [d, m, y].map(n => String(n).padStart(2, '0')).join('-');
+  const monthYear = y => String(next.getUTCMonth() + 1).padStart(2, '0') + '/' + y;
+  return {
+    order: format(year, month, day),
+    delivery: format(next.getUTCFullYear(), next.getUTCMonth() + 1, Math.min(day, last)),
+    first: monthYear(next.getUTCFullYear()),
+    second: monthYear(next.getUTCFullYear() + 1),
+  };
+}
+
+let library;
+function loadLibrary() {
+  if (window.PDFLib) return Promise.resolve(window.PDFLib);
+  return library ??= new Promise((resolve, reject) => {
+    const script = document.createElement('script');
+    script.src = new URL('./vendor/pdf-lib.min.js', import.meta.url).href;
+    script.onload = () => resolve(window.PDFLib);
+    script.onerror = () => {
+      library = undefined;
+      script.remove();
+      reject(new Error('Could not load PDF library'));
+    };
+    document.head.append(script);
+  });
+}
+
+export async function fillOrderTemplate(lib, source, customer, order, now = new Date()) {
+  const document = await lib.PDFDocument.load(source);
+  const font = await document.embedFont(lib.StandardFonts.Helvetica);
+  const supported = new Set(font.getCharacterSet());
+  const {vat, total, deposit, remaining} = amounts(order.net);
+  const date = dates(now);
+
+  function write(page, input, left, baseline, width, {size = 9, center = false} = {}) {
+    const value = [...String(input).normalize('NFC').replace(/\s+/g, ' ').trim()]
+      .map(char => supported.has(char.codePointAt(0)) ? char : '?').join('');
+    if (!value) return;
+    const textWidth = font.widthOfTextAtSize(value, size);
+    const actualSize = Math.min(size, size * width / textWidth);
+    const x = left + (center ? (width - font.widthOfTextAtSize(value, actualSize)) / 2 : 0);
+    page.drawText(value, {font, size:actualSize, x, y:page.getHeight()-baseline});
   }
 
-  const mandate = documentWriter();
-  mandate.start('SEPA Europees domiciliëringsmandaat CORE');
-  mandate.paragraph([
-    'Voorbeeld via de testshop · ter controle door Hendrickx NV',
-    '',
-    'Schuldeiser: Hendrickx NV',
-    'Schuldeiseridentificatie: BE16ZZZ0424438346',
-    'Mandaatreferte: door Hendrickx NV toe te kennen vóór gebruik',
-    '',
-    'Rekeninghouder: ' + customer.holder,
-    'Klant: ' + customer.company,
-    'Adres rekeninghouder: ' + address,
-    'IBAN: ' + customer.iban,
-    'BIC: ' + (customer.bic || '—'),
-    'Type invordering: terugkerend',
-    'Reden: software-, support-, service- en garantieovereenkomsten, gespreide betaling bij aankoop, toebehoren en rollen.',
-    '',
-    'Door dit mandaat te ondertekenen geef je Hendrickx NV toestemming om betalingsopdrachten naar je bank te sturen. Je geeft je bank toestemming die bedragen af te schrijven volgens de opdrachten van Hendrickx NV.',
-    'Een verzoek tot terugbetaling kun je bij je bank indienen binnen acht weken na de afschrijving. Vraag je bank naar de voorwaarden en je rechten.',
-    '',
-    'Datum: ' + customer.date,
-    'Plaats: ' + customer.place,
-  ].join('\n'));
-  mandate.signature('Handtekening rekeninghouder / klant');
-  return { order: orderPdf.output(), mandate: mandate.output() };
+  const [main, , service, , sepa] = document.getPages();
+  const center = (page, value, left, y, width) => write(page,value,left,y,width,{center:true});
+  center(main,date.order,432,195,105);
+  center(main,date.delivery,190,282,116);
+  write(main,customer.vat,192,221,112);
+  write(main,customer.phone,192,252,112);
+  write(main,customer.email,106,295,198);
+  const address = customer.postcode + ' ' + customer.city + ' · ' + customer.country;
+  for (const [top, lead] of [[222, 12], [278, 8]]) {
+    for (const [i, value] of [customer.company + ' · ' + customer.name, customer.address, address].entries()) {
+      write(main,value,313,top+i*lead,220,{size:lead === 8 ? 7.5 : 9});
+    }
+  }
+  for (const y of [348,362,377,391,...(order.blackbox?[405]:[])]) center(main,order.quantity,52,y,48);
+  for (const [y, unit] of [[348,39500],[377,59500],[391,9500]]) center(main,euro(unit*order.quantity),489,y,48);
+  center(main,euro(order.net),489,563,48);
+  for (const [left,width,value] of [[52,100,order.net],[153,75,vat],[230,77,total],[309,123,deposit],[434,103,remaining]]) {
+    center(main,euro(value),left,633,width);
+  }
+
+  center(service,'Vanaf '+date.first,327,79,96);
+  center(service,'Vanaf '+date.second,438,79,96);
+  for (const y of [94,108,123,137,152,...(order.blackbox?[166]:[])]) center(service,order.quantity,52,y,48);
+  write(service,euro(order.month*12),383,123,54);
+  if (order.blackbox) write(service,euro(15600*order.quantity),383,166,54);
+  for (const [value,x,y] of [['50%',160,521],[euro(deposit),242,521],[euro(remaining),242,535],[euro(order.net),239,647],[euro(vat),242,662]]) {
+    write(service,value,x,y,94);
+  }
+
+  for (const [value,x,y] of [[customer.holder,185,195],[customer.company,185,295],[customer.address,185,348],
+    [customer.postcode+' '+customer.city,185,391],[customer.country,185,434],[customer.iban,185,478],
+    [customer.bic,185,520],[date.order,119,744],[customer.place,119,763]]) {
+    write(sepa,value,x,y,340);
+  }
+  return document.save();
+}
+
+export async function orderDocument(customer, order) {
+  const file = order.blackbox ? 'dish-hendrickx-met-fdm.pdf' : 'dish-hendrickx.pdf';
+  const response = await fetch(new URL('./assets/' + file, import.meta.url));
+  if (!response.ok) throw new Error('Could not load order template');
+  return fillOrderTemplate(await loadLibrary(), await response.arrayBuffer(), customer, order);
 }

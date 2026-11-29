@@ -1,5 +1,5 @@
 # KassaKompas testsiteback-up
 
-Broncommit cdf8644b1f658e5d1717949c9e5ecc0a8e3dd2b5.
+Broncommit 4b46cfb7c697d9aa1f5e2fb2fb7d244946bc42f9.
 
-Testproces voor een DISH-bestelbon en SEPA-mandaat met PDF-download, Signing Box en e-mailconcept.
+Originele Hendrickx-bestelbon met geïntegreerd SEPA-mandaat, 50% voorschot en automatische datums.
