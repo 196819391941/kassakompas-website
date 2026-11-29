@@ -1,5 +1,5 @@
 # KassaKompas testsiteback-up
 
-Broncommit ab079171f876c2bffe6216adfa0a1102212d881b.
+Broncommit 9082ac6c50eed1c91e5643c09fa5f630cf00d2f8.
 
-Vaste richtprijsknop linksonder.
+Richtprijsknop verschijnt bij scrollen, met twee vaste plekken op Home.

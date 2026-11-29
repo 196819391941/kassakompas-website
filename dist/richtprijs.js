@@ -82,14 +82,9 @@ const copy = {
   },
 }[language];
 
-const entry = {
-  nl: ['Bereken je richtprijs', 'Een kassasysteem dat past'],
-  fr: ['Estimez votre budget', 'Un système de caisse adapté'],
-  en: ['Calculate your estimate', 'A POS system that fits'],
-};
-const [label, homeHeading] = entry[language];
+const label = { nl: 'Bereken je richtprijs', fr: 'Estimez votre budget', en: 'Calculate your estimate' }[language];
 const page = document.documentElement.dataset.languagePage;
-const sectorIndex = ['index.html', 'horeca.html', 'retail.html'].indexOf(page);
+const isHome = page === 'index.html';
 const sectorGrids = {
   'horeca.html': '.categories:has(> .sector-control)',
   'retail.html': '.sectors:has(> .sector)',
@@ -117,9 +112,7 @@ const anchor = isPricingPage
   ? document.querySelector('main > .price-faq:last-child > .wrap')
   : isSectorPage
   ? contact || document.querySelector('main > :last-child .wrap')
-  : sectorIndex === 0
-    ? [...document.querySelectorAll('h2')].find(heading => heading.textContent.replace(/\s+/g, ' ').trim().startsWith(homeHeading))
-    : document.querySelector(sectorGrids[page]);
+  : document.querySelector(sectorGrids[page]);
 if (copy) {
   const stylesheet = document.createElement('link');
   stylesheet.rel = 'stylesheet';
@@ -141,10 +134,32 @@ if (copy) {
   } else if (anchor) {
     anchor.after(trigger);
   }
+  const homeTriggers = [];
+  if (isHome) {
+    const demo = document.querySelector('button[aria-controls="kiosk-demo-video"]');
+    const advice = document.querySelector('.cta-grid > a.btn[href*="/contact/"]');
+    for (const [existing, before] of [[demo, false], [advice, true]]) {
+      if (!existing) continue;
+      const button = trigger.cloneNode(true);
+      const actions = document.createElement('div');
+      actions.className = 'estimate-home-actions';
+      existing.before(actions);
+      actions.append(...(before ? [button, existing] : [existing, button]));
+      homeTriggers.push(button);
+    }
+  }
   const floatingTrigger = trigger.cloneNode(true);
   floatingTrigger.className = 'estimate-trigger estimate-trigger-floating';
   if (document.querySelector('.request-rail')) floatingTrigger.classList.add('estimate-trigger-above-rail');
+  floatingTrigger.inert = true;
   document.body.append(floatingTrigger);
+  function updateFloatingTrigger() {
+    const visible = window.scrollY > 24;
+    floatingTrigger.classList.toggle('is-visible', visible);
+    floatingTrigger.inert = !visible;
+  }
+  window.addEventListener('scroll', updateFloatingTrigger, { passive: true });
+  updateFloatingTrigger();
   const dialog = document.createElement('dialog');
   dialog.className = 'estimate-dialog';
   dialog.setAttribute('aria-labelledby', 'estimate-heading');
@@ -301,7 +316,7 @@ if (copy) {
     dialog.showModal();
     dialog.querySelector('h2').focus();
   }
-  trigger.addEventListener('click', openEstimate);
+  for (const button of [trigger, ...homeTriggers]) button.addEventListener('click', openEstimate);
   floatingTrigger.addEventListener('click', openEstimate);
   dialog.addEventListener('close', () => opener.focus());
   document.body.append(dialog);
