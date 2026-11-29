@@ -62,7 +62,7 @@ if (header && primary && languages) {
 }
 
 const estimatePage = document.documentElement.dataset.languagePage;
-if (/^(?:index|horeca|retail)\.html$|^(?:horeca|retail)\/[^/]+\/index\.html$/.test(estimatePage)) {
+if (estimatePage === 'prijzen/index.html' || /^(?:index|horeca|retail)\.html$|^(?:horeca|retail)\/[^/]+\/index\.html$/.test(estimatePage)) {
   import('/richtprijs.js');
 }
 

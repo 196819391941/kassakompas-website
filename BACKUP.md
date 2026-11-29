@@ -1,5 +1,5 @@
 # KassaKompas testsiteback-up
 
-Broncommit e577e42c564bbc55ac6203fd9aba0bc761ea6612.
+Broncommit 591cd99f6a487afcc751e3c24811491dfe70f5ab.
 
-Richtprijsknop op 39 sectorpagina’s met vooraf gekozen sector.
+Richtprijsknop onderaan Prijzen en dezelfde oranje kleur voor Demo aanvragen.

@@ -110,9 +110,12 @@ const sectorDefaults = {
   'retail/biowinkels/index.html': 5,
   'retail/kapsalons-wellness/index.html': 6,
 };
+const isPricingPage = page === 'prijzen/index.html';
 const isSectorPage = Object.hasOwn(sectorDefaults, page);
 const contact = isSectorPage && document.querySelector('main > :last-child a.btn[href*="/contact/"]');
-const anchor = isSectorPage
+const anchor = isPricingPage
+  ? document.querySelector('main > .price-faq:last-child > .wrap')
+  : isSectorPage
   ? contact || document.querySelector('main > :last-child .wrap')
   : sectorIndex === 0
     ? [...document.querySelectorAll('h2')].find(heading => heading.textContent.replace(/\s+/g, ' ').trim().startsWith(homeHeading))
@@ -133,7 +136,7 @@ if (anchor && copy) {
   if (contact) {
     trigger.classList.add('estimate-trigger-sector');
     contact.before(trigger);
-  } else if (isSectorPage) {
+  } else if (isSectorPage || isPricingPage) {
     anchor.append(trigger);
   } else {
     anchor.after(trigger);

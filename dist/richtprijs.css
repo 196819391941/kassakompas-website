@@ -59,3 +59,9 @@
 .estimate-dialog .estimate-gks a { color: #145d8c; text-decoration: underline; }
 
 .estimate-trigger-sector { margin-inline-end: .7rem; vertical-align: middle; }
+
+html[data-language-page="prijzen/index.html"] .request-rail .request-demo {
+  background: #ff6920;
+  color: #fff;
+  text-shadow: 0 1px 2px #682700;
+}
