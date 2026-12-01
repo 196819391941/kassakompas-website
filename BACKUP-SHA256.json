@@ -308,5 +308,7 @@
   "scripts/build-i18n.py": "64db3ac013fb1d99f07a8acf6d433c73f9ead2fe3a6f19ee35ccfbac3184b499",
   "scripts/build-language-pilot.py": "c9633e60616726611d285f7227bc1307f1fc2f67c8786012cc776ef28b3059a4",
   "scripts/check-i18n.py": "2244cdac61203079169756691cae7150ac0379ae84d5cd5bc57b0c2fb7d473e2",
-  "scripts/i18n-runtime.template.js": "a2bc418897cb06733d024b9bdf2820cc844d387382b55e8f78d9d57f8f33b6ed"
+  "scripts/i18n-runtime.template.js": "a2bc418897cb06733d024b9bdf2820cc844d387382b55e8f78d9d57f8f33b6ed",
+  "dist/robots.txt": "69171aaa136ad6b789fcaebd9a1f7fd60aea9521407f60e96bec0c43944448e9",
+  "dist/sitemap.xml": "e304e082959f7d6f01c4997bc1c8cf48dccaf9325e4d511a6eafa1db8f8f1af1"
 }
