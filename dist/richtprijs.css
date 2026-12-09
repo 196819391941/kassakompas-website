@@ -1,0 +1,116 @@
+.estimate-trigger, .estimate-dialog .estimate-primary {
+  display: inline-block;
+  background: #145d8c;
+  color: white;
+  border: 1px solid #145d8c;
+  border-radius: 6px;
+  padding: .7rem 1rem;
+  font: inherit;
+  font-weight: 700;
+  text-decoration: none;
+  cursor: pointer;
+}
+.estimate-trigger { margin-block: .6rem 1rem; }
+.estimate-trigger[hidden] { display: none; }
+.estimate-dialog {
+  position: fixed;
+  width: min(36rem, calc(100% - 2rem));
+  max-height: calc(100dvh - 2rem);
+  overflow: auto;
+  padding: clamp(1rem, 4vw, 2rem);
+  border: 0;
+  border-radius: 12px;
+  color: #173e63;
+  background: #fff;
+  box-shadow: 0 12px 50px #173e6333;
+}
+.estimate-dialog::backdrop { background: #0d243cb0; }
+.estimate-dialog h2 { margin: 0 0 1rem; font-size: clamp(1.35rem, 4vw, 1.8rem); }
+.estimate-dialog .estimate-progress { margin: 0 0 .4rem; font-size: .85rem; }
+.estimate-dialog fieldset { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr)); gap: .5rem; padding: 0; border: 0; margin: 0; }
+.estimate-dialog label { display: flex; gap: .6rem; align-items: center; min-height: 44px; padding: .45rem .65rem; border: 1px solid #d6e2ed; border-radius: 6px; cursor: pointer; }
+.estimate-dialog input { accent-color: #145d8c; margin: 0; }
+.estimate-dialog .estimate-actions { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: .6rem; margin-top: 1rem; }
+.estimate-dialog button:not(.estimate-primary) { color: #173e63; background: #fff; border: 1px solid #d6e2ed; border-radius: 6px; min-height: 44px; padding: .45rem .75rem; font: inherit; cursor: pointer; }
+.estimate-dialog .estimate-close { position: absolute; right: .7rem; top: .7rem; }
+.estimate-dialog .estimate-total strong { display: block; font-size: 2rem; }
+.estimate-dialog .estimate-group { margin-bottom: .85rem; }
+.estimate-dialog fieldset legend { margin-bottom: .35rem; }
+.estimate-dialog label img { flex: none; object-fit: contain; }
+.estimate-dialog label:has(input:checked) { border-color: #145d8c; background: #edf5fa; }
+.estimate-dialog .estimate-select { justify-content: space-between; margin-bottom: .85rem; }
+.estimate-dialog select { font: inherit; min-width: 4rem; }
+.estimate-dialog .estimate-primary:disabled { opacity: .55; cursor: default; }
+.estimate-dialog .estimate-total, .estimate-dialog .estimate-gks, .estimate-dialog .estimate-demo {
+  padding: .8rem 1rem;
+  border-radius: 8px;
+  background: #edf5fa;
+}
+.estimate-dialog .estimate-demo { border: 1px solid #d6e2ed; background: #f6f9fc; }
+.estimate-dialog .estimate-demo h3 { margin: 0; }
+.estimate-dialog .estimate-demo p { margin-top: .35rem; }
+.estimate-trigger { display: inline-flex; align-items: center; gap: .55em; background: #ff6920; border-color: #ff6920; color: #fff; text-shadow: 0 1px 2px #682700; }
+.estimate-trigger span { font-size: 1.15em; line-height: 1; }
+.estimate-dialog .estimate-base { padding: .65rem .8rem; background: #edf5fa; border-radius: 6px; }
+.estimate-trigger:hover { background: #f95e15; border-color: #f95e15; }
+.estimate-dialog .estimate-year, .estimate-dialog .estimate-gks { margin-top: .85rem; }
+.estimate-dialog .estimate-gks p { margin: 0 0 .55rem; }
+.estimate-dialog .estimate-gks time { font-weight: 750; }
+.estimate-dialog .estimate-gks a { color: #145d8c; text-decoration: underline; }
+
+.estimate-trigger-sector { margin-inline-end: .7rem; vertical-align: middle; }
+
+html[data-language-page="prijzen/index.html"] .request-rail .request-demo {
+  background: #ff6920;
+  color: #fff;
+  text-shadow: 0 1px 2px #682700;
+}
+
+.estimate-trigger-floating {
+  position: fixed;
+  z-index: 19;
+  left: max(16px, env(safe-area-inset-left));
+  bottom: calc(24px + env(safe-area-inset-bottom));
+  margin: 0;
+  font-size: 1rem;
+  min-height: 52px;
+  padding-inline: 1.1rem;
+  box-shadow: 0 3px 12px #173e6333;
+}
+@media (max-width: 1000px) {
+  .estimate-trigger-floating.estimate-trigger-above-rail {
+    bottom: calc(5.5rem + env(safe-area-inset-bottom));
+  }
+}
+
+.estimate-home-actions {
+  display: inline-grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: .65rem;
+  max-width: 100%;
+  vertical-align: middle;
+}
+.estimate-home-actions > :is(.estimate-trigger, .btn) {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 0;
+  margin: 0;
+  text-align: center;
+  white-space: normal;
+}
+@media (max-width: 560px) {
+  .estimate-home-actions {
+    grid-template-columns: minmax(0, 1fr);
+    grid-auto-rows: 1fr;
+  }
+}
+.estimate-trigger-floating {
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity .95s ease-in-out, visibility 0s linear .95s;
+}
+.estimate-trigger-floating.is-visible { opacity: 1; visibility: visible; transition-delay: 0s; }
+@media (prefers-reduced-motion: reduce) {
+  .estimate-trigger-floating { transition: none; }
+}
