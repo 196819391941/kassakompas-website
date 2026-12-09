@@ -1,0 +1,70 @@
+dialog.email-choice {
+  width: min(26rem, calc(100% - 2rem));
+  max-width: none;
+  padding: clamp(1rem, 5vw, 1.75rem);
+  border: 1px solid #d5e0e8;
+  border-radius: .85rem;
+  background: #fff;
+  color: #17314a;
+  box-shadow: 0 1rem 3rem #14283b33;
+  font: 1rem/1.5 system-ui, sans-serif;
+  box-sizing: border-box;
+}
+
+.email-choice::backdrop {
+  background: #13293e66;
+}
+
+.email-choice h2 {
+  margin: 0 0 .4rem;
+  font-size: 1.35rem;
+  line-height: 1.3;
+}
+
+.email-choice-address {
+  margin: 0 0 1rem;
+  overflow-wrap: anywhere;
+  user-select: text;
+}
+
+.email-choice-options {
+  display: grid;
+  gap: .5rem;
+}
+
+.email-choice-options a,
+.email-choice button {
+  display: block;
+  padding: .55rem .85rem;
+  border: 1px solid #d5e0e8;
+  border-radius: .4rem;
+  background: #f5f8fb;
+  color: #174e76;
+  font: inherit;
+  text-align: left;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.email-choice-options :is(a, button):hover,
+.email-choice button:hover {
+  background: #e9f1f8;
+}
+
+.email-choice-options :is(a, button):focus-visible,
+.email-choice button:focus-visible {
+  outline: 2px solid #17659b;
+  outline-offset: 2px;
+}
+
+.email-choice-status {
+  min-height: 1.5em;
+  margin: .45rem 0;
+  font-size: .9rem;
+}
+
+.email-choice form {
+  display: flex;
+  justify-content: flex-end;
+  margin: 0;
+}
