@@ -1,0 +1,19 @@
+.contact-email {
+  user-select: text;
+}
+
+.copy-email {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: #17659b;
+  font: inherit;
+  font-size: .9rem;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.copy-email-status {
+  display: block;
+  font-size: .9rem;
+}
