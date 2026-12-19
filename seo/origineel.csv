@@ -1,0 +1,102 @@
+﻿Variant;Schrijfwijze;Groep;Match;Aantal;Vertoningen;Klikken;EUR;Conversies
+kassa detailhandel;kassa detailhandel;Retail Kassa;Exact match;1;0.0;0.0;0.0;0.0
+kassasystemen winkel;kassasystemen winkel;Retail Kassa;Exact match;1;0.0;0.0;0.0;0.0
+retail kassa;retail kassa;Retail Kassa;Exact match;1;0.0;0.0;0.0;0.0
+kassasysteem detailhandel;kassasysteem detailhandel;Retail Kassa;Exact match, Broad match;2;0.0;0.0;0.0;0.0
+kassasysteem groothandel;kassasysteem groothandel;Retail Kassa;Exact match;1;0.0;0.0;0.0;0.0
+kassa retail;kassa retail;Retail Kassa;Exact match;1;0.0;0.0;0.0;0.0
+detailhandel kassasysteem;detailhandel kassasysteem;Retail Kassa;Exact match, Broad match;2;0.0;0.0;0.0;0.0
+kassa groothandel;kassa groothandel;Retail Kassa;Broad match, Exact match;2;0.0;0.0;0.0;0.0
+kassasysteem winkel;kassasysteem winkel;Retail Kassa;Broad match, Exact match;2;0.0;0.0;0.0;0.0
+kassasystemen retail;kassasystemen retail;Retail Kassa;Exact match;1;0.0;0.0;0.0;0.0
+kassasystemen detailhandel;kassasystemen detailhandel;Retail Kassa;Exact match;1;0.0;0.0;0.0;0.0
+winkel kassasysteem;winkel kassasysteem;Retail Kassa;Exact match, Broad match;2;0.0;0.0;0.0;0.0
+detailhandel kassasystemen;detailhandel kassasystemen;Retail Kassa;Exact match;1;0.0;0.0;0.0;0.0
+kassasystemen groothandel;kassasystemen groothandel;Retail Kassa;Exact match;1;0.0;0.0;0.0;0.0
+kassasysteem retail;kassasysteem retail;Retail Kassa;Exact match, Broad match;2;0.0;0.0;0.0;0.0
+groothandel kassasysteem;groothandel kassasysteem;Retail Kassa;Exact match;1;0.0;0.0;0.0;0.0
+detailhandel kassa;detailhandel kassa;Retail Kassa;Exact match;1;0.0;0.0;0.0;0.0
+kassa winkel;kassa winkel;Retail Kassa;Exact match, Broad match;2;0.0;0.0;0.0;0.0
+winkel kassa;winkel kassa;Retail Kassa;Broad match, Exact match;2;0.0;0.0;0.0;0.0
+groothandel kassa;groothandel kassa;Retail Kassa;Exact match;1;0.0;0.0;0.0;0.0
+groothandel kassasystemen;groothandel kassasystemen;Retail Kassa;Exact match;1;0.0;0.0;0.0;0.0
+retail kassasysteem;retail kassasysteem;Retail Kassa;Exact match;1;0.0;0.0;0.0;0.0
+winkel kassasystemen;winkel kassasystemen;Retail Kassa;Exact match;1;0.0;0.0;0.0;0.0
+retail kassasystemen;retail kassasystemen;Retail Kassa;Exact match;1;0.0;0.0;0.0;0.0
+kassasysteem webshop;kassasysteem webshop;Webshop Kassa;Broad match, Exact match;2;0.0;0.0;0.0;0.0
+woocommerce kassasysteem;woocommerce kassasysteem;Webshop Kassa;Broad match, Exact match;2;0.0;0.0;0.0;0.0
+aankoopsysteem webshop;aankoopsysteem webshop;Webshop Kassa;Exact match, Broad match;2;0.0;0.0;0.0;0.0
+e-commerce kassa;e-commerce kassa;Webshop Kassa;Exact match, Broad match;2;0.0;0.0;0.0;0.0
+kassa webshop;kassa webshop;Webshop Kassa;Exact match, Broad match;2;4.0;0.0;0.0;0.0
+kassasysteem woocommerce;kassasysteem woocommerce;Webshop Kassa;Broad match, Exact match;2;1.0;0.0;0.0;0.0
+e-commerce kassasysteem;e-commerce kassasysteem;Webshop Kassa;Exact match;1;0.0;0.0;0.0;0.0
+webshop kassasysteem;webshop kassasysteem;Webshop Kassa;Broad match, Exact match;2;0.0;0.0;0.0;0.0
+webshop kassa;webshop kassa;Webshop Kassa;Exact match, Broad match;2;0.0;0.0;0.0;0.0
+webshop aankoopsysteem;webshop aankoopsysteem;Webshop Kassa;Exact match;1;0.0;0.0;0.0;0.0
+kassa e-commerce;kassa e-commerce;Webshop Kassa;Exact match;1;0.0;0.0;0.0;0.0
+kassasysteem e-commerce;kassasysteem e-commerce;Webshop Kassa;Exact match;1;0.0;0.0;0.0;0.0
+kassasystemen;kassasystemen;Kassa - Algemeen;Broad match, Exact match;2;2.0;1.0;0.22;0.0
+kassa;kassa;Kassa - Algemeen;Exact match, Broad match;2;240.0;4.0;11.3;1.0
+kassa's;kassa's;Kassa - Algemeen;Exact match;1;0.0;0.0;0.0;0.0
+kassasysteem;kassasysteem;Kassa - Algemeen;Exact match, Broad match;2;27.0;0.0;0.0;0.0
+pos systeem;pos systeem;Kassa - Algemeen;Exact match, Broad match;2;0.0;0.0;0.0;0.0
+kassa frituur;kassa frituur;Horeca Kassa;Exact match;1;0.0;0.0;0.0;0.0
+kassasysteem frituur;kassasysteem frituur;Horeca Kassa;Exact match;1;0.0;0.0;0.0;0.0
+kassasystemen restaurant;kassasystemen restaurant;Horeca Kassa;Exact match;1;0.0;0.0;0.0;0.0
+kassasysteem horeca;kassasysteem horeca;Horeca Kassa;Broad match, Exact match;2;0.0;0.0;0.0;0.0
+kassasysteem takeaway;kassasysteem takeaway;Horeca Kassa;Exact match;1;0.0;0.0;0.0;0.0
+geregistreerd kassasysteem;geregistreerd kassasysteem;Horeca Kassa;Exact match, Broad match;2;0.0;0.0;0.0;0.0
+kassasysteem geregistreerd;kassasysteem geregistreerd;Horeca Kassa;Exact match;1;0.0;0.0;0.0;0.0
+kassasytemen cafetaria;kassasystemen cafetaria;Horeca Kassa;Exact match;1;0.0;0.0;0.0;0.0
+thuisbezorg kassa;thuisbezorg kassa;Horeca Kassa;Exact match;1;0.0;0.0;0.0;0.0
+kassa's horeca;kassa's horeca;Horeca Kassa;Exact match;1;0.0;0.0;0.0;0.0
+kassasystemen voor frituur;kassasystemen voor frituur;Horeca Kassa;Exact match;1;0.0;0.0;0.0;0.0
+blackbox met kassasysteem;blackbox met kassasysteem;Horeca Kassa;Exact match;1;0.0;0.0;0.0;0.0
+kassa cafetaria;kassa cafetaria;Horeca Kassa;Exact match;1;0.0;0.0;0.0;0.0
+café kassasystemen;café kassasystemen;Horeca Kassa;Exact match;1;0.0;0.0;0.0;0.0
+kassa met blackbox;kassa met blackbox;Horeca Kassa;Broad match, Exact match;2;0.0;0.0;0.0;0.0
+kassasystemen voor frituren;kassasystemen voor frituren;Horeca Kassa;Exact match;1;0.0;0.0;0.0;0.0
+restaurant kassa;restaurant kassa;Horeca Kassa;Exact match;1;0.0;0.0;0.0;0.0
+witte kassa;witte kassa;Horeca Kassa;Broad match, Exact match;2;0.0;0.0;0.0;0.0
+kassasysteem café;kassasysteem café;Horeca Kassa;Exact match;1;0.0;0.0;0.0;0.0
+de witte kassa;de witte kassa;Horeca Kassa;Exact match;1;0.0;0.0;0.0;0.0
+frituur kassasysteem;frituur kassasysteem;Horeca Kassa;Exact match;1;0.0;0.0;0.0;0.0
+takeaway kassa;takeaway kassa;Horeca Kassa;Exact match;1;0.0;0.0;0.0;0.0
+restaurant kassa's;restaurant kassa's;Horeca Kassa;Exact match;1;0.0;0.0;0.0;0.0
+kassasystemen horeca;kassasystemen horeca;Horeca Kassa;Exact match, Broad match;2;0.0;0.0;0.0;0.0
+horeca kassasystemen;horeca kassasystemen;Horeca Kassa;Exact match;1;0.0;0.0;0.0;0.0
+kassasysteem restaurant;kassasysteem restaurant;Horeca Kassa;Exact match;1;0.0;0.0;0.0;0.0
+horeca kassasysteem;horeca kassasysteem;Horeca Kassa;Exact match, Broad match;2;0.0;0.0;0.0;0.0
+kassa takeaway;kassa takeaway;Horeca Kassa;Exact match;1;0.0;0.0;0.0;0.0
+kassa horeca;kassa horeca;Horeca Kassa;Broad match, Exact match;2;0.0;0.0;0.0;0.0
+kassasysteem hotel;kassasysteem hotel;Horeca Kassa;Exact match;1;0.0;0.0;0.0;0.0
+kassasysteem cafetaria;kassasysteem cafetaria;Horeca Kassa;Exact match;1;0.0;0.0;0.0;0.0
+kassasystemen café;kassasystemen café;Horeca Kassa;Exact match;1;0.0;0.0;0.0;0.0
+kassasystemen frituur;kassasystemen frituur;Horeca Kassa;Exact match;1;0.0;0.0;0.0;0.0
+frituur kassasystemen;frituur kassasystemen;Horeca Kassa;Exact match;1;0.0;0.0;0.0;0.0
+kassa's restaurant;kassa's restaurant;Horeca Kassa;Exact match;1;0.0;0.0;0.0;0.0
+geregistreerde kassa;geregistreerde kassa;Horeca Kassa;Exact match, Broad match;2;0.0;0.0;0.0;0.0
+thuisbezorgd kassasysteem;thuisbezorgd kassasysteem;Horeca Kassa;Exact match, Broad match;2;0.0;0.0;0.0;0.0
+cafetaria kassasystemen;cafetaria kassasystemen;Horeca Kassa;Exact match;1;0.0;0.0;0.0;0.0
+restaurant kassasysteem;restaurant kassasysteem;Horeca Kassa;Exact match;1;0.0;0.0;0.0;0.0
+kassa thuisbezorgd;kassa thuisbezorgd;Horeca Kassa;Exact match;1;0.0;0.0;0.0;0.0
+horeca kassa;horeca kassa;Horeca Kassa;Exact match;1;0.0;0.0;0.0;0.0
+horeca kassa's;horeca kassa's;Horeca Kassa;Exact match;1;0.0;0.0;0.0;0.0
+hotel kassasysteem;hotel kassasysteem;Horeca Kassa;Exact match;1;0.0;0.0;0.0;0.0
+café kassasysteem;café kassasysteem;Horeca Kassa;Exact match;1;0.0;0.0;0.0;0.0
+takeaway kassasysteem;takeaway kassasysteem;Horeca Kassa;Exact match;1;0.0;0.0;0.0;0.0
+blackbox met kassa;blackbox met kassa;Horeca Kassa;Exact match;1;0.0;0.0;0.0;0.0
+kassa geregistreerd;kassa geregistreerd;Horeca Kassa;Exact match;1;0.0;0.0;0.0;0.0
+frituur kassa;frituur kassa;Horeca Kassa;Exact match;1;0.0;0.0;0.0;0.0
+cafetaria kassasysteem;cafetaria kassasysteem;Horeca Kassa;Exact match;1;0.0;0.0;0.0;0.0
+frituur kassa's;frituur kassa's;Horeca Kassa;Exact match;1;0.0;0.0;0.0;0.0
+cafetaria kassa;cafetaria kassa;Horeca Kassa;Exact match;1;0.0;0.0;0.0;0.0
+horeca tablet kassasysteem;horeca tablet kassasysteem;Horeca Kassa;Exact match;1;0.0;0.0;0.0;0.0
+handheld kassasysteem;handheld kassasysteem;Horeca Kassa;Exact match;1;0.0;0.0;0.0;0.0
+kassasystemen voor frituristen;kassasystemen voor frituristen;Horeca Kassa;Exact match;1;0.0;0.0;0.0;0.0
+kassa restaurant;kassa restaurant;Horeca Kassa;Exact match;1;0.0;0.0;0.0;0.0
+kassa café;kassa café;Horeca Kassa;Exact match;1;0.0;0.0;0.0;0.0
+café kassa;café kassa;Horeca Kassa;Exact match;1;0.0;0.0;0.0;0.0
+kassasysteem met blackbox;kassasysteem met blackbox;Horeca Kassa;Exact match;1;0.0;0.0;0.0;0.0
+restaurant kassasystemen;restaurant kassasystemen;Horeca Kassa;Exact match;1;0.0;0.0;0.0;0.0
+kassasysteem thuisbezorg;kassasysteem thuisbezorg;Horeca Kassa;Exact match;1;0.0;0.0;0.0;0.0

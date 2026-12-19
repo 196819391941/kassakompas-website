@@ -1,390 +1,1989 @@
 <?xml version='1.0' encoding='utf-8'?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://kassakompas.be/werkgebied/</loc>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://kassakompas.be/werkgebied/" />
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://kassakompas.be/fr/zone-intervention/" />
+    <xhtml:link rel="alternate" hreflang="en-BE" href="https://kassakompas.be/en/service-area/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kassakompas.be/werkgebied/" />
+  </url>
+  <url>
+    <loc>https://kassakompas.be/fr/zone-intervention/</loc>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://kassakompas.be/werkgebied/" />
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://kassakompas.be/fr/zone-intervention/" />
+    <xhtml:link rel="alternate" hreflang="en-BE" href="https://kassakompas.be/en/service-area/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kassakompas.be/werkgebied/" />
+  </url>
+  <url>
+    <loc>https://kassakompas.be/en/service-area/</loc>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://kassakompas.be/werkgebied/" />
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://kassakompas.be/fr/zone-intervention/" />
+    <xhtml:link rel="alternate" hreflang="en-BE" href="https://kassakompas.be/en/service-area/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kassakompas.be/werkgebied/" />
+  </url>
   <url>
     <loc>https://kassakompas.be/</loc>
-  </url>
-  <url>
-    <loc>https://kassakompas.be/contact/</loc>
-  </url>
-  <url>
-    <loc>https://kassakompas.be/en/</loc>
-  </url>
-  <url>
-    <loc>https://kassakompas.be/en/about-us/</loc>
-  </url>
-  <url>
-    <loc>https://kassakompas.be/en/contact/</loc>
-  </url>
-  <url>
-    <loc>https://kassakompas.be/en/hospitality/</loc>
-  </url>
-  <url>
-    <loc>https://kassakompas.be/en/hospitality/bars-clubs/</loc>
-  </url>
-  <url>
-    <loc>https://kassakompas.be/en/hospitality/coffee-shops/</loc>
-  </url>
-  <url>
-    <loc>https://kassakompas.be/en/hospitality/fast-food/</loc>
-  </url>
-  <url>
-    <loc>https://kassakompas.be/en/hospitality/hotels/</loc>
-  </url>
-  <url>
-    <loc>https://kassakompas.be/en/hospitality/restaurants/</loc>
-  </url>
-  <url>
-    <loc>https://kassakompas.be/en/hospitality/theme-parks/</loc>
-  </url>
-  <url>
-    <loc>https://kassakompas.be/en/integrations/accounting/</loc>
-  </url>
-  <url>
-    <loc>https://kassakompas.be/en/integrations/mobile-ordering/</loc>
-  </url>
-  <url>
-    <loc>https://kassakompas.be/en/integrations/payments/</loc>
-  </url>
-  <url>
-    <loc>https://kassakompas.be/en/integrations/webshop/</loc>
-  </url>
-  <url>
-    <loc>https://kassakompas.be/en/pricing/</loc>
-  </url>
-  <url>
-    <loc>https://kassakompas.be/en/retail/</loc>
-  </url>
-  <url>
-    <loc>https://kassakompas.be/en/retail/bakeries/</loc>
-  </url>
-  <url>
-    <loc>https://kassakompas.be/en/retail/butchers-fishmongers/</loc>
-  </url>
-  <url>
-    <loc>https://kassakompas.be/en/retail/fashion/</loc>
-  </url>
-  <url>
-    <loc>https://kassakompas.be/en/retail/hair-beauty/</loc>
-  </url>
-  <url>
-    <loc>https://kassakompas.be/en/retail/jewellers/</loc>
-  </url>
-  <url>
-    <loc>https://kassakompas.be/en/retail/organic-shops/</loc>
-  </url>
-  <url>
-    <loc>https://kassakompas.be/en/retail/supermarkets/</loc>
-  </url>
-  <url>
-    <loc>https://kassakompas.be/en/shop/</loc>
-  </url>
-  <url>
-    <loc>https://kassakompas.be/en/shop/complete-hapos-pos/</loc>
-  </url>
-  <url>
-    <loc>https://kassakompas.be/en/shop/dibal-dpos400/</loc>
-  </url>
-  <url>
-    <loc>https://kassakompas.be/en/shop/epson-bonprinter/</loc>
-  </url>
-  <url>
-    <loc>https://kassakompas.be/en/shop/extra-kassalicentie/</loc>
-  </url>
-  <url>
-    <loc>https://kassakompas.be/en/shop/geldlade/</loc>
-  </url>
-  <url>
-    <loc>https://kassakompas.be/en/shop/huur-kassabundel/</loc>
-  </url>
-  <url>
-    <loc>https://kassakompas.be/en/shop/installatie/</loc>
-  </url>
-  <url>
-    <loc>https://kassakompas.be/en/shop/kassabundel/</loc>
-  </url>
-  <url>
-    <loc>https://kassakompas.be/en/shop/kassarollen/</loc>
-  </url>
-  <url>
-    <loc>https://kassakompas.be/en/shop/labelprinter/</loc>
-  </url>
-  <url>
-    <loc>https://kassakompas.be/en/shop/lifetime-licentie/</loc>
-  </url>
-  <url>
-    <loc>https://kassakompas.be/en/shop/los-touchscreen/</loc>
-  </url>
-  <url>
-    <loc>https://kassakompas.be/en/shop/pax-a77/</loc>
-  </url>
-  <url>
-    <loc>https://kassakompas.be/en/shop/premium-kassabundel/</loc>
-  </url>
-  <url>
-    <loc>https://kassakompas.be/en/shop/retail-jaarlicentie/</loc>
-  </url>
-  <url>
-    <loc>https://kassakompas.be/en/shop/retail-maandlicentie/</loc>
-  </url>
-  <url>
-    <loc>https://kassakompas.be/en/shop/touchscreen-klantendisplay/</loc>
-  </url>
-  <url>
-    <loc>https://kassakompas.be/en/shop/touchscreen-slim-lcd/</loc>
-  </url>
-  <url>
-    <loc>https://kassakompas.be/en/software-integrations/</loc>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://kassakompas.be/" />
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://kassakompas.be/fr/" />
+    <xhtml:link rel="alternate" hreflang="en-BE" href="https://kassakompas.be/en/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kassakompas.be/" />
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/chapeau-ijscreme.png</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/dish-kassa-2.png?v=origineel</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/demo/bestelzuil.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/seo/medewerker-rekent-af-met-een-digitaal-kassasysteem-in-een-kledingwinkel-bb18a69c7b.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/seo/sfeervol-horeca-interieur-met-tafels-en-warme-verlichting-43559ed9ce.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/orderman7_0.png</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://kassakompas.be/fr/</loc>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://kassakompas.be/" />
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://kassakompas.be/fr/" />
+    <xhtml:link rel="alternate" hreflang="en-BE" href="https://kassakompas.be/en/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kassakompas.be/" />
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/chapeau-ijscreme.png</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/dish-kassa-2.png?v=origineel</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/demo/bestelzuil.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/seo/medewerker-rekent-af-met-een-digitaal-kassasysteem-in-een-kledingwinkel-bb18a69c7b.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/seo/sfeervol-horeca-interieur-met-tafels-en-warme-verlichting-43559ed9ce.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/orderman7_0.png</image:loc>
+    </image:image>
   </url>
   <url>
-    <loc>https://kassakompas.be/fr/boutique/</loc>
-  </url>
-  <url>
-    <loc>https://kassakompas.be/fr/boutique/dibal-dpos400/</loc>
-  </url>
-  <url>
-    <loc>https://kassakompas.be/fr/boutique/epson-bonprinter/</loc>
-  </url>
-  <url>
-    <loc>https://kassakompas.be/fr/boutique/extra-kassalicentie/</loc>
-  </url>
-  <url>
-    <loc>https://kassakompas.be/fr/boutique/geldlade/</loc>
-  </url>
-  <url>
-    <loc>https://kassakompas.be/fr/boutique/huur-kassabundel/</loc>
-  </url>
-  <url>
-    <loc>https://kassakompas.be/fr/boutique/installatie/</loc>
-  </url>
-  <url>
-    <loc>https://kassakompas.be/fr/boutique/kassabundel/</loc>
-  </url>
-  <url>
-    <loc>https://kassakompas.be/fr/boutique/kassarollen/</loc>
-  </url>
-  <url>
-    <loc>https://kassakompas.be/fr/boutique/labelprinter/</loc>
-  </url>
-  <url>
-    <loc>https://kassakompas.be/fr/boutique/lifetime-licentie/</loc>
-  </url>
-  <url>
-    <loc>https://kassakompas.be/fr/boutique/los-touchscreen/</loc>
-  </url>
-  <url>
-    <loc>https://kassakompas.be/fr/boutique/pax-a77/</loc>
-  </url>
-  <url>
-    <loc>https://kassakompas.be/fr/boutique/premium-kassabundel/</loc>
-  </url>
-  <url>
-    <loc>https://kassakompas.be/fr/boutique/retail-jaarlicentie/</loc>
-  </url>
-  <url>
-    <loc>https://kassakompas.be/fr/boutique/retail-maandlicentie/</loc>
-  </url>
-  <url>
-    <loc>https://kassakompas.be/fr/boutique/touchscreen-klantendisplay/</loc>
-  </url>
-  <url>
-    <loc>https://kassakompas.be/fr/boutique/touchscreen-slim-lcd/</loc>
-  </url>
-  <url>
-    <loc>https://kassakompas.be/fr/commerce/</loc>
-  </url>
-  <url>
-    <loc>https://kassakompas.be/fr/commerce/bijouteries/</loc>
-  </url>
-  <url>
-    <loc>https://kassakompas.be/fr/commerce/boucheries-poissonneries/</loc>
-  </url>
-  <url>
-    <loc>https://kassakompas.be/fr/commerce/boulangeries/</loc>
-  </url>
-  <url>
-    <loc>https://kassakompas.be/fr/commerce/magasins-bio/</loc>
-  </url>
-  <url>
-    <loc>https://kassakompas.be/fr/commerce/mode/</loc>
-  </url>
-  <url>
-    <loc>https://kassakompas.be/fr/commerce/salons-coiffure-beaute/</loc>
-  </url>
-  <url>
-    <loc>https://kassakompas.be/fr/commerce/supermarches/</loc>
-  </url>
-  <url>
-    <loc>https://kassakompas.be/fr/contact/</loc>
-  </url>
-  <url>
-    <loc>https://kassakompas.be/fr/horeca/</loc>
-  </url>
-  <url>
-    <loc>https://kassakompas.be/fr/horeca/bars-clubs/</loc>
-  </url>
-  <url>
-    <loc>https://kassakompas.be/fr/horeca/cafes/</loc>
-  </url>
-  <url>
-    <loc>https://kassakompas.be/fr/horeca/hotels/</loc>
-  </url>
-  <url>
-    <loc>https://kassakompas.be/fr/horeca/parcs-attractions/</loc>
-  </url>
-  <url>
-    <loc>https://kassakompas.be/fr/horeca/restaurants/</loc>
-  </url>
-  <url>
-    <loc>https://kassakompas.be/fr/horeca/snacks-friteries/</loc>
-  </url>
-  <url>
-    <loc>https://kassakompas.be/fr/integrations/boutique-en-ligne/</loc>
-  </url>
-  <url>
-    <loc>https://kassakompas.be/fr/integrations/commande-mobile/</loc>
-  </url>
-  <url>
-    <loc>https://kassakompas.be/fr/integrations/comptabilite/</loc>
-  </url>
-  <url>
-    <loc>https://kassakompas.be/fr/integrations/paiements/</loc>
-  </url>
-  <url>
-    <loc>https://kassakompas.be/fr/logiciels-integrations/</loc>
-  </url>
-  <url>
-    <loc>https://kassakompas.be/fr/qui-sommes-nous/</loc>
-  </url>
-  <url>
-    <loc>https://kassakompas.be/fr/shop/caisse-hapos-complete/</loc>
-  </url>
-  <url>
-    <loc>https://kassakompas.be/fr/tarifs/</loc>
+    <loc>https://kassakompas.be/en/</loc>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://kassakompas.be/" />
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://kassakompas.be/fr/" />
+    <xhtml:link rel="alternate" hreflang="en-BE" href="https://kassakompas.be/en/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kassakompas.be/" />
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/chapeau-ijscreme.png</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/dish-kassa-2.png?v=origineel</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/demo/bestelzuil.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/seo/medewerker-rekent-af-met-een-digitaal-kassasysteem-in-een-kledingwinkel-bb18a69c7b.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/seo/sfeervol-horeca-interieur-met-tafels-en-warme-verlichting-43559ed9ce.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/orderman7_0.png</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://kassakompas.be/horeca</loc>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://kassakompas.be/horeca" />
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://kassakompas.be/fr/horeca/" />
+    <xhtml:link rel="alternate" hreflang="en-BE" href="https://kassakompas.be/en/hospitality/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kassakompas.be/horeca" />
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/horeca-kassasoftware-tablet-mobiel.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/demo/instapkassa.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/seo/tablet-met-horeca-kassasysteem-tijdens-restaurantbediening-2e83d92a21.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/seo/digitaal-tafelplan-op-kassasysteem-e98de453f0.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/seo/mobiel-horeca-ordertoestel-da7cd3670c.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/seo/zelfbedieningskiosk-voor-eten-bestellen-91dba166f4.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/seo/backoffice-rapportering-en-bedrijfsbeheer-6b29c68f8b.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/seo/sfeervol-restaurantinterieur-376c10e992.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/seo/restaurant-d6061000bc.png</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/seo/fastfood-en-frituur-e7bcb984ba.png</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/seo/koffiebar-b0ac5f335e.png</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/seo/bar-en-club-7f45ecd4d2.png</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/seo/hotel-525277abdf.png</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/seo/voorbeeld-van-een-kassaterminal-9cafbba9f8.webp</image:loc>
+    </image:image>
   </url>
   <url>
-    <loc>https://kassakompas.be/horeca/bars-clubs/</loc>
+    <loc>https://kassakompas.be/fr/horeca/</loc>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://kassakompas.be/horeca" />
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://kassakompas.be/fr/horeca/" />
+    <xhtml:link rel="alternate" hreflang="en-BE" href="https://kassakompas.be/en/hospitality/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kassakompas.be/horeca" />
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/horeca-kassasoftware-tablet-mobiel.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/demo/instapkassa.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/seo/tablet-met-horeca-kassasysteem-tijdens-restaurantbediening-2e83d92a21.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/seo/digitaal-tafelplan-op-kassasysteem-e98de453f0.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/seo/mobiel-horeca-ordertoestel-da7cd3670c.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/seo/zelfbedieningskiosk-voor-eten-bestellen-91dba166f4.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/seo/backoffice-rapportering-en-bedrijfsbeheer-6b29c68f8b.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/seo/sfeervol-restaurantinterieur-376c10e992.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/seo/restaurant-d6061000bc.png</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/seo/fastfood-en-frituur-e7bcb984ba.png</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/seo/koffiebar-b0ac5f335e.png</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/seo/bar-en-club-7f45ecd4d2.png</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/seo/hotel-525277abdf.png</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/seo/voorbeeld-van-een-kassaterminal-9cafbba9f8.webp</image:loc>
+    </image:image>
   </url>
   <url>
-    <loc>https://kassakompas.be/horeca/fastfood/</loc>
-  </url>
-  <url>
-    <loc>https://kassakompas.be/horeca/hotels/</loc>
-  </url>
-  <url>
-    <loc>https://kassakompas.be/horeca/koffiebars/</loc>
-  </url>
-  <url>
-    <loc>https://kassakompas.be/horeca/pretparken/</loc>
-  </url>
-  <url>
-    <loc>https://kassakompas.be/horeca/restaurants/</loc>
-  </url>
-  <url>
-    <loc>https://kassakompas.be/koppelingen</loc>
-  </url>
-  <url>
-    <loc>https://kassakompas.be/koppelingen/betaaloplossingen/</loc>
-  </url>
-  <url>
-    <loc>https://kassakompas.be/koppelingen/boekhouding/</loc>
-  </url>
-  <url>
-    <loc>https://kassakompas.be/koppelingen/mobiel-bestellen/</loc>
-  </url>
-  <url>
-    <loc>https://kassakompas.be/koppelingen/webshop/</loc>
-  </url>
-  <url>
-    <loc>https://kassakompas.be/over-ons/</loc>
-  </url>
-  <url>
-    <loc>https://kassakompas.be/prijzen/</loc>
+    <loc>https://kassakompas.be/en/hospitality/</loc>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://kassakompas.be/horeca" />
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://kassakompas.be/fr/horeca/" />
+    <xhtml:link rel="alternate" hreflang="en-BE" href="https://kassakompas.be/en/hospitality/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kassakompas.be/horeca" />
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/horeca-kassasoftware-tablet-mobiel.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/demo/instapkassa.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/seo/tablet-met-horeca-kassasysteem-tijdens-restaurantbediening-2e83d92a21.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/seo/digitaal-tafelplan-op-kassasysteem-e98de453f0.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/seo/mobiel-horeca-ordertoestel-da7cd3670c.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/seo/zelfbedieningskiosk-voor-eten-bestellen-91dba166f4.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/seo/backoffice-rapportering-en-bedrijfsbeheer-6b29c68f8b.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/seo/sfeervol-restaurantinterieur-376c10e992.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/seo/restaurant-d6061000bc.png</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/seo/fastfood-en-frituur-e7bcb984ba.png</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/seo/koffiebar-b0ac5f335e.png</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/seo/bar-en-club-7f45ecd4d2.png</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/seo/hotel-525277abdf.png</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/seo/voorbeeld-van-een-kassaterminal-9cafbba9f8.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://kassakompas.be/retail</loc>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://kassakompas.be/retail" />
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://kassakompas.be/fr/commerce/" />
+    <xhtml:link rel="alternate" hreflang="en-BE" href="https://kassakompas.be/en/retail/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kassakompas.be/retail" />
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/vectron-pos-8.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/seo/modern-hp-retail-kassasysteem-met-touchscreen-in-een-winkel-9a67036809.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/seo/voorbeeld-van-een-webshop-op-smartphone-en-een-online-winkelbeheeromgevi-a5570ada34.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/seo/backoffice-software-met-verkooprapporten-op-laptop-en-smartphone-a0cc264b05.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/seo/klant-betaalt-aan-een-toonbank-in-een-juwelierszaak-d1d58d5474.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/seo/touchscreen-kassasysteem-aan-de-toonbank-van-een-voedingswinkel-b1fef2a1a0.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kassakompas.be/fr/commerce/</loc>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://kassakompas.be/retail" />
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://kassakompas.be/fr/commerce/" />
+    <xhtml:link rel="alternate" hreflang="en-BE" href="https://kassakompas.be/en/retail/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kassakompas.be/retail" />
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/vectron-pos-8.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/seo/modern-hp-retail-kassasysteem-met-touchscreen-in-een-winkel-9a67036809.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/seo/voorbeeld-van-een-webshop-op-smartphone-en-een-online-winkelbeheeromgevi-a5570ada34.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/seo/backoffice-software-met-verkooprapporten-op-laptop-en-smartphone-a0cc264b05.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/seo/klant-betaalt-aan-een-toonbank-in-een-juwelierszaak-d1d58d5474.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/seo/touchscreen-kassasysteem-aan-de-toonbank-van-een-voedingswinkel-b1fef2a1a0.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kassakompas.be/en/retail/</loc>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://kassakompas.be/retail" />
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://kassakompas.be/fr/commerce/" />
+    <xhtml:link rel="alternate" hreflang="en-BE" href="https://kassakompas.be/en/retail/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kassakompas.be/retail" />
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/vectron-pos-8.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/seo/modern-hp-retail-kassasysteem-met-touchscreen-in-een-winkel-9a67036809.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/seo/voorbeeld-van-een-webshop-op-smartphone-en-een-online-winkelbeheeromgevi-a5570ada34.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/seo/backoffice-software-met-verkooprapporten-op-laptop-en-smartphone-a0cc264b05.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/seo/klant-betaalt-aan-een-toonbank-in-een-juwelierszaak-d1d58d5474.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/seo/touchscreen-kassasysteem-aan-de-toonbank-van-een-voedingswinkel-b1fef2a1a0.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kassakompas.be/koppelingen</loc>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://kassakompas.be/koppelingen" />
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://kassakompas.be/fr/logiciels-integrations/" />
+    <xhtml:link rel="alternate" hreflang="en-BE" href="https://kassakompas.be/en/software-integrations/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kassakompas.be/koppelingen" />
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/koppelingen-bar-keukenschermen.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kassakompas.be/fr/logiciels-integrations/</loc>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://kassakompas.be/koppelingen" />
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://kassakompas.be/fr/logiciels-integrations/" />
+    <xhtml:link rel="alternate" hreflang="en-BE" href="https://kassakompas.be/en/software-integrations/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kassakompas.be/koppelingen" />
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/koppelingen-bar-keukenschermen.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kassakompas.be/en/software-integrations/</loc>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://kassakompas.be/koppelingen" />
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://kassakompas.be/fr/logiciels-integrations/" />
+    <xhtml:link rel="alternate" hreflang="en-BE" href="https://kassakompas.be/en/software-integrations/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kassakompas.be/koppelingen" />
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/koppelingen-bar-keukenschermen.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kassakompas.be/prijzen/</loc>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://kassakompas.be/prijzen/" />
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://kassakompas.be/fr/tarifs/" />
+    <xhtml:link rel="alternate" hreflang="en-BE" href="https://kassakompas.be/en/pricing/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kassakompas.be/prijzen/" />
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/prijzen/dish-instapkassa.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/prijzen/toonbank-perspectief.png</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/prijzen/hand-product-transparant.png</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kassakompas.be/fr/tarifs/</loc>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://kassakompas.be/prijzen/" />
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://kassakompas.be/fr/tarifs/" />
+    <xhtml:link rel="alternate" hreflang="en-BE" href="https://kassakompas.be/en/pricing/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kassakompas.be/prijzen/" />
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/prijzen/dish-instapkassa.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/prijzen/toonbank-perspectief.png</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/prijzen/hand-product-transparant.png</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kassakompas.be/en/pricing/</loc>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://kassakompas.be/prijzen/" />
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://kassakompas.be/fr/tarifs/" />
+    <xhtml:link rel="alternate" hreflang="en-BE" href="https://kassakompas.be/en/pricing/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kassakompas.be/prijzen/" />
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/prijzen/dish-instapkassa.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/prijzen/toonbank-perspectief.png</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/prijzen/hand-product-transparant.png</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kassakompas.be/contact/</loc>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://kassakompas.be/contact/" />
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://kassakompas.be/fr/contact/" />
+    <xhtml:link rel="alternate" hreflang="en-BE" href="https://kassakompas.be/en/contact/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kassakompas.be/contact/" />
+    <image:image>
+      <image:loc>https://kassakompas.be/over-ons/images/vestiging-kassakompas-afgewerkt-696.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kassakompas.be/fr/contact/</loc>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://kassakompas.be/contact/" />
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://kassakompas.be/fr/contact/" />
+    <xhtml:link rel="alternate" hreflang="en-BE" href="https://kassakompas.be/en/contact/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kassakompas.be/contact/" />
+    <image:image>
+      <image:loc>https://kassakompas.be/over-ons/images/vestiging-kassakompas-afgewerkt-696.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kassakompas.be/en/contact/</loc>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://kassakompas.be/contact/" />
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://kassakompas.be/fr/contact/" />
+    <xhtml:link rel="alternate" hreflang="en-BE" href="https://kassakompas.be/en/contact/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kassakompas.be/contact/" />
+    <image:image>
+      <image:loc>https://kassakompas.be/over-ons/images/vestiging-kassakompas-afgewerkt-696.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kassakompas.be/over-ons/</loc>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://kassakompas.be/over-ons/" />
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://kassakompas.be/fr/qui-sommes-nous/" />
+    <xhtml:link rel="alternate" hreflang="en-BE" href="https://kassakompas.be/en/about-us/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kassakompas.be/over-ons/" />
+    <image:image>
+      <image:loc>https://kassakompas.be/over-ons/images/kantoor-kassakompas-1200.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/over-ons/images/advies-kassasysteem-1000.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/over-ons/images/ondersteuning-600.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/over-ons/images/vestiging-kassakompas-afgewerkt-696.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kassakompas.be/fr/qui-sommes-nous/</loc>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://kassakompas.be/over-ons/" />
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://kassakompas.be/fr/qui-sommes-nous/" />
+    <xhtml:link rel="alternate" hreflang="en-BE" href="https://kassakompas.be/en/about-us/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kassakompas.be/over-ons/" />
+    <image:image>
+      <image:loc>https://kassakompas.be/over-ons/images/kantoor-kassakompas-1200.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/over-ons/images/advies-kassasysteem-1000.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/over-ons/images/ondersteuning-600.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/over-ons/images/vestiging-kassakompas-afgewerkt-696.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kassakompas.be/en/about-us/</loc>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://kassakompas.be/over-ons/" />
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://kassakompas.be/fr/qui-sommes-nous/" />
+    <xhtml:link rel="alternate" hreflang="en-BE" href="https://kassakompas.be/en/about-us/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kassakompas.be/over-ons/" />
+    <image:image>
+      <image:loc>https://kassakompas.be/over-ons/images/kantoor-kassakompas-1200.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/over-ons/images/advies-kassasysteem-1000.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/over-ons/images/ondersteuning-600.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/over-ons/images/vestiging-kassakompas-afgewerkt-696.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kassakompas.be/horeca/restaurants/</loc>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://kassakompas.be/horeca/restaurants/" />
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://kassakompas.be/fr/horeca/restaurants/" />
+    <xhtml:link rel="alternate" hreflang="en-BE" href="https://kassakompas.be/en/hospitality/restaurants/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kassakompas.be/horeca/restaurants/" />
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/restaurants-tafelbediening.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/restaurants-mobiele-bestelling.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/restaurants-keukenbeheer.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kassakompas.be/fr/horeca/restaurants/</loc>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://kassakompas.be/horeca/restaurants/" />
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://kassakompas.be/fr/horeca/restaurants/" />
+    <xhtml:link rel="alternate" hreflang="en-BE" href="https://kassakompas.be/en/hospitality/restaurants/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kassakompas.be/horeca/restaurants/" />
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/restaurants-tafelbediening.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/restaurants-mobiele-bestelling.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/restaurants-keukenbeheer.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kassakompas.be/en/hospitality/restaurants/</loc>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://kassakompas.be/horeca/restaurants/" />
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://kassakompas.be/fr/horeca/restaurants/" />
+    <xhtml:link rel="alternate" hreflang="en-BE" href="https://kassakompas.be/en/hospitality/restaurants/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kassakompas.be/horeca/restaurants/" />
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/restaurants-tafelbediening.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/restaurants-mobiele-bestelling.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/restaurants-keukenbeheer.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kassakompas.be/horeca/fastfood/</loc>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://kassakompas.be/horeca/fastfood/" />
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://kassakompas.be/fr/horeca/snacks-friteries/" />
+    <xhtml:link rel="alternate" hreflang="en-BE" href="https://kassakompas.be/en/hospitality/fast-food/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kassakompas.be/horeca/fastfood/" />
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/fastfood-frieten-burger.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/fastfood-touchscreen-menu.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/fastfood-kassa-toonbank.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kassakompas.be/fr/horeca/snacks-friteries/</loc>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://kassakompas.be/horeca/fastfood/" />
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://kassakompas.be/fr/horeca/snacks-friteries/" />
+    <xhtml:link rel="alternate" hreflang="en-BE" href="https://kassakompas.be/en/hospitality/fast-food/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kassakompas.be/horeca/fastfood/" />
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/fastfood-frieten-burger.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/fastfood-touchscreen-menu.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/fastfood-kassa-toonbank.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kassakompas.be/en/hospitality/fast-food/</loc>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://kassakompas.be/horeca/fastfood/" />
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://kassakompas.be/fr/horeca/snacks-friteries/" />
+    <xhtml:link rel="alternate" hreflang="en-BE" href="https://kassakompas.be/en/hospitality/fast-food/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kassakompas.be/horeca/fastfood/" />
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/fastfood-frieten-burger.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/fastfood-touchscreen-menu.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/fastfood-kassa-toonbank.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kassakompas.be/horeca/hotels/</loc>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://kassakompas.be/horeca/hotels/" />
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://kassakompas.be/fr/horeca/hotels/" />
+    <xhtml:link rel="alternate" hreflang="en-BE" href="https://kassakompas.be/en/hospitality/hotels/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kassakompas.be/horeca/hotels/" />
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/hotels-lobby-digitaal.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/hotels-entree.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/hotels-rapportering.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kassakompas.be/fr/horeca/hotels/</loc>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://kassakompas.be/horeca/hotels/" />
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://kassakompas.be/fr/horeca/hotels/" />
+    <xhtml:link rel="alternate" hreflang="en-BE" href="https://kassakompas.be/en/hospitality/hotels/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kassakompas.be/horeca/hotels/" />
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/hotels-lobby-digitaal.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/hotels-entree.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/hotels-rapportering.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kassakompas.be/en/hospitality/hotels/</loc>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://kassakompas.be/horeca/hotels/" />
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://kassakompas.be/fr/horeca/hotels/" />
+    <xhtml:link rel="alternate" hreflang="en-BE" href="https://kassakompas.be/en/hospitality/hotels/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kassakompas.be/horeca/hotels/" />
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/hotels-lobby-digitaal.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/hotels-entree.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/hotels-rapportering.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kassakompas.be/horeca/koffiebars/</loc>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://kassakompas.be/horeca/koffiebars/" />
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://kassakompas.be/fr/horeca/cafes/" />
+    <xhtml:link rel="alternate" hreflang="en-BE" href="https://kassakompas.be/en/hospitality/coffee-shops/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kassakompas.be/horeca/koffiebars/" />
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/koffiebar-touchscreen-kassa.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/koffiebar-interieur-toonbank.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kassakompas.be/fr/horeca/cafes/</loc>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://kassakompas.be/horeca/koffiebars/" />
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://kassakompas.be/fr/horeca/cafes/" />
+    <xhtml:link rel="alternate" hreflang="en-BE" href="https://kassakompas.be/en/hospitality/coffee-shops/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kassakompas.be/horeca/koffiebars/" />
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/koffiebar-touchscreen-kassa.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/koffiebar-interieur-toonbank.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kassakompas.be/en/hospitality/coffee-shops/</loc>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://kassakompas.be/horeca/koffiebars/" />
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://kassakompas.be/fr/horeca/cafes/" />
+    <xhtml:link rel="alternate" hreflang="en-BE" href="https://kassakompas.be/en/hospitality/coffee-shops/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kassakompas.be/horeca/koffiebars/" />
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/koffiebar-touchscreen-kassa.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/koffiebar-interieur-toonbank.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kassakompas.be/horeca/bars-clubs/</loc>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://kassakompas.be/horeca/bars-clubs/" />
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://kassakompas.be/fr/horeca/bars-clubs/" />
+    <xhtml:link rel="alternate" hreflang="en-BE" href="https://kassakompas.be/en/hospitality/bars-clubs/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kassakompas.be/horeca/bars-clubs/" />
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/bars-clubs-sfeer.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/bars-kassatoestellen.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kassakompas.be/fr/horeca/bars-clubs/</loc>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://kassakompas.be/horeca/bars-clubs/" />
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://kassakompas.be/fr/horeca/bars-clubs/" />
+    <xhtml:link rel="alternate" hreflang="en-BE" href="https://kassakompas.be/en/hospitality/bars-clubs/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kassakompas.be/horeca/bars-clubs/" />
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/bars-clubs-sfeer.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/bars-kassatoestellen.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kassakompas.be/en/hospitality/bars-clubs/</loc>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://kassakompas.be/horeca/bars-clubs/" />
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://kassakompas.be/fr/horeca/bars-clubs/" />
+    <xhtml:link rel="alternate" hreflang="en-BE" href="https://kassakompas.be/en/hospitality/bars-clubs/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kassakompas.be/horeca/bars-clubs/" />
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/bars-clubs-sfeer.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/bars-kassatoestellen.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kassakompas.be/horeca/pretparken/</loc>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://kassakompas.be/horeca/pretparken/" />
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://kassakompas.be/fr/horeca/parcs-attractions/" />
+    <xhtml:link rel="alternate" hreflang="en-BE" href="https://kassakompas.be/en/hospitality/theme-parks/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kassakompas.be/horeca/pretparken/" />
+  </url>
+  <url>
+    <loc>https://kassakompas.be/fr/horeca/parcs-attractions/</loc>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://kassakompas.be/horeca/pretparken/" />
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://kassakompas.be/fr/horeca/parcs-attractions/" />
+    <xhtml:link rel="alternate" hreflang="en-BE" href="https://kassakompas.be/en/hospitality/theme-parks/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kassakompas.be/horeca/pretparken/" />
+  </url>
+  <url>
+    <loc>https://kassakompas.be/en/hospitality/theme-parks/</loc>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://kassakompas.be/horeca/pretparken/" />
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://kassakompas.be/fr/horeca/parcs-attractions/" />
+    <xhtml:link rel="alternate" hreflang="en-BE" href="https://kassakompas.be/en/hospitality/theme-parks/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kassakompas.be/horeca/pretparken/" />
   </url>
   <url>
     <loc>https://kassakompas.be/retail/bakkerijen/</loc>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://kassakompas.be/retail/bakkerijen/" />
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://kassakompas.be/fr/commerce/boulangeries/" />
+    <xhtml:link rel="alternate" hreflang="en-BE" href="https://kassakompas.be/en/retail/bakeries/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kassakompas.be/retail/bakkerijen/" />
+    <image:image>
+      <image:loc>https://kassakompas.be/retail/bakkerijen/images/bakkerij-brood-assortiment-800.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/retail/bakkerijen/images/bakkers-achter-toonbank-800.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/retail/bakkerijen/images/bakkerij-automatische-geldverwerking-800.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kassakompas.be/fr/commerce/boulangeries/</loc>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://kassakompas.be/retail/bakkerijen/" />
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://kassakompas.be/fr/commerce/boulangeries/" />
+    <xhtml:link rel="alternate" hreflang="en-BE" href="https://kassakompas.be/en/retail/bakeries/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kassakompas.be/retail/bakkerijen/" />
+    <image:image>
+      <image:loc>https://kassakompas.be/retail/bakkerijen/images/bakkerij-brood-assortiment-800.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/retail/bakkerijen/images/bakkers-achter-toonbank-800.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/retail/bakkerijen/images/bakkerij-automatische-geldverwerking-800.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kassakompas.be/en/retail/bakeries/</loc>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://kassakompas.be/retail/bakkerijen/" />
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://kassakompas.be/fr/commerce/boulangeries/" />
+    <xhtml:link rel="alternate" hreflang="en-BE" href="https://kassakompas.be/en/retail/bakeries/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kassakompas.be/retail/bakkerijen/" />
+    <image:image>
+      <image:loc>https://kassakompas.be/retail/bakkerijen/images/bakkerij-brood-assortiment-800.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/retail/bakkerijen/images/bakkers-achter-toonbank-800.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/retail/bakkerijen/images/bakkerij-automatische-geldverwerking-800.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://kassakompas.be/retail/biowinkels/</loc>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://kassakompas.be/retail/biowinkels/" />
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://kassakompas.be/fr/commerce/magasins-bio/" />
+    <xhtml:link rel="alternate" hreflang="en-BE" href="https://kassakompas.be/en/retail/organic-shops/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kassakompas.be/retail/biowinkels/" />
+    <image:image>
+      <image:loc>https://kassakompas.be/retail/biowinkels/images/biowinkel-vers-assortiment-1200.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/retail/biowinkels/images/biowinkel-elektronisch-betalen-800.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/retail/biowinkels/images/biowinkel-digitale-schermen-800.webp</image:loc>
+    </image:image>
   </url>
   <url>
-    <loc>https://kassakompas.be/retail/juweliers/</loc>
+    <loc>https://kassakompas.be/fr/commerce/magasins-bio/</loc>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://kassakompas.be/retail/biowinkels/" />
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://kassakompas.be/fr/commerce/magasins-bio/" />
+    <xhtml:link rel="alternate" hreflang="en-BE" href="https://kassakompas.be/en/retail/organic-shops/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kassakompas.be/retail/biowinkels/" />
+    <image:image>
+      <image:loc>https://kassakompas.be/retail/biowinkels/images/biowinkel-vers-assortiment-1200.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/retail/biowinkels/images/biowinkel-elektronisch-betalen-800.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/retail/biowinkels/images/biowinkel-digitale-schermen-800.webp</image:loc>
+    </image:image>
   </url>
   <url>
-    <loc>https://kassakompas.be/retail/kapsalons-wellness/</loc>
-  </url>
-  <url>
-    <loc>https://kassakompas.be/retail/kleding/</loc>
-  </url>
-  <url>
-    <loc>https://kassakompas.be/retail/slagerijen-viswinkels/</loc>
+    <loc>https://kassakompas.be/en/retail/organic-shops/</loc>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://kassakompas.be/retail/biowinkels/" />
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://kassakompas.be/fr/commerce/magasins-bio/" />
+    <xhtml:link rel="alternate" hreflang="en-BE" href="https://kassakompas.be/en/retail/organic-shops/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kassakompas.be/retail/biowinkels/" />
+    <image:image>
+      <image:loc>https://kassakompas.be/retail/biowinkels/images/biowinkel-vers-assortiment-1200.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/retail/biowinkels/images/biowinkel-elektronisch-betalen-800.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/retail/biowinkels/images/biowinkel-digitale-schermen-800.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://kassakompas.be/retail/supermarkten/</loc>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://kassakompas.be/retail/supermarkten/" />
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://kassakompas.be/fr/commerce/supermarches/" />
+    <xhtml:link rel="alternate" hreflang="en-BE" href="https://kassakompas.be/en/retail/supermarkets/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kassakompas.be/retail/supermarkten/" />
+    <image:image>
+      <image:loc>https://kassakompas.be/retail/supermarkten/images/supermarkt-afrekenen-800.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/retail/supermarkten/images/kassa-weegschaal-supermarkt-800.webp</image:loc>
+    </image:image>
   </url>
   <url>
-    <loc>https://kassakompas.be/shop/</loc>
+    <loc>https://kassakompas.be/fr/commerce/supermarches/</loc>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://kassakompas.be/retail/supermarkten/" />
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://kassakompas.be/fr/commerce/supermarches/" />
+    <xhtml:link rel="alternate" hreflang="en-BE" href="https://kassakompas.be/en/retail/supermarkets/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kassakompas.be/retail/supermarkten/" />
+    <image:image>
+      <image:loc>https://kassakompas.be/retail/supermarkten/images/supermarkt-afrekenen-800.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/retail/supermarkten/images/kassa-weegschaal-supermarkt-800.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kassakompas.be/en/retail/supermarkets/</loc>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://kassakompas.be/retail/supermarkten/" />
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://kassakompas.be/fr/commerce/supermarches/" />
+    <xhtml:link rel="alternate" hreflang="en-BE" href="https://kassakompas.be/en/retail/supermarkets/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kassakompas.be/retail/supermarkten/" />
+    <image:image>
+      <image:loc>https://kassakompas.be/retail/supermarkten/images/supermarkt-afrekenen-800.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/retail/supermarkten/images/kassa-weegschaal-supermarkt-800.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kassakompas.be/retail/juweliers/</loc>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://kassakompas.be/retail/juweliers/" />
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://kassakompas.be/fr/commerce/bijouteries/" />
+    <xhtml:link rel="alternate" hreflang="en-BE" href="https://kassakompas.be/en/retail/jewellers/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kassakompas.be/retail/juweliers/" />
+    <image:image>
+      <image:loc>https://kassakompas.be/retail/juweliers/images/juwelier-afrekenen-1000.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/retail/juweliers/images/diamanten-sieraden.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kassakompas.be/fr/commerce/bijouteries/</loc>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://kassakompas.be/retail/juweliers/" />
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://kassakompas.be/fr/commerce/bijouteries/" />
+    <xhtml:link rel="alternate" hreflang="en-BE" href="https://kassakompas.be/en/retail/jewellers/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kassakompas.be/retail/juweliers/" />
+    <image:image>
+      <image:loc>https://kassakompas.be/retail/juweliers/images/juwelier-afrekenen-1000.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/retail/juweliers/images/diamanten-sieraden.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kassakompas.be/en/retail/jewellers/</loc>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://kassakompas.be/retail/juweliers/" />
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://kassakompas.be/fr/commerce/bijouteries/" />
+    <xhtml:link rel="alternate" hreflang="en-BE" href="https://kassakompas.be/en/retail/jewellers/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kassakompas.be/retail/juweliers/" />
+    <image:image>
+      <image:loc>https://kassakompas.be/retail/juweliers/images/juwelier-afrekenen-1000.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/retail/juweliers/images/diamanten-sieraden.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kassakompas.be/retail/slagerijen-viswinkels/</loc>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://kassakompas.be/retail/slagerijen-viswinkels/" />
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://kassakompas.be/fr/commerce/boucheries-poissonneries/" />
+    <xhtml:link rel="alternate" hreflang="en-BE" href="https://kassakompas.be/en/retail/butchers-fishmongers/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kassakompas.be/retail/slagerijen-viswinkels/" />
+    <image:image>
+      <image:loc>https://kassakompas.be/retail/slagerijen-viswinkels/images/slagerij-verse-toonbank-800.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/retail/slagerijen-viswinkels/images/weegkassa-klantendisplay-800.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/retail/slagerijen-viswinkels/images/weegkassa-bediening-800.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kassakompas.be/fr/commerce/boucheries-poissonneries/</loc>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://kassakompas.be/retail/slagerijen-viswinkels/" />
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://kassakompas.be/fr/commerce/boucheries-poissonneries/" />
+    <xhtml:link rel="alternate" hreflang="en-BE" href="https://kassakompas.be/en/retail/butchers-fishmongers/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kassakompas.be/retail/slagerijen-viswinkels/" />
+    <image:image>
+      <image:loc>https://kassakompas.be/retail/slagerijen-viswinkels/images/slagerij-verse-toonbank-800.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/retail/slagerijen-viswinkels/images/weegkassa-klantendisplay-800.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/retail/slagerijen-viswinkels/images/weegkassa-bediening-800.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kassakompas.be/en/retail/butchers-fishmongers/</loc>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://kassakompas.be/retail/slagerijen-viswinkels/" />
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://kassakompas.be/fr/commerce/boucheries-poissonneries/" />
+    <xhtml:link rel="alternate" hreflang="en-BE" href="https://kassakompas.be/en/retail/butchers-fishmongers/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kassakompas.be/retail/slagerijen-viswinkels/" />
+    <image:image>
+      <image:loc>https://kassakompas.be/retail/slagerijen-viswinkels/images/slagerij-verse-toonbank-800.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/retail/slagerijen-viswinkels/images/weegkassa-klantendisplay-800.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/retail/slagerijen-viswinkels/images/weegkassa-bediening-800.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kassakompas.be/retail/kleding/</loc>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://kassakompas.be/retail/kleding/" />
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://kassakompas.be/fr/commerce/mode/" />
+    <xhtml:link rel="alternate" hreflang="en-BE" href="https://kassakompas.be/en/retail/fashion/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kassakompas.be/retail/kleding/" />
+    <image:image>
+      <image:loc>https://kassakompas.be/retail/kleding/images/kledingwinkel-kassa-800.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/retail/kleding/images/kassa-en-scanner-800.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/retail/kleding/images/modezaak-afrekenen-800.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kassakompas.be/fr/commerce/mode/</loc>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://kassakompas.be/retail/kleding/" />
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://kassakompas.be/fr/commerce/mode/" />
+    <xhtml:link rel="alternate" hreflang="en-BE" href="https://kassakompas.be/en/retail/fashion/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kassakompas.be/retail/kleding/" />
+    <image:image>
+      <image:loc>https://kassakompas.be/retail/kleding/images/kledingwinkel-kassa-800.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/retail/kleding/images/kassa-en-scanner-800.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/retail/kleding/images/modezaak-afrekenen-800.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kassakompas.be/en/retail/fashion/</loc>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://kassakompas.be/retail/kleding/" />
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://kassakompas.be/fr/commerce/mode/" />
+    <xhtml:link rel="alternate" hreflang="en-BE" href="https://kassakompas.be/en/retail/fashion/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kassakompas.be/retail/kleding/" />
+    <image:image>
+      <image:loc>https://kassakompas.be/retail/kleding/images/kledingwinkel-kassa-800.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/retail/kleding/images/kassa-en-scanner-800.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/retail/kleding/images/modezaak-afrekenen-800.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kassakompas.be/retail/kapsalons-wellness/</loc>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://kassakompas.be/retail/kapsalons-wellness/" />
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://kassakompas.be/fr/commerce/salons-coiffure-beaute/" />
+    <xhtml:link rel="alternate" hreflang="en-BE" href="https://kassakompas.be/en/retail/hair-beauty/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kassakompas.be/retail/kapsalons-wellness/" />
+    <image:image>
+      <image:loc>https://kassakompas.be/retail/kapsalons-wellness/images/beauty-kapsalon-800.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/retail/kapsalons-wellness/images/kapsalon-receptie-800.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/retail/kapsalons-wellness/images/wellness-behandeling-800.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kassakompas.be/fr/commerce/salons-coiffure-beaute/</loc>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://kassakompas.be/retail/kapsalons-wellness/" />
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://kassakompas.be/fr/commerce/salons-coiffure-beaute/" />
+    <xhtml:link rel="alternate" hreflang="en-BE" href="https://kassakompas.be/en/retail/hair-beauty/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kassakompas.be/retail/kapsalons-wellness/" />
+    <image:image>
+      <image:loc>https://kassakompas.be/retail/kapsalons-wellness/images/beauty-kapsalon-800.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/retail/kapsalons-wellness/images/kapsalon-receptie-800.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/retail/kapsalons-wellness/images/wellness-behandeling-800.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kassakompas.be/en/retail/hair-beauty/</loc>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://kassakompas.be/retail/kapsalons-wellness/" />
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://kassakompas.be/fr/commerce/salons-coiffure-beaute/" />
+    <xhtml:link rel="alternate" hreflang="en-BE" href="https://kassakompas.be/en/retail/hair-beauty/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kassakompas.be/retail/kapsalons-wellness/" />
+    <image:image>
+      <image:loc>https://kassakompas.be/retail/kapsalons-wellness/images/beauty-kapsalon-800.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/retail/kapsalons-wellness/images/kapsalon-receptie-800.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/retail/kapsalons-wellness/images/wellness-behandeling-800.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kassakompas.be/koppelingen/boekhouding/</loc>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://kassakompas.be/koppelingen/boekhouding/" />
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://kassakompas.be/fr/integrations/comptabilite/" />
+    <xhtml:link rel="alternate" hreflang="en-BE" href="https://kassakompas.be/en/integrations/accounting/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kassakompas.be/koppelingen/boekhouding/" />
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/advies/boekhouding.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kassakompas.be/fr/integrations/comptabilite/</loc>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://kassakompas.be/koppelingen/boekhouding/" />
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://kassakompas.be/fr/integrations/comptabilite/" />
+    <xhtml:link rel="alternate" hreflang="en-BE" href="https://kassakompas.be/en/integrations/accounting/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kassakompas.be/koppelingen/boekhouding/" />
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/advies/boekhouding.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kassakompas.be/en/integrations/accounting/</loc>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://kassakompas.be/koppelingen/boekhouding/" />
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://kassakompas.be/fr/integrations/comptabilite/" />
+    <xhtml:link rel="alternate" hreflang="en-BE" href="https://kassakompas.be/en/integrations/accounting/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kassakompas.be/koppelingen/boekhouding/" />
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/advies/boekhouding.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kassakompas.be/koppelingen/betaaloplossingen/</loc>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://kassakompas.be/koppelingen/betaaloplossingen/" />
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://kassakompas.be/fr/integrations/paiements/" />
+    <xhtml:link rel="alternate" hreflang="en-BE" href="https://kassakompas.be/en/integrations/payments/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kassakompas.be/koppelingen/betaaloplossingen/" />
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/advies/cashkeeper.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kassakompas.be/fr/integrations/paiements/</loc>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://kassakompas.be/koppelingen/betaaloplossingen/" />
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://kassakompas.be/fr/integrations/paiements/" />
+    <xhtml:link rel="alternate" hreflang="en-BE" href="https://kassakompas.be/en/integrations/payments/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kassakompas.be/koppelingen/betaaloplossingen/" />
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/advies/cashkeeper.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kassakompas.be/en/integrations/payments/</loc>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://kassakompas.be/koppelingen/betaaloplossingen/" />
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://kassakompas.be/fr/integrations/paiements/" />
+    <xhtml:link rel="alternate" hreflang="en-BE" href="https://kassakompas.be/en/integrations/payments/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kassakompas.be/koppelingen/betaaloplossingen/" />
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/advies/cashkeeper.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kassakompas.be/koppelingen/mobiel-bestellen/</loc>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://kassakompas.be/koppelingen/mobiel-bestellen/" />
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://kassakompas.be/fr/integrations/commande-mobile/" />
+    <xhtml:link rel="alternate" hreflang="en-BE" href="https://kassakompas.be/en/integrations/mobile-ordering/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kassakompas.be/koppelingen/mobiel-bestellen/" />
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/advies/mobiel-bestellen.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/advies/digitale-menukaart.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kassakompas.be/fr/integrations/commande-mobile/</loc>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://kassakompas.be/koppelingen/mobiel-bestellen/" />
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://kassakompas.be/fr/integrations/commande-mobile/" />
+    <xhtml:link rel="alternate" hreflang="en-BE" href="https://kassakompas.be/en/integrations/mobile-ordering/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kassakompas.be/koppelingen/mobiel-bestellen/" />
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/advies/mobiel-bestellen.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/advies/digitale-menukaart.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kassakompas.be/en/integrations/mobile-ordering/</loc>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://kassakompas.be/koppelingen/mobiel-bestellen/" />
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://kassakompas.be/fr/integrations/commande-mobile/" />
+    <xhtml:link rel="alternate" hreflang="en-BE" href="https://kassakompas.be/en/integrations/mobile-ordering/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kassakompas.be/koppelingen/mobiel-bestellen/" />
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/advies/mobiel-bestellen.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/advies/digitale-menukaart.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kassakompas.be/koppelingen/webshop/</loc>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://kassakompas.be/koppelingen/webshop/" />
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://kassakompas.be/fr/integrations/boutique-en-ligne/" />
+    <xhtml:link rel="alternate" hreflang="en-BE" href="https://kassakompas.be/en/integrations/webshop/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kassakompas.be/koppelingen/webshop/" />
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/advies/webshop.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/advies/winkel-en-online.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kassakompas.be/fr/integrations/boutique-en-ligne/</loc>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://kassakompas.be/koppelingen/webshop/" />
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://kassakompas.be/fr/integrations/boutique-en-ligne/" />
+    <xhtml:link rel="alternate" hreflang="en-BE" href="https://kassakompas.be/en/integrations/webshop/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kassakompas.be/koppelingen/webshop/" />
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/advies/webshop.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/advies/winkel-en-online.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kassakompas.be/en/integrations/webshop/</loc>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://kassakompas.be/koppelingen/webshop/" />
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://kassakompas.be/fr/integrations/boutique-en-ligne/" />
+    <xhtml:link rel="alternate" hreflang="en-BE" href="https://kassakompas.be/en/integrations/webshop/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kassakompas.be/koppelingen/webshop/" />
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/advies/webshop.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/advies/winkel-en-online.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://kassakompas.be/shop/dibal-dpos400/</loc>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://kassakompas.be/shop/dibal-dpos400/" />
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://kassakompas.be/fr/boutique/dibal-dpos400/" />
+    <xhtml:link rel="alternate" hreflang="en-BE" href="https://kassakompas.be/en/shop/dibal-dpos400/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kassakompas.be/shop/dibal-dpos400/" />
+    <image:image>
+      <image:loc>https://kassakompas.be/shop/assets/dibal-scherp-vrijstaand.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kassakompas.be/fr/boutique/dibal-dpos400/</loc>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://kassakompas.be/shop/dibal-dpos400/" />
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://kassakompas.be/fr/boutique/dibal-dpos400/" />
+    <xhtml:link rel="alternate" hreflang="en-BE" href="https://kassakompas.be/en/shop/dibal-dpos400/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kassakompas.be/shop/dibal-dpos400/" />
+    <image:image>
+      <image:loc>https://kassakompas.be/shop/assets/dibal-scherp-vrijstaand.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kassakompas.be/en/shop/dibal-dpos400/</loc>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://kassakompas.be/shop/dibal-dpos400/" />
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://kassakompas.be/fr/boutique/dibal-dpos400/" />
+    <xhtml:link rel="alternate" hreflang="en-BE" href="https://kassakompas.be/en/shop/dibal-dpos400/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kassakompas.be/shop/dibal-dpos400/" />
+    <image:image>
+      <image:loc>https://kassakompas.be/shop/assets/dibal-scherp-vrijstaand.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://kassakompas.be/shop/epson-bonprinter/</loc>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://kassakompas.be/shop/epson-bonprinter/" />
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://kassakompas.be/fr/boutique/epson-bonprinter/" />
+    <xhtml:link rel="alternate" hreflang="en-BE" href="https://kassakompas.be/en/shop/epson-bonprinter/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kassakompas.be/shop/epson-bonprinter/" />
+    <image:image>
+      <image:loc>https://kassakompas.be/shop/assets/epson-bonprinter-scherp.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kassakompas.be/fr/boutique/epson-bonprinter/</loc>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://kassakompas.be/shop/epson-bonprinter/" />
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://kassakompas.be/fr/boutique/epson-bonprinter/" />
+    <xhtml:link rel="alternate" hreflang="en-BE" href="https://kassakompas.be/en/shop/epson-bonprinter/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kassakompas.be/shop/epson-bonprinter/" />
+    <image:image>
+      <image:loc>https://kassakompas.be/shop/assets/epson-bonprinter-scherp.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kassakompas.be/en/shop/epson-bonprinter/</loc>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://kassakompas.be/shop/epson-bonprinter/" />
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://kassakompas.be/fr/boutique/epson-bonprinter/" />
+    <xhtml:link rel="alternate" hreflang="en-BE" href="https://kassakompas.be/en/shop/epson-bonprinter/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kassakompas.be/shop/epson-bonprinter/" />
+    <image:image>
+      <image:loc>https://kassakompas.be/shop/assets/epson-bonprinter-scherp.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://kassakompas.be/shop/extra-kassalicentie/</loc>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://kassakompas.be/shop/extra-kassalicentie/" />
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://kassakompas.be/fr/boutique/extra-kassalicentie/" />
+    <xhtml:link rel="alternate" hreflang="en-BE" href="https://kassakompas.be/en/shop/extra-kassalicentie/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kassakompas.be/shop/extra-kassalicentie/" />
+    <image:image>
+      <image:loc>https://kassakompas.be/shop/assets/kassakompas-softwaredoos.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kassakompas.be/fr/boutique/extra-kassalicentie/</loc>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://kassakompas.be/shop/extra-kassalicentie/" />
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://kassakompas.be/fr/boutique/extra-kassalicentie/" />
+    <xhtml:link rel="alternate" hreflang="en-BE" href="https://kassakompas.be/en/shop/extra-kassalicentie/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kassakompas.be/shop/extra-kassalicentie/" />
+    <image:image>
+      <image:loc>https://kassakompas.be/shop/assets/kassakompas-softwaredoos.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kassakompas.be/en/shop/extra-kassalicentie/</loc>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://kassakompas.be/shop/extra-kassalicentie/" />
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://kassakompas.be/fr/boutique/extra-kassalicentie/" />
+    <xhtml:link rel="alternate" hreflang="en-BE" href="https://kassakompas.be/en/shop/extra-kassalicentie/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kassakompas.be/shop/extra-kassalicentie/" />
+    <image:image>
+      <image:loc>https://kassakompas.be/shop/assets/kassakompas-softwaredoos.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://kassakompas.be/shop/geldlade/</loc>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://kassakompas.be/shop/geldlade/" />
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://kassakompas.be/fr/boutique/geldlade/" />
+    <xhtml:link rel="alternate" hreflang="en-BE" href="https://kassakompas.be/en/shop/geldlade/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kassakompas.be/shop/geldlade/" />
+    <image:image>
+      <image:loc>https://kassakompas.be/shop/assets/geldlade-scherp.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kassakompas.be/fr/boutique/geldlade/</loc>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://kassakompas.be/shop/geldlade/" />
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://kassakompas.be/fr/boutique/geldlade/" />
+    <xhtml:link rel="alternate" hreflang="en-BE" href="https://kassakompas.be/en/shop/geldlade/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kassakompas.be/shop/geldlade/" />
+    <image:image>
+      <image:loc>https://kassakompas.be/shop/assets/geldlade-scherp.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kassakompas.be/en/shop/geldlade/</loc>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://kassakompas.be/shop/geldlade/" />
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://kassakompas.be/fr/boutique/geldlade/" />
+    <xhtml:link rel="alternate" hreflang="en-BE" href="https://kassakompas.be/en/shop/geldlade/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kassakompas.be/shop/geldlade/" />
+    <image:image>
+      <image:loc>https://kassakompas.be/shop/assets/geldlade-scherp.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://kassakompas.be/shop/hapos-compleet/</loc>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://kassakompas.be/shop/hapos-compleet/" />
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://kassakompas.be/fr/shop/caisse-hapos-complete/" />
+    <xhtml:link rel="alternate" hreflang="en-BE" href="https://kassakompas.be/en/shop/complete-hapos-pos/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kassakompas.be/shop/hapos-compleet/" />
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/prijzen/android-kassa.png</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/shop/assets/epson-bonprinter-scherp.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/shop/assets/blackbox-illustratie.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kassakompas.be/fr/shop/caisse-hapos-complete/</loc>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://kassakompas.be/shop/hapos-compleet/" />
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://kassakompas.be/fr/shop/caisse-hapos-complete/" />
+    <xhtml:link rel="alternate" hreflang="en-BE" href="https://kassakompas.be/en/shop/complete-hapos-pos/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kassakompas.be/shop/hapos-compleet/" />
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/prijzen/android-kassa.png</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/shop/assets/epson-bonprinter-scherp.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/shop/assets/blackbox-illustratie.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kassakompas.be/en/shop/complete-hapos-pos/</loc>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://kassakompas.be/shop/hapos-compleet/" />
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://kassakompas.be/fr/shop/caisse-hapos-complete/" />
+    <xhtml:link rel="alternate" hreflang="en-BE" href="https://kassakompas.be/en/shop/complete-hapos-pos/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kassakompas.be/shop/hapos-compleet/" />
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/prijzen/android-kassa.png</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/shop/assets/epson-bonprinter-scherp.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/shop/assets/blackbox-illustratie.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://kassakompas.be/shop/huur-kassabundel/</loc>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://kassakompas.be/shop/huur-kassabundel/" />
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://kassakompas.be/fr/boutique/huur-kassabundel/" />
+    <xhtml:link rel="alternate" hreflang="en-BE" href="https://kassakompas.be/en/shop/huur-kassabundel/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kassakompas.be/shop/huur-kassabundel/" />
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/prijzen/android-kassa.png</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/shop/assets/lcd-klantenscherm-illustratie.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/shop/assets/geldlade-scherp.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/shop/assets/barcodescanner-bundel.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/shop/assets/epson-bonprinter-scherp.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/shop/assets/kassakompas-softwaredoos.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kassakompas.be/fr/boutique/huur-kassabundel/</loc>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://kassakompas.be/shop/huur-kassabundel/" />
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://kassakompas.be/fr/boutique/huur-kassabundel/" />
+    <xhtml:link rel="alternate" hreflang="en-BE" href="https://kassakompas.be/en/shop/huur-kassabundel/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kassakompas.be/shop/huur-kassabundel/" />
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/prijzen/android-kassa.png</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/shop/assets/lcd-klantenscherm-illustratie.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/shop/assets/geldlade-scherp.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/shop/assets/barcodescanner-bundel.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/shop/assets/epson-bonprinter-scherp.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/shop/assets/kassakompas-softwaredoos.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kassakompas.be/en/shop/huur-kassabundel/</loc>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://kassakompas.be/shop/huur-kassabundel/" />
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://kassakompas.be/fr/boutique/huur-kassabundel/" />
+    <xhtml:link rel="alternate" hreflang="en-BE" href="https://kassakompas.be/en/shop/huur-kassabundel/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kassakompas.be/shop/huur-kassabundel/" />
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/prijzen/android-kassa.png</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/shop/assets/lcd-klantenscherm-illustratie.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/shop/assets/geldlade-scherp.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/shop/assets/barcodescanner-bundel.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/shop/assets/epson-bonprinter-scherp.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/shop/assets/kassakompas-softwaredoos.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kassakompas.be/shop/</loc>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://kassakompas.be/shop/" />
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://kassakompas.be/fr/boutique/" />
+    <xhtml:link rel="alternate" hreflang="en-BE" href="https://kassakompas.be/en/shop/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kassakompas.be/shop/" />
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/prijzen/dish-instapkassa.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/shop/assets/kassakompas-softwaredoos.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/shop/assets/lcd-klantenscherm-illustratie.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/shop/assets/dish-ipad.jpeg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/shop/assets/epson-bonprinter-scherp.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/shop/assets/geldlade-scherp.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/shop/assets/kassarollen-scherp.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/shop/assets/dibal-scherp-vrijstaand.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/shop/assets/pax-a77-scherp.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/shop/assets/installatie-scherp.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/shop/assets/labelprinter-scherp.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kassakompas.be/fr/boutique/</loc>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://kassakompas.be/shop/" />
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://kassakompas.be/fr/boutique/" />
+    <xhtml:link rel="alternate" hreflang="en-BE" href="https://kassakompas.be/en/shop/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kassakompas.be/shop/" />
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/prijzen/dish-instapkassa.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/shop/assets/kassakompas-softwaredoos.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/shop/assets/lcd-klantenscherm-illustratie.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/shop/assets/dish-ipad.jpeg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/shop/assets/epson-bonprinter-scherp.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/shop/assets/geldlade-scherp.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/shop/assets/kassarollen-scherp.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/shop/assets/dibal-scherp-vrijstaand.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/shop/assets/pax-a77-scherp.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/shop/assets/installatie-scherp.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/shop/assets/labelprinter-scherp.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kassakompas.be/en/shop/</loc>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://kassakompas.be/shop/" />
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://kassakompas.be/fr/boutique/" />
+    <xhtml:link rel="alternate" hreflang="en-BE" href="https://kassakompas.be/en/shop/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kassakompas.be/shop/" />
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/prijzen/dish-instapkassa.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/shop/assets/kassakompas-softwaredoos.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/shop/assets/lcd-klantenscherm-illustratie.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/shop/assets/dish-ipad.jpeg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/shop/assets/epson-bonprinter-scherp.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/shop/assets/geldlade-scherp.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/shop/assets/kassarollen-scherp.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/shop/assets/dibal-scherp-vrijstaand.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/shop/assets/pax-a77-scherp.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/shop/assets/installatie-scherp.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/shop/assets/labelprinter-scherp.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://kassakompas.be/shop/installatie/</loc>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://kassakompas.be/shop/installatie/" />
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://kassakompas.be/fr/boutique/installatie/" />
+    <xhtml:link rel="alternate" hreflang="en-BE" href="https://kassakompas.be/en/shop/installatie/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kassakompas.be/shop/installatie/" />
+    <image:image>
+      <image:loc>https://kassakompas.be/shop/assets/installatie-scherp.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kassakompas.be/fr/boutique/installatie/</loc>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://kassakompas.be/shop/installatie/" />
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://kassakompas.be/fr/boutique/installatie/" />
+    <xhtml:link rel="alternate" hreflang="en-BE" href="https://kassakompas.be/en/shop/installatie/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kassakompas.be/shop/installatie/" />
+    <image:image>
+      <image:loc>https://kassakompas.be/shop/assets/installatie-scherp.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kassakompas.be/en/shop/installatie/</loc>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://kassakompas.be/shop/installatie/" />
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://kassakompas.be/fr/boutique/installatie/" />
+    <xhtml:link rel="alternate" hreflang="en-BE" href="https://kassakompas.be/en/shop/installatie/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kassakompas.be/shop/installatie/" />
+    <image:image>
+      <image:loc>https://kassakompas.be/shop/assets/installatie-scherp.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://kassakompas.be/shop/kassabundel/</loc>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://kassakompas.be/shop/kassabundel/" />
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://kassakompas.be/fr/boutique/kassabundel/" />
+    <xhtml:link rel="alternate" hreflang="en-BE" href="https://kassakompas.be/en/shop/kassabundel/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kassakompas.be/shop/kassabundel/" />
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/prijzen/android-kassa.png</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/shop/assets/lcd-klantenscherm-illustratie.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/shop/assets/geldlade-scherp.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/shop/assets/barcodescanner-bundel.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/shop/assets/epson-bonprinter-scherp.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kassakompas.be/fr/boutique/kassabundel/</loc>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://kassakompas.be/shop/kassabundel/" />
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://kassakompas.be/fr/boutique/kassabundel/" />
+    <xhtml:link rel="alternate" hreflang="en-BE" href="https://kassakompas.be/en/shop/kassabundel/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kassakompas.be/shop/kassabundel/" />
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/prijzen/android-kassa.png</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/shop/assets/lcd-klantenscherm-illustratie.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/shop/assets/geldlade-scherp.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/shop/assets/barcodescanner-bundel.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/shop/assets/epson-bonprinter-scherp.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kassakompas.be/en/shop/kassabundel/</loc>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://kassakompas.be/shop/kassabundel/" />
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://kassakompas.be/fr/boutique/kassabundel/" />
+    <xhtml:link rel="alternate" hreflang="en-BE" href="https://kassakompas.be/en/shop/kassabundel/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kassakompas.be/shop/kassabundel/" />
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/prijzen/android-kassa.png</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/shop/assets/lcd-klantenscherm-illustratie.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/shop/assets/geldlade-scherp.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/shop/assets/barcodescanner-bundel.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/shop/assets/epson-bonprinter-scherp.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://kassakompas.be/shop/kassarollen/</loc>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://kassakompas.be/shop/kassarollen/" />
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://kassakompas.be/fr/boutique/kassarollen/" />
+    <xhtml:link rel="alternate" hreflang="en-BE" href="https://kassakompas.be/en/shop/kassarollen/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kassakompas.be/shop/kassarollen/" />
+    <image:image>
+      <image:loc>https://kassakompas.be/shop/assets/kassarollen-scherp.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kassakompas.be/fr/boutique/kassarollen/</loc>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://kassakompas.be/shop/kassarollen/" />
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://kassakompas.be/fr/boutique/kassarollen/" />
+    <xhtml:link rel="alternate" hreflang="en-BE" href="https://kassakompas.be/en/shop/kassarollen/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kassakompas.be/shop/kassarollen/" />
+    <image:image>
+      <image:loc>https://kassakompas.be/shop/assets/kassarollen-scherp.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kassakompas.be/en/shop/kassarollen/</loc>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://kassakompas.be/shop/kassarollen/" />
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://kassakompas.be/fr/boutique/kassarollen/" />
+    <xhtml:link rel="alternate" hreflang="en-BE" href="https://kassakompas.be/en/shop/kassarollen/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kassakompas.be/shop/kassarollen/" />
+    <image:image>
+      <image:loc>https://kassakompas.be/shop/assets/kassarollen-scherp.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://kassakompas.be/shop/labelprinter/</loc>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://kassakompas.be/shop/labelprinter/" />
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://kassakompas.be/fr/boutique/labelprinter/" />
+    <xhtml:link rel="alternate" hreflang="en-BE" href="https://kassakompas.be/en/shop/labelprinter/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kassakompas.be/shop/labelprinter/" />
+    <image:image>
+      <image:loc>https://kassakompas.be/shop/assets/labelprinter-scherp.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kassakompas.be/fr/boutique/labelprinter/</loc>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://kassakompas.be/shop/labelprinter/" />
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://kassakompas.be/fr/boutique/labelprinter/" />
+    <xhtml:link rel="alternate" hreflang="en-BE" href="https://kassakompas.be/en/shop/labelprinter/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kassakompas.be/shop/labelprinter/" />
+    <image:image>
+      <image:loc>https://kassakompas.be/shop/assets/labelprinter-scherp.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kassakompas.be/en/shop/labelprinter/</loc>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://kassakompas.be/shop/labelprinter/" />
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://kassakompas.be/fr/boutique/labelprinter/" />
+    <xhtml:link rel="alternate" hreflang="en-BE" href="https://kassakompas.be/en/shop/labelprinter/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kassakompas.be/shop/labelprinter/" />
+    <image:image>
+      <image:loc>https://kassakompas.be/shop/assets/labelprinter-scherp.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://kassakompas.be/shop/lifetime-licentie/</loc>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://kassakompas.be/shop/lifetime-licentie/" />
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://kassakompas.be/fr/boutique/lifetime-licentie/" />
+    <xhtml:link rel="alternate" hreflang="en-BE" href="https://kassakompas.be/en/shop/lifetime-licentie/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kassakompas.be/shop/lifetime-licentie/" />
+    <image:image>
+      <image:loc>https://kassakompas.be/shop/assets/kassakompas-softwaredoos.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kassakompas.be/fr/boutique/lifetime-licentie/</loc>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://kassakompas.be/shop/lifetime-licentie/" />
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://kassakompas.be/fr/boutique/lifetime-licentie/" />
+    <xhtml:link rel="alternate" hreflang="en-BE" href="https://kassakompas.be/en/shop/lifetime-licentie/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kassakompas.be/shop/lifetime-licentie/" />
+    <image:image>
+      <image:loc>https://kassakompas.be/shop/assets/kassakompas-softwaredoos.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kassakompas.be/en/shop/lifetime-licentie/</loc>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://kassakompas.be/shop/lifetime-licentie/" />
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://kassakompas.be/fr/boutique/lifetime-licentie/" />
+    <xhtml:link rel="alternate" hreflang="en-BE" href="https://kassakompas.be/en/shop/lifetime-licentie/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kassakompas.be/shop/lifetime-licentie/" />
+    <image:image>
+      <image:loc>https://kassakompas.be/shop/assets/kassakompas-softwaredoos.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://kassakompas.be/shop/los-touchscreen/</loc>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://kassakompas.be/shop/los-touchscreen/" />
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://kassakompas.be/fr/boutique/los-touchscreen/" />
+    <xhtml:link rel="alternate" hreflang="en-BE" href="https://kassakompas.be/en/shop/los-touchscreen/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kassakompas.be/shop/los-touchscreen/" />
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/prijzen/dish-instapkassa.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kassakompas.be/fr/boutique/los-touchscreen/</loc>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://kassakompas.be/shop/los-touchscreen/" />
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://kassakompas.be/fr/boutique/los-touchscreen/" />
+    <xhtml:link rel="alternate" hreflang="en-BE" href="https://kassakompas.be/en/shop/los-touchscreen/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kassakompas.be/shop/los-touchscreen/" />
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/prijzen/dish-instapkassa.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kassakompas.be/en/shop/los-touchscreen/</loc>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://kassakompas.be/shop/los-touchscreen/" />
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://kassakompas.be/fr/boutique/los-touchscreen/" />
+    <xhtml:link rel="alternate" hreflang="en-BE" href="https://kassakompas.be/en/shop/los-touchscreen/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kassakompas.be/shop/los-touchscreen/" />
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/prijzen/dish-instapkassa.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://kassakompas.be/shop/pax-a77/</loc>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://kassakompas.be/shop/pax-a77/" />
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://kassakompas.be/fr/boutique/pax-a77/" />
+    <xhtml:link rel="alternate" hreflang="en-BE" href="https://kassakompas.be/en/shop/pax-a77/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kassakompas.be/shop/pax-a77/" />
+    <image:image>
+      <image:loc>https://kassakompas.be/shop/assets/pax-a77-scherp.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kassakompas.be/fr/boutique/pax-a77/</loc>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://kassakompas.be/shop/pax-a77/" />
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://kassakompas.be/fr/boutique/pax-a77/" />
+    <xhtml:link rel="alternate" hreflang="en-BE" href="https://kassakompas.be/en/shop/pax-a77/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kassakompas.be/shop/pax-a77/" />
+    <image:image>
+      <image:loc>https://kassakompas.be/shop/assets/pax-a77-scherp.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kassakompas.be/en/shop/pax-a77/</loc>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://kassakompas.be/shop/pax-a77/" />
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://kassakompas.be/fr/boutique/pax-a77/" />
+    <xhtml:link rel="alternate" hreflang="en-BE" href="https://kassakompas.be/en/shop/pax-a77/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kassakompas.be/shop/pax-a77/" />
+    <image:image>
+      <image:loc>https://kassakompas.be/shop/assets/pax-a77-scherp.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://kassakompas.be/shop/premium-kassabundel/</loc>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://kassakompas.be/shop/premium-kassabundel/" />
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://kassakompas.be/fr/boutique/premium-kassabundel/" />
+    <xhtml:link rel="alternate" hreflang="en-BE" href="https://kassakompas.be/en/shop/premium-kassabundel/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kassakompas.be/shop/premium-kassabundel/" />
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/prijzen/android-kassa.png</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/shop/assets/lcd-klantenscherm-illustratie.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/shop/assets/geldlade-scherp.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/shop/assets/barcodescanner-bundel.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/shop/assets/epson-bonprinter-scherp.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kassakompas.be/fr/boutique/premium-kassabundel/</loc>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://kassakompas.be/shop/premium-kassabundel/" />
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://kassakompas.be/fr/boutique/premium-kassabundel/" />
+    <xhtml:link rel="alternate" hreflang="en-BE" href="https://kassakompas.be/en/shop/premium-kassabundel/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kassakompas.be/shop/premium-kassabundel/" />
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/prijzen/android-kassa.png</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/shop/assets/lcd-klantenscherm-illustratie.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/shop/assets/geldlade-scherp.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/shop/assets/barcodescanner-bundel.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/shop/assets/epson-bonprinter-scherp.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kassakompas.be/en/shop/premium-kassabundel/</loc>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://kassakompas.be/shop/premium-kassabundel/" />
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://kassakompas.be/fr/boutique/premium-kassabundel/" />
+    <xhtml:link rel="alternate" hreflang="en-BE" href="https://kassakompas.be/en/shop/premium-kassabundel/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kassakompas.be/shop/premium-kassabundel/" />
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/prijzen/android-kassa.png</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/shop/assets/lcd-klantenscherm-illustratie.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/shop/assets/geldlade-scherp.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/shop/assets/barcodescanner-bundel.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/shop/assets/epson-bonprinter-scherp.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://kassakompas.be/shop/retail-jaarlicentie/</loc>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://kassakompas.be/shop/retail-jaarlicentie/" />
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://kassakompas.be/fr/boutique/retail-jaarlicentie/" />
+    <xhtml:link rel="alternate" hreflang="en-BE" href="https://kassakompas.be/en/shop/retail-jaarlicentie/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kassakompas.be/shop/retail-jaarlicentie/" />
+    <image:image>
+      <image:loc>https://kassakompas.be/shop/assets/kassakompas-softwaredoos.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kassakompas.be/fr/boutique/retail-jaarlicentie/</loc>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://kassakompas.be/shop/retail-jaarlicentie/" />
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://kassakompas.be/fr/boutique/retail-jaarlicentie/" />
+    <xhtml:link rel="alternate" hreflang="en-BE" href="https://kassakompas.be/en/shop/retail-jaarlicentie/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kassakompas.be/shop/retail-jaarlicentie/" />
+    <image:image>
+      <image:loc>https://kassakompas.be/shop/assets/kassakompas-softwaredoos.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kassakompas.be/en/shop/retail-jaarlicentie/</loc>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://kassakompas.be/shop/retail-jaarlicentie/" />
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://kassakompas.be/fr/boutique/retail-jaarlicentie/" />
+    <xhtml:link rel="alternate" hreflang="en-BE" href="https://kassakompas.be/en/shop/retail-jaarlicentie/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kassakompas.be/shop/retail-jaarlicentie/" />
+    <image:image>
+      <image:loc>https://kassakompas.be/shop/assets/kassakompas-softwaredoos.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://kassakompas.be/shop/retail-maandlicentie/</loc>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://kassakompas.be/shop/retail-maandlicentie/" />
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://kassakompas.be/fr/boutique/retail-maandlicentie/" />
+    <xhtml:link rel="alternate" hreflang="en-BE" href="https://kassakompas.be/en/shop/retail-maandlicentie/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kassakompas.be/shop/retail-maandlicentie/" />
+    <image:image>
+      <image:loc>https://kassakompas.be/shop/assets/kassakompas-softwaredoos.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kassakompas.be/fr/boutique/retail-maandlicentie/</loc>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://kassakompas.be/shop/retail-maandlicentie/" />
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://kassakompas.be/fr/boutique/retail-maandlicentie/" />
+    <xhtml:link rel="alternate" hreflang="en-BE" href="https://kassakompas.be/en/shop/retail-maandlicentie/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kassakompas.be/shop/retail-maandlicentie/" />
+    <image:image>
+      <image:loc>https://kassakompas.be/shop/assets/kassakompas-softwaredoos.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kassakompas.be/en/shop/retail-maandlicentie/</loc>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://kassakompas.be/shop/retail-maandlicentie/" />
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://kassakompas.be/fr/boutique/retail-maandlicentie/" />
+    <xhtml:link rel="alternate" hreflang="en-BE" href="https://kassakompas.be/en/shop/retail-maandlicentie/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kassakompas.be/shop/retail-maandlicentie/" />
+    <image:image>
+      <image:loc>https://kassakompas.be/shop/assets/kassakompas-softwaredoos.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://kassakompas.be/shop/touchscreen-klantendisplay/</loc>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://kassakompas.be/shop/touchscreen-klantendisplay/" />
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://kassakompas.be/fr/boutique/touchscreen-klantendisplay/" />
+    <xhtml:link rel="alternate" hreflang="en-BE" href="https://kassakompas.be/en/shop/touchscreen-klantendisplay/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kassakompas.be/shop/touchscreen-klantendisplay/" />
+    <image:image>
+      <image:loc>https://kassakompas.be/shop/assets/dish-ipad.jpeg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kassakompas.be/fr/boutique/touchscreen-klantendisplay/</loc>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://kassakompas.be/shop/touchscreen-klantendisplay/" />
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://kassakompas.be/fr/boutique/touchscreen-klantendisplay/" />
+    <xhtml:link rel="alternate" hreflang="en-BE" href="https://kassakompas.be/en/shop/touchscreen-klantendisplay/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kassakompas.be/shop/touchscreen-klantendisplay/" />
+    <image:image>
+      <image:loc>https://kassakompas.be/shop/assets/dish-ipad.jpeg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kassakompas.be/en/shop/touchscreen-klantendisplay/</loc>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://kassakompas.be/shop/touchscreen-klantendisplay/" />
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://kassakompas.be/fr/boutique/touchscreen-klantendisplay/" />
+    <xhtml:link rel="alternate" hreflang="en-BE" href="https://kassakompas.be/en/shop/touchscreen-klantendisplay/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kassakompas.be/shop/touchscreen-klantendisplay/" />
+    <image:image>
+      <image:loc>https://kassakompas.be/shop/assets/dish-ipad.jpeg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://kassakompas.be/shop/touchscreen-slim-lcd/</loc>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://kassakompas.be/shop/touchscreen-slim-lcd/" />
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://kassakompas.be/fr/boutique/touchscreen-slim-lcd/" />
+    <xhtml:link rel="alternate" hreflang="en-BE" href="https://kassakompas.be/en/shop/touchscreen-slim-lcd/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kassakompas.be/shop/touchscreen-slim-lcd/" />
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/prijzen/android-kassa.png</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/shop/assets/lcd-klantenscherm-illustratie.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kassakompas.be/fr/boutique/touchscreen-slim-lcd/</loc>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://kassakompas.be/shop/touchscreen-slim-lcd/" />
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://kassakompas.be/fr/boutique/touchscreen-slim-lcd/" />
+    <xhtml:link rel="alternate" hreflang="en-BE" href="https://kassakompas.be/en/shop/touchscreen-slim-lcd/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kassakompas.be/shop/touchscreen-slim-lcd/" />
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/prijzen/android-kassa.png</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/shop/assets/lcd-klantenscherm-illustratie.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kassakompas.be/en/shop/touchscreen-slim-lcd/</loc>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://kassakompas.be/shop/touchscreen-slim-lcd/" />
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://kassakompas.be/fr/boutique/touchscreen-slim-lcd/" />
+    <xhtml:link rel="alternate" hreflang="en-BE" href="https://kassakompas.be/en/shop/touchscreen-slim-lcd/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kassakompas.be/shop/touchscreen-slim-lcd/" />
+    <image:image>
+      <image:loc>https://kassakompas.be/assets/prijzen/android-kassa.png</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kassakompas.be/shop/assets/lcd-klantenscherm-illustratie.webp</image:loc>
+    </image:image>
   </url>
 </urlset>

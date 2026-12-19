@@ -1,0 +1,14 @@
+﻿URL;HTTP;Eind-URL;Content type;Canonical;Meta robots;Waarneming
+https://kassakompas.be/;200;https://kassakompas.be/;text/html;https://kassakompas.be/;index,follow,max-image-preview:large;KassaKompas | Betaalbaar kassasysteem huren of kopen in België
+https://kassakompas.be/fr/;200;https://kassakompas.be/fr/;text/html;https://kassakompas.be/fr/;index,follow,max-image-preview:large;KassaKompas | Louer ou acheter une caisse abordable en Belgique
+https://kassakompas.be/en/;200;https://kassakompas.be/en/;text/html;https://kassakompas.be/en/;index,follow,max-image-preview:large;KassaKompas | Affordable POS systems to rent or buy in Belgium
+https://kassakompas.be/horeca.html;200;https://kassakompas.be/horeca;text/html;https://kassakompas.be/horeca.html;index,follow,max-image-preview:large;Horeca kassasysteem vanaf € 39/maand excl. btw | KassaKompas
+https://kassakompas.be/retail.html;200;https://kassakompas.be/retail;text/html;https://kassakompas.be/retail.html;index,follow,max-image-preview:large;Retail kassasysteem vanaf € 19/maand excl. btw | KassaKompas
+https://kassakompas.be/prijzen/;200;https://kassakompas.be/prijzen/;text/html;https://kassakompas.be/prijzen/;;Prijzen kassasoftware | Maandelijks of jaarlijks | KassaKompas
+https://kassakompas.be/shop/;200;https://kassakompas.be/shop/;text/html;https://kassakompas.be/shop/;;Shop — kassa’s, licenties en toebehoren | KassaKompas
+https://kassakompas.be/contact/;200;https://kassakompas.be/contact/;text/html;https://kassakompas.be/contact/;;Contact met KassaKompas | Persoonlijk advies voor jouw kassasysteem
+https://kassakompas.be/fr/contact/;200;https://kassakompas.be/fr/contact/;text/html;https://kassakompas.be/fr/contact/;;Contact KassaKompas | Conseils personnalisés pour votre caisse
+https://kassakompas.be/en/contact/;200;https://kassakompas.be/en/contact/;text/html;https://kassakompas.be/en/contact/;;Contact KassaKompas | Personal advice for your POS system
+https://kassakompas.be/robots.txt;200;https://kassakompas.be/robots.txt;text/plain;;;User-agent: * | Disallow: |  | Sitemap: https://kassakompas.be/sitemap.xml | 
+https://kassakompas.be/sitemap.xml;200;https://kassakompas.be/sitemap.xml;text/xml;;;Aantal URL’s in live sitemap: 129
+https://www.kassakompas.be/;200;https://kassakompas.be/;text/html;https://kassakompas.be/;index,follow,max-image-preview:large;KassaKompas | Betaalbaar kassasysteem huren of kopen in België

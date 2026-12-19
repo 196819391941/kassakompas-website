@@ -1,0 +1,186 @@
+{
+  "allow": {
+    "Aalst": [
+      "9300",
+      "9308",
+      "9310",
+      "9320"
+    ],
+    "Berlare": [
+      "9290"
+    ],
+    "Beveren-Kruibeke-Zwijndrecht": [
+      "9120",
+      "9130",
+      "9150",
+      "2070"
+    ],
+    "Buggenhout": [
+      "9255"
+    ],
+    "Denderleeuw": [
+      "9470",
+      "9472",
+      "9473"
+    ],
+    "Dendermonde": [
+      "9200"
+    ],
+    "Erpe-Mere": [
+      "9420"
+    ],
+    "Geraardsbergen": [
+      "9500",
+      "9506"
+    ],
+    "Haaltert": [
+      "9450",
+      "9451"
+    ],
+    "Hamme": [
+      "9220"
+    ],
+    "Herzele": [
+      "9550",
+      "9551",
+      "9552"
+    ],
+    "Lebbeke": [
+      "9280"
+    ],
+    "Lede": [
+      "9340"
+    ],
+    "Lokeren": [
+      "9160",
+      "9180"
+    ],
+    "Ninove": [
+      "9400",
+      "9401",
+      "9402",
+      "9403",
+      "9404",
+      "9406"
+    ],
+    "Sint-Gillis-Waas": [
+      "9170"
+    ],
+    "Sint-Lievens-Houtem": [
+      "9520",
+      "9521"
+    ],
+    "Sint-Niklaas": [
+      "9100",
+      "9111",
+      "9112"
+    ],
+    "Stekene": [
+      "9190"
+    ],
+    "Temse": [
+      "9140"
+    ],
+    "Waasmunster": [
+      "9250"
+    ],
+    "Wichelen": [
+      "9260"
+    ],
+    "Zele": [
+      "9240"
+    ],
+    "Aartselaar": [
+      "2630"
+    ],
+    "Antwerpen": [
+      "2000",
+      "2018",
+      "2020",
+      "2030",
+      "2040",
+      "2050",
+      "2060",
+      "2100",
+      "2140",
+      "2150",
+      "2170",
+      "2180",
+      "2600",
+      "2610",
+      "2660"
+    ],
+    "Bonheiden": [
+      "2820"
+    ],
+    "Boom": [
+      "2850"
+    ],
+    "Bornem": [
+      "2880"
+    ],
+    "Duffel": [
+      "2570"
+    ],
+    "Edegem": [
+      "2650"
+    ],
+    "Hemiksem": [
+      "2620"
+    ],
+    "Hove": [
+      "2540"
+    ],
+    "Kontich": [
+      "2550"
+    ],
+    "Lint": [
+      "2547"
+    ],
+    "Mechelen": [
+      "2800",
+      "2801",
+      "2811",
+      "2812"
+    ],
+    "Mortsel": [
+      "2640"
+    ],
+    "Niel": [
+      "2845"
+    ],
+    "Puurs-Sint-Amands": [
+      "2870",
+      "2890"
+    ],
+    "Rumst": [
+      "2840"
+    ],
+    "Schelle": [
+      "2627"
+    ],
+    "Sint-Katelijne-Waver": [
+      "2860",
+      "2861"
+    ],
+    "Stabroek": [
+      "2940"
+    ],
+    "Willebroek": [
+      "2830"
+    ]
+  },
+  "exclude": [
+    "Lochristi",
+    "Laarne",
+    "Wetteren",
+    "Oosterzele",
+    "Zottegem",
+    "Lierde"
+  ],
+  "excludeZones": [
+    "Tom",
+    "Brabant"
+  ],
+  "defaultTarget": false
+}
