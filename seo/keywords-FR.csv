@@ -1,0 +1,444 @@
+﻿Zoekwoord;Taal;Sector;Cluster;Intentie;Gebied;Prioriteit;URL;Aantal;Impressies;Klikken;EUR;Conversies;Volume;Status
+location ou achat de caisse;FR;Algemeen;location ou achat de caisse;Huur;geo.json;P;https://kassakompas.be/fr/;;;;;;;Hypothese
+caisse horeca;FR;Horeca;caisse horeca;Vergelijken;geo.json;P;https://kassakompas.be/fr/horeca.html;;;;;;;Hypothese
+caisse pour magasin;FR;Retail;caisse pour magasin;Vergelijken;geo.json;P;https://kassakompas.be/fr/retail.html;;;;;;;Hypothese
+caisse pour boutique de vêtements;FR;Mode;caisse pour boutique de vêtements;Vergelijken;geo.json;P;https://kassakompas.be/fr/retail/kleding/;;;;;;;Hypothese
+logiciel de caisse;FR;Software;logiciel de caisse;Vergelijken;geo.json;P;https://kassakompas.be/fr/kassasoftware.html;;;;;;;Hypothese
+fournisseur de caisses près de moi;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;P;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+acheter une caisse;FR;Algemeen;location ou achat de caisse;Aankoop;geo.json;S;https://kassakompas.be/fr/;;;;;;;Hypothese
+louer une caisse enregistreuse;FR;Algemeen;location ou achat de caisse;Huur;geo.json;S;https://kassakompas.be/fr/;;;;;;;Hypothese
+quel est le prix d’une caisse;FR;Algemeen;location ou achat de caisse;Prijs;geo.json;S;https://kassakompas.be/fr/;;;;;;;Hypothese
+devis pour une caisse;FR;Algemeen;location ou achat de caisse;Prijs;geo.json;S;https://kassakompas.be/fr/;;;;;;;Hypothese
+caisse sans abonnement;FR;Algemeen;location ou achat de caisse;Vergelijken;geo.json;S;https://kassakompas.be/fr/;;;;;;;Hypothese
+licence perpétuelle;FR;Algemeen;location ou achat de caisse;Vergelijken;geo.json;S;https://kassakompas.be/fr/;;;;;;;Hypothese
+caisse professionnelle;FR;Algemeen;location ou achat de caisse;Vergelijken;geo.json;S;https://kassakompas.be/fr/;;;;;;;Hypothese
+caisse abordable;FR;Algemeen;location ou achat de caisse;Vergelijken;geo.json;S;https://kassakompas.be/fr/;;;;;;;Hypothese
+caisse numérique;FR;Algemeen;location ou achat de caisse;Vergelijken;geo.json;S;https://kassakompas.be/fr/;;;;;;;Hypothese
+fournisseur de caisses;FR;Algemeen;location ou achat de caisse;Vergelijken;geo.json;S;https://kassakompas.be/fr/;;;;;;;Hypothese
+location de caisse horeca;FR;Horeca;caisse horeca;Huur;geo.json;S;https://kassakompas.be/fr/horeca.html;;;;;;;Hypothese
+acheter une caisse horeca;FR;Horeca;caisse horeca;Aankoop;geo.json;S;https://kassakompas.be/fr/horeca.html;;;;;;;Hypothese
+système de caisse enregistreuse;FR;Horeca;caisse horeca;Vergelijken;geo.json;S;https://kassakompas.be/fr/horeca.html;;;;;;;Hypothese
+caisse blanche;FR;Horeca;caisse horeca;Regelgeving;geo.json;S;https://kassakompas.be/fr/horeca.html;;;;;;;Hypothese
+sce 2.0;FR;Horeca;caisse horeca;Regelgeving;geo.json;S;https://kassakompas.be/fr/horeca.html;;;;;;;Hypothese
+boîte noire horeca 2.0;FR;Horeca;caisse horeca;Vergelijken;geo.json;S;https://kassakompas.be/fr/horeca.html;;;;;;;Hypothese
+module de données fiscales fdm;FR;Horeca;caisse horeca;Regelgeving;geo.json;S;https://kassakompas.be/fr/horeca.html;;;;;;;Hypothese
+caisse mobile;FR;Horeca;caisse horeca;Mobiel;geo.json;S;https://kassakompas.be/fr/horeca.html;;;;;;;Hypothese
+caisse sur smartphone;FR;Horeca;caisse horeca;Vergelijken;geo.json;S;https://kassakompas.be/fr/horeca.html;;;;;;;Hypothese
+terminal de commande portable;FR;Horeca;caisse horeca;Vergelijken;geo.json;S;https://kassakompas.be/fr/horeca.html;;;;;;;Hypothese
+caisse sur tablette;FR;Horeca;caisse horeca;Mobiel;geo.json;S;https://kassakompas.be/fr/horeca.html;;;;;;;Hypothese
+caisse tactile;FR;Retail;caisse pour magasin;Vergelijken;geo.json;S;https://kassakompas.be/fr/retail.html;;;;;;;Hypothese
+caisse avec gestion de stock;FR;Retail;caisse pour magasin;Vergelijken;geo.json;S;https://kassakompas.be/fr/retail.html;;;;;;;Hypothese
+gestion de cuisine;FR;Software;logiciel de caisse;Vergelijken;geo.json;S;https://kassakompas.be/fr/kassasoftware.html;;;;;;;Hypothese
+écran de cuisine;FR;Software;logiciel de caisse;Vergelijken;geo.json;S;https://kassakompas.be/fr/kassasoftware.html;;;;;;;Hypothese
+borne de commande;FR;Software;logiciel de caisse;Vergelijken;geo.json;S;https://kassakompas.be/fr/kassasoftware.html;;;;;;;Hypothese
+borne mobile;FR;Software;logiciel de caisse;Mobiel;geo.json;S;https://kassakompas.be/fr/kassasoftware.html;;;;;;;Hypothese
+borne libre-service;FR;Software;logiciel de caisse;Vergelijken;geo.json;S;https://kassakompas.be/fr/kassasoftware.html;;;;;;;Hypothese
+caisse connectée à une boutique en ligne;FR;Software;logiciel de caisse;Vergelijken;geo.json;S;https://kassakompas.be/fr/kassasoftware.html;;;;;;;Hypothese
+caisse compatible woocommerce;FR;Software;logiciel de caisse;Vergelijken;geo.json;S;https://kassakompas.be/fr/kassasoftware.html;;;;;;;Hypothese
+caisse avec terminal de paiement;FR;Software;logiciel de caisse;Vergelijken;geo.json;S;https://kassakompas.be/fr/kassasoftware.html;;;;;;;Hypothese
+intégration comptable;FR;Software;logiciel de caisse;Vergelijken;geo.json;S;https://kassakompas.be/fr/kassasoftware.html;;;;;;;Hypothese
+caisse pour restaurant;FR;Horeca;caisse horeca;Vergelijken;geo.json;S;https://kassakompas.be/fr/horeca.html;;;;;;;Hypothese
+caisse pour friterie;FR;Horeca;caisse horeca;Vergelijken;geo.json;S;https://kassakompas.be/fr/horeca.html;;;;;;;Hypothese
+caisse pour café;FR;Horeca;caisse horeca;Vergelijken;geo.json;S;https://kassakompas.be/fr/horeca.html;;;;;;;Hypothese
+caisse pour hôtel;FR;Horeca;caisse horeca;Vergelijken;geo.json;S;https://kassakompas.be/fr/horeca.html;;;;;;;Hypothese
+caisse pour cafétéria;FR;Horeca;caisse horeca;Vergelijken;geo.json;S;https://kassakompas.be/fr/horeca.html;;;;;;;Hypothese
+caisse pour à emporter;FR;Horeca;caisse horeca;Vergelijken;geo.json;S;https://kassakompas.be/fr/horeca.html;;;;;;;Hypothese
+caisse pour sandwicherie;FR;Horeca;caisse horeca;Vergelijken;geo.json;S;https://kassakompas.be/fr/horeca.html;;;;;;;Hypothese
+caisse pour snack;FR;Horeca;caisse horeca;Vergelijken;geo.json;S;https://kassakompas.be/fr/horeca.html;;;;;;;Hypothese
+caisse pour brasserie;FR;Horeca;caisse horeca;Vergelijken;geo.json;S;https://kassakompas.be/fr/horeca.html;;;;;;;Hypothese
+caisse pour food truck;FR;Horeca;caisse horeca;Vergelijken;geo.json;S;https://kassakompas.be/fr/horeca.html;;;;;;;Hypothese
+caisse pour nouveau restaurant;FR;Horeca;caisse horeca;Vergelijken;geo.json;S;https://kassakompas.be/fr/horeca.html;;;;;;;Hypothese
+caisse pour boulangerie;FR;Retail;caisse pour magasin;Vergelijken;geo.json;S;https://kassakompas.be/fr/retail.html;;;;;;;Hypothese
+caisse pour boucherie;FR;Retail;caisse pour magasin;Vergelijken;geo.json;S;https://kassakompas.be/fr/retail.html;;;;;;;Hypothese
+caisse pour commerce spécialisé;FR;Retail;caisse pour magasin;Vergelijken;geo.json;S;https://kassakompas.be/fr/retail.html;;;;;;;Hypothese
+caisse pour grossiste;FR;Retail;caisse pour magasin;Vergelijken;geo.json;S;https://kassakompas.be/fr/retail.html;;;;;;;Hypothese
+location ou achat de caisse Aalst;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+caisse horeca Aalst;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+caisse pour magasin Aalst;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+logiciel de caisse Aalst;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+Quelle caisse choisir pour mon magasin à Aalst?;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+location ou achat de caisse Berlare;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+caisse horeca Berlare;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+caisse pour magasin Berlare;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+logiciel de caisse Berlare;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+Quelle caisse choisir pour mon magasin à Berlare?;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+location ou achat de caisse Beveren-Kruibeke-Zwijndrecht;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+caisse horeca Beveren-Kruibeke-Zwijndrecht;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+caisse pour magasin Beveren-Kruibeke-Zwijndrecht;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+logiciel de caisse Beveren-Kruibeke-Zwijndrecht;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+Quelle caisse choisir pour mon magasin à Beveren-Kruibeke-Zwijndrecht?;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+location ou achat de caisse Buggenhout;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+caisse horeca Buggenhout;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+caisse pour magasin Buggenhout;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+logiciel de caisse Buggenhout;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+Quelle caisse choisir pour mon magasin à Buggenhout?;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+location ou achat de caisse Denderleeuw;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+caisse horeca Denderleeuw;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+caisse pour magasin Denderleeuw;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+logiciel de caisse Denderleeuw;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+Quelle caisse choisir pour mon magasin à Denderleeuw?;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+location ou achat de caisse Dendermonde;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+caisse horeca Dendermonde;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+caisse pour magasin Dendermonde;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+logiciel de caisse Dendermonde;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+Quelle caisse choisir pour mon magasin à Dendermonde?;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+location ou achat de caisse Erpe-Mere;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+caisse horeca Erpe-Mere;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+caisse pour magasin Erpe-Mere;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+logiciel de caisse Erpe-Mere;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+Quelle caisse choisir pour mon magasin à Erpe-Mere?;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+location ou achat de caisse Geraardsbergen;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+caisse horeca Geraardsbergen;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+caisse pour magasin Geraardsbergen;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+logiciel de caisse Geraardsbergen;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+Quelle caisse choisir pour mon magasin à Geraardsbergen?;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+location ou achat de caisse Haaltert;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+caisse horeca Haaltert;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+caisse pour magasin Haaltert;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+logiciel de caisse Haaltert;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+Quelle caisse choisir pour mon magasin à Haaltert?;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+location ou achat de caisse Hamme;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+caisse horeca Hamme;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+caisse pour magasin Hamme;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+logiciel de caisse Hamme;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+Quelle caisse choisir pour mon magasin à Hamme?;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+location ou achat de caisse Herzele;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+caisse horeca Herzele;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+caisse pour magasin Herzele;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+logiciel de caisse Herzele;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+Quelle caisse choisir pour mon magasin à Herzele?;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+location ou achat de caisse Lebbeke;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+caisse horeca Lebbeke;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+caisse pour magasin Lebbeke;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+logiciel de caisse Lebbeke;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+Quelle caisse choisir pour mon magasin à Lebbeke?;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+location ou achat de caisse Lede;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+caisse horeca Lede;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+caisse pour magasin Lede;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+logiciel de caisse Lede;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+Quelle caisse choisir pour mon magasin à Lede?;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+location ou achat de caisse Lokeren;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+caisse horeca Lokeren;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+caisse pour magasin Lokeren;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+logiciel de caisse Lokeren;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+Quelle caisse choisir pour mon magasin à Lokeren?;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+location ou achat de caisse Ninove;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+caisse horeca Ninove;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+caisse pour magasin Ninove;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+logiciel de caisse Ninove;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+Quelle caisse choisir pour mon magasin à Ninove?;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+location ou achat de caisse Sint-Gillis-Waas;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+caisse horeca Sint-Gillis-Waas;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+caisse pour magasin Sint-Gillis-Waas;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+logiciel de caisse Sint-Gillis-Waas;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+Quelle caisse choisir pour mon magasin à Sint-Gillis-Waas?;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+location ou achat de caisse Sint-Lievens-Houtem;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+caisse horeca Sint-Lievens-Houtem;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+caisse pour magasin Sint-Lievens-Houtem;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+logiciel de caisse Sint-Lievens-Houtem;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+Quelle caisse choisir pour mon magasin à Sint-Lievens-Houtem?;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+location ou achat de caisse Sint-Niklaas;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+caisse horeca Sint-Niklaas;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+caisse pour magasin Sint-Niklaas;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+logiciel de caisse Sint-Niklaas;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+Quelle caisse choisir pour mon magasin à Sint-Niklaas?;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+location ou achat de caisse Stekene;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+caisse horeca Stekene;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+caisse pour magasin Stekene;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+logiciel de caisse Stekene;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+Quelle caisse choisir pour mon magasin à Stekene?;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+location ou achat de caisse Temse;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+caisse horeca Temse;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+caisse pour magasin Temse;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+logiciel de caisse Temse;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+Quelle caisse choisir pour mon magasin à Temse?;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+location ou achat de caisse Waasmunster;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+caisse horeca Waasmunster;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+caisse pour magasin Waasmunster;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+logiciel de caisse Waasmunster;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+Quelle caisse choisir pour mon magasin à Waasmunster?;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+location ou achat de caisse Wichelen;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+caisse horeca Wichelen;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+caisse pour magasin Wichelen;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+logiciel de caisse Wichelen;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+Quelle caisse choisir pour mon magasin à Wichelen?;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+location ou achat de caisse Zele;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+caisse horeca Zele;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+caisse pour magasin Zele;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+logiciel de caisse Zele;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+Quelle caisse choisir pour mon magasin à Zele?;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+location ou achat de caisse Aartselaar;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+caisse horeca Aartselaar;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+caisse pour magasin Aartselaar;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+logiciel de caisse Aartselaar;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+Quelle caisse choisir pour mon magasin à Aartselaar?;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+location ou achat de caisse Anvers;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+caisse horeca Anvers;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+caisse pour magasin Anvers;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+logiciel de caisse Anvers;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+Quelle caisse choisir pour mon magasin à Anvers?;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+location ou achat de caisse Bonheiden;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+caisse horeca Bonheiden;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+caisse pour magasin Bonheiden;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+logiciel de caisse Bonheiden;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+Quelle caisse choisir pour mon magasin à Bonheiden?;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+location ou achat de caisse Boom;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+caisse horeca Boom;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+caisse pour magasin Boom;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+logiciel de caisse Boom;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+Quelle caisse choisir pour mon magasin à Boom?;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+location ou achat de caisse Bornem;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+caisse horeca Bornem;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+caisse pour magasin Bornem;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+logiciel de caisse Bornem;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+Quelle caisse choisir pour mon magasin à Bornem?;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+location ou achat de caisse Duffel;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+caisse horeca Duffel;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+caisse pour magasin Duffel;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+logiciel de caisse Duffel;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+Quelle caisse choisir pour mon magasin à Duffel?;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+location ou achat de caisse Edegem;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+caisse horeca Edegem;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+caisse pour magasin Edegem;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+logiciel de caisse Edegem;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+Quelle caisse choisir pour mon magasin à Edegem?;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+location ou achat de caisse Hemiksem;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+caisse horeca Hemiksem;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+caisse pour magasin Hemiksem;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+logiciel de caisse Hemiksem;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+Quelle caisse choisir pour mon magasin à Hemiksem?;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+location ou achat de caisse Hove;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+caisse horeca Hove;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+caisse pour magasin Hove;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+logiciel de caisse Hove;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+Quelle caisse choisir pour mon magasin à Hove?;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+location ou achat de caisse Kontich;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+caisse horeca Kontich;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+caisse pour magasin Kontich;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+logiciel de caisse Kontich;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+Quelle caisse choisir pour mon magasin à Kontich?;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+location ou achat de caisse Lint;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+caisse horeca Lint;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+caisse pour magasin Lint;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+logiciel de caisse Lint;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+Quelle caisse choisir pour mon magasin à Lint?;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+location ou achat de caisse Mechelen;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+caisse horeca Mechelen;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+caisse pour magasin Mechelen;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+logiciel de caisse Mechelen;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+Quelle caisse choisir pour mon magasin à Mechelen?;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+location ou achat de caisse Mortsel;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+caisse horeca Mortsel;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+caisse pour magasin Mortsel;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+logiciel de caisse Mortsel;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+Quelle caisse choisir pour mon magasin à Mortsel?;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+location ou achat de caisse Niel;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+caisse horeca Niel;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+caisse pour magasin Niel;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+logiciel de caisse Niel;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+Quelle caisse choisir pour mon magasin à Niel?;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+location ou achat de caisse Puurs-Sint-Amands;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+caisse horeca Puurs-Sint-Amands;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+caisse pour magasin Puurs-Sint-Amands;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+logiciel de caisse Puurs-Sint-Amands;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+Quelle caisse choisir pour mon magasin à Puurs-Sint-Amands?;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+location ou achat de caisse Rumst;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+caisse horeca Rumst;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+caisse pour magasin Rumst;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+logiciel de caisse Rumst;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+Quelle caisse choisir pour mon magasin à Rumst?;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+location ou achat de caisse Schelle;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+caisse horeca Schelle;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+caisse pour magasin Schelle;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+logiciel de caisse Schelle;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+Quelle caisse choisir pour mon magasin à Schelle?;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+location ou achat de caisse Sint-Katelijne-Waver;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+caisse horeca Sint-Katelijne-Waver;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+caisse pour magasin Sint-Katelijne-Waver;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+logiciel de caisse Sint-Katelijne-Waver;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+Quelle caisse choisir pour mon magasin à Sint-Katelijne-Waver?;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+location ou achat de caisse Stabroek;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+caisse horeca Stabroek;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+caisse pour magasin Stabroek;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+logiciel de caisse Stabroek;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+Quelle caisse choisir pour mon magasin à Stabroek?;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+location ou achat de caisse Willebroek;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+caisse horeca Willebroek;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+caisse pour magasin Willebroek;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+logiciel de caisse Willebroek;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+Quelle caisse choisir pour mon magasin à Willebroek?;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Hypothese
+caisse enregistreuse Gijzegem 9308;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Eerst postcode verifiëren
+caisse enregistreuse Hofstade 9308;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Eerst postcode verifiëren
+caisse enregistreuse Baardegem 9310;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Eerst postcode verifiëren
+caisse enregistreuse Herdersem 9310;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Eerst postcode verifiëren
+caisse enregistreuse Meldert 9310;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Eerst postcode verifiëren
+caisse enregistreuse Moorsel 9310;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Eerst postcode verifiëren
+caisse enregistreuse Erembodegem 9320;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Eerst postcode verifiëren
+caisse enregistreuse Nieuwerkerken 9320;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Eerst postcode verifiëren
+caisse enregistreuse Overmere 9290;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Eerst postcode verifiëren
+caisse enregistreuse Uitbergen 9290;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Eerst postcode verifiëren
+caisse enregistreuse Haasdonk 9120;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Eerst postcode verifiëren
+caisse enregistreuse Kallo 9120;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Eerst postcode verifiëren
+caisse enregistreuse Melsele 9120;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Eerst postcode verifiëren
+caisse enregistreuse Vrasene 9120;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Eerst postcode verifiëren
+caisse enregistreuse Beveren 9120;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Eerst postcode verifiëren
+caisse enregistreuse Doel 9130;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Eerst postcode verifiëren
+caisse enregistreuse Kallo 9130;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Eerst postcode verifiëren
+caisse enregistreuse Kieldrecht 9130;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Eerst postcode verifiëren
+caisse enregistreuse Verrebroek 9130;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Eerst postcode verifiëren
+caisse enregistreuse Bazel 9150;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Eerst postcode verifiëren
+caisse enregistreuse Kruibeke 9150;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Eerst postcode verifiëren
+caisse enregistreuse Rupelmonde 9150;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Eerst postcode verifiëren
+caisse enregistreuse Burcht 2070;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Eerst postcode verifiëren
+caisse enregistreuse Zwijndrecht 2070;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Eerst postcode verifiëren
+caisse enregistreuse Opdorp 9255;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Eerst postcode verifiëren
+caisse enregistreuse Iddergem 9472;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Eerst postcode verifiëren
+caisse enregistreuse Welle 9473;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Eerst postcode verifiëren
+caisse enregistreuse Appels 9200;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Eerst postcode verifiëren
+caisse enregistreuse Baasrode 9200;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Eerst postcode verifiëren
+caisse enregistreuse Grembergen 9200;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Eerst postcode verifiëren
+caisse enregistreuse Mespelare 9200;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Eerst postcode verifiëren
+caisse enregistreuse Oudegem 9200;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Eerst postcode verifiëren
+caisse enregistreuse Schoonaarde 9200;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Eerst postcode verifiëren
+caisse enregistreuse Sint-Gillis-Dendermonde 9200;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Eerst postcode verifiëren
+caisse enregistreuse Aaigem 9420;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Eerst postcode verifiëren
+caisse enregistreuse Bambrugge 9420;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Eerst postcode verifiëren
+caisse enregistreuse Burst 9420;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Eerst postcode verifiëren
+caisse enregistreuse Erondegem 9420;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Eerst postcode verifiëren
+caisse enregistreuse Erpe 9420;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Eerst postcode verifiëren
+caisse enregistreuse Mere 9420;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Eerst postcode verifiëren
+caisse enregistreuse Ottergem 9420;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Eerst postcode verifiëren
+caisse enregistreuse Vlekkem 9420;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Eerst postcode verifiëren
+caisse enregistreuse Goeferdinge 9500;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Eerst postcode verifiëren
+caisse enregistreuse Moerbeke 9500;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Eerst postcode verifiëren
+caisse enregistreuse Nederboelare 9500;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Eerst postcode verifiëren
+caisse enregistreuse Onkerzele 9500;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Eerst postcode verifiëren
+caisse enregistreuse Ophasselt 9500;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Eerst postcode verifiëren
+caisse enregistreuse Overboelare 9500;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Eerst postcode verifiëren
+caisse enregistreuse Viane 9500;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Eerst postcode verifiëren
+caisse enregistreuse Zarlardinge 9500;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Eerst postcode verifiëren
+caisse enregistreuse Grimminge 9506;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Eerst postcode verifiëren
+caisse enregistreuse Idegem 9506;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Eerst postcode verifiëren
+caisse enregistreuse Nieuwenhove 9506;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Eerst postcode verifiëren
+caisse enregistreuse Schendelbeke 9506;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Eerst postcode verifiëren
+caisse enregistreuse Smeerebbe-Vloerzegem 9506;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Eerst postcode verifiëren
+caisse enregistreuse Waarbeke 9506;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Eerst postcode verifiëren
+caisse enregistreuse Zandbergen 9506;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Eerst postcode verifiëren
+caisse enregistreuse Denderhoutem 9450;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Eerst postcode verifiëren
+caisse enregistreuse Heldergem 9450;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Eerst postcode verifiëren
+caisse enregistreuse Kerksken 9451;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Eerst postcode verifiëren
+caisse enregistreuse Moerzeke 9220;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Eerst postcode verifiëren
+caisse enregistreuse Hillegem 9550;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Eerst postcode verifiëren
+caisse enregistreuse Sint-Antelinks 9550;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Eerst postcode verifiëren
+caisse enregistreuse Sint-Lievens-Esse 9550;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Eerst postcode verifiëren
+caisse enregistreuse Steenhuize-Wijnhuize 9550;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Eerst postcode verifiëren
+caisse enregistreuse Woubrechtegem 9550;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Eerst postcode verifiëren
+caisse enregistreuse Ressegem 9551;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Eerst postcode verifiëren
+caisse enregistreuse Borsbeke 9552;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Eerst postcode verifiëren
+caisse enregistreuse Denderbelle 9280;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Eerst postcode verifiëren
+caisse enregistreuse Wieze 9280;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Eerst postcode verifiëren
+caisse enregistreuse Impe 9340;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Eerst postcode verifiëren
+caisse enregistreuse Oordegem 9340;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Eerst postcode verifiëren
+caisse enregistreuse Smetlede 9340;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Eerst postcode verifiëren
+caisse enregistreuse Wanzele 9340;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Eerst postcode verifiëren
+caisse enregistreuse Daknam 9160;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Eerst postcode verifiëren
+caisse enregistreuse Eksaarde 9160;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Eerst postcode verifiëren
+caisse enregistreuse Moerbeke-Waas 9180;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Eerst postcode verifiëren
+caisse enregistreuse Appelterre-Eichem 9400;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Eerst postcode verifiëren
+caisse enregistreuse Denderwindeke 9400;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Eerst postcode verifiëren
+caisse enregistreuse Lieferinge 9400;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Eerst postcode verifiëren
+caisse enregistreuse Nederhasselt 9400;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Eerst postcode verifiëren
+caisse enregistreuse Okegem 9400;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Eerst postcode verifiëren
+caisse enregistreuse Voorde 9400;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Eerst postcode verifiëren
+caisse enregistreuse Pollare 9401;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Eerst postcode verifiëren
+caisse enregistreuse Meerbeke 9402;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Eerst postcode verifiëren
+caisse enregistreuse Neigem 9403;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Eerst postcode verifiëren
+caisse enregistreuse Aspelare 9404;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Eerst postcode verifiëren
+caisse enregistreuse Outer 9406;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Eerst postcode verifiëren
+caisse enregistreuse De Klinge 9170;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Eerst postcode verifiëren
+caisse enregistreuse Meerdonk 9170;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Eerst postcode verifiëren
+caisse enregistreuse Sint-Pauwels 9170;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Eerst postcode verifiëren
+caisse enregistreuse Bavegem 9520;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Eerst postcode verifiëren
+caisse enregistreuse Vlierzele 9520;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Eerst postcode verifiëren
+caisse enregistreuse Zonnegem 9520;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Eerst postcode verifiëren
+caisse enregistreuse Letterhoutem 9521;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Eerst postcode verifiëren
+caisse enregistreuse Nieuwkerken-Waas 9100;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Eerst postcode verifiëren
+caisse enregistreuse Belsele 9111;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Eerst postcode verifiëren
+caisse enregistreuse Sinaai-Waas 9112;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Eerst postcode verifiëren
+caisse enregistreuse Kemzeke 9190;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Eerst postcode verifiëren
+caisse enregistreuse Elversele 9140;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Eerst postcode verifiëren
+caisse enregistreuse Steendorp 9140;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Eerst postcode verifiëren
+caisse enregistreuse Tielrode 9140;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Eerst postcode verifiëren
+caisse enregistreuse Schellebelle 9260;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Eerst postcode verifiëren
+caisse enregistreuse Serskamp 9260;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Eerst postcode verifiëren
+caisse enregistreuse Berendrecht 2040;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Eerst postcode verifiëren
+caisse enregistreuse Lillo 2040;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Eerst postcode verifiëren
+caisse enregistreuse Zandvliet 2040;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Eerst postcode verifiëren
+caisse enregistreuse Deurne 2100;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Eerst postcode verifiëren
+caisse enregistreuse Borgerhout 2140;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Eerst postcode verifiëren
+caisse enregistreuse Borsbeek 2150;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Eerst postcode verifiëren
+caisse enregistreuse Merksem 2170;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Eerst postcode verifiëren
+caisse enregistreuse Ekeren 2180;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Eerst postcode verifiëren
+caisse enregistreuse Berchem 2600;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Eerst postcode verifiëren
+caisse enregistreuse Wilrijk 2610;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Eerst postcode verifiëren
+caisse enregistreuse Hoboken 2660;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Eerst postcode verifiëren
+caisse enregistreuse Rijmenam 2820;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Eerst postcode verifiëren
+caisse enregistreuse Hingene 2880;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Eerst postcode verifiëren
+caisse enregistreuse Mariekerke 2880;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Eerst postcode verifiëren
+caisse enregistreuse Weert 2880;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Eerst postcode verifiëren
+caisse enregistreuse Waarloos 2550;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Eerst postcode verifiëren
+caisse enregistreuse Walem 2800;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Eerst postcode verifiëren
+caisse enregistreuse Heffen 2801;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Eerst postcode verifiëren
+caisse enregistreuse Hombeek 2811;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Eerst postcode verifiëren
+caisse enregistreuse Leest 2811;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Eerst postcode verifiëren
+caisse enregistreuse Muizen 2812;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Eerst postcode verifiëren
+caisse enregistreuse Breendonk 2870;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Eerst postcode verifiëren
+caisse enregistreuse Liezele 2870;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Eerst postcode verifiëren
+caisse enregistreuse Puurs 2870;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Eerst postcode verifiëren
+caisse enregistreuse Ruisbroek 2870;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Eerst postcode verifiëren
+caisse enregistreuse Lippelo 2890;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Eerst postcode verifiëren
+caisse enregistreuse Oppuurs 2890;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Eerst postcode verifiëren
+caisse enregistreuse Sint-Amands 2890;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Eerst postcode verifiëren
+caisse enregistreuse Reet 2840;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Eerst postcode verifiëren
+caisse enregistreuse Terhagen 2840;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Eerst postcode verifiëren
+caisse enregistreuse Onze-Lieve-Vrouw-Waver 2861;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Eerst postcode verifiëren
+caisse enregistreuse Hoevenen 2940;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Eerst postcode verifiëren
+caisse enregistreuse Blaasveld 2830;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Eerst postcode verifiëren
+caisse enregistreuse Heindonk 2830;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Eerst postcode verifiëren
+caisse enregistreuse Tisselt 2830;FR;Lokaal;fournisseur de caisses près de moi;Lokaal;geo.json;S;https://kassakompas.be/fr/zone.html;;;;;;;Eerst postcode verifiëren
+Quel est le prix d’une solution de type « caisse horeca » à Aalst ?;FR;Horeca;caisse horeca;Prijs;geo.json;S;https://kassakompas.be/fr/horeca.html;;;;;;;Hypothese
+location de caisse horeca à Aalst;FR;Horeca;caisse horeca;Huur;geo.json;S;https://kassakompas.be/fr/horeca.html;;;;;;;Hypothese
+acheter une caisse horeca à Aalst;FR;Horeca;caisse horeca;Aankoop;geo.json;S;https://kassakompas.be/fr/horeca.html;;;;;;;Hypothese
+Quel est le prix d’une solution de type « caisse horeca » à Mechelen ?;FR;Horeca;caisse horeca;Prijs;geo.json;S;https://kassakompas.be/fr/horeca.html;;;;;;;Hypothese
+location de caisse horeca à Mechelen;FR;Horeca;caisse horeca;Huur;geo.json;S;https://kassakompas.be/fr/horeca.html;;;;;;;Hypothese
+acheter une caisse horeca à Mechelen;FR;Horeca;caisse horeca;Aankoop;geo.json;S;https://kassakompas.be/fr/horeca.html;;;;;;;Hypothese
+Quel est le prix d’une solution de type « caisse horeca » à Sint-Niklaas ?;FR;Horeca;caisse horeca;Prijs;geo.json;S;https://kassakompas.be/fr/horeca.html;;;;;;;Hypothese
+location de caisse horeca à Sint-Niklaas;FR;Horeca;caisse horeca;Huur;geo.json;S;https://kassakompas.be/fr/horeca.html;;;;;;;Hypothese
+acheter une caisse horeca à Sint-Niklaas;FR;Horeca;caisse horeca;Aankoop;geo.json;S;https://kassakompas.be/fr/horeca.html;;;;;;;Hypothese
+Quel est le prix d’une solution de type « caisse horeca » à Anvers ?;FR;Horeca;caisse horeca;Prijs;geo.json;S;https://kassakompas.be/fr/horeca.html;;;;;;;Hypothese
+location de caisse horeca à Anvers;FR;Horeca;caisse horeca;Huur;geo.json;S;https://kassakompas.be/fr/horeca.html;;;;;;;Hypothese
+acheter une caisse horeca à Anvers;FR;Horeca;caisse horeca;Aankoop;geo.json;S;https://kassakompas.be/fr/horeca.html;;;;;;;Hypothese
+Quel est le prix d’une solution de type « caisse pour magasin » à Aalst ?;FR;Retail;caisse pour magasin;Prijs;geo.json;S;https://kassakompas.be/fr/retail.html;;;;;;;Hypothese
+location de caisse pour magasin à Aalst;FR;Retail;caisse pour magasin;Huur;geo.json;S;https://kassakompas.be/fr/retail.html;;;;;;;Hypothese
+acheter une caisse pour magasin à Aalst;FR;Retail;caisse pour magasin;Aankoop;geo.json;S;https://kassakompas.be/fr/retail.html;;;;;;;Hypothese
+Quel est le prix d’une solution de type « caisse pour magasin » à Mechelen ?;FR;Retail;caisse pour magasin;Prijs;geo.json;S;https://kassakompas.be/fr/retail.html;;;;;;;Hypothese
+location de caisse pour magasin à Mechelen;FR;Retail;caisse pour magasin;Huur;geo.json;S;https://kassakompas.be/fr/retail.html;;;;;;;Hypothese
+acheter une caisse pour magasin à Mechelen;FR;Retail;caisse pour magasin;Aankoop;geo.json;S;https://kassakompas.be/fr/retail.html;;;;;;;Hypothese
+Quel est le prix d’une solution de type « caisse pour magasin » à Sint-Niklaas ?;FR;Retail;caisse pour magasin;Prijs;geo.json;S;https://kassakompas.be/fr/retail.html;;;;;;;Hypothese
+location de caisse pour magasin à Sint-Niklaas;FR;Retail;caisse pour magasin;Huur;geo.json;S;https://kassakompas.be/fr/retail.html;;;;;;;Hypothese
+acheter une caisse pour magasin à Sint-Niklaas;FR;Retail;caisse pour magasin;Aankoop;geo.json;S;https://kassakompas.be/fr/retail.html;;;;;;;Hypothese
+Quel est le prix d’une solution de type « caisse pour magasin » à Anvers ?;FR;Retail;caisse pour magasin;Prijs;geo.json;S;https://kassakompas.be/fr/retail.html;;;;;;;Hypothese
+location de caisse pour magasin à Anvers;FR;Retail;caisse pour magasin;Huur;geo.json;S;https://kassakompas.be/fr/retail.html;;;;;;;Hypothese
+acheter une caisse pour magasin à Anvers;FR;Retail;caisse pour magasin;Aankoop;geo.json;S;https://kassakompas.be/fr/retail.html;;;;;;;Hypothese
+Quel est le prix d’une solution de type « caisse pour boutique de vêtements » à Aalst ?;FR;Mode;caisse pour boutique de vêtements;Prijs;geo.json;S;https://kassakompas.be/fr/retail/kleding/;;;;;;;Hypothese
+location de caisse pour boutique de vêtements à Aalst;FR;Mode;caisse pour boutique de vêtements;Huur;geo.json;S;https://kassakompas.be/fr/retail/kleding/;;;;;;;Hypothese
+acheter une caisse pour boutique de vêtements à Aalst;FR;Mode;caisse pour boutique de vêtements;Aankoop;geo.json;S;https://kassakompas.be/fr/retail/kleding/;;;;;;;Hypothese
+Quel est le prix d’une solution de type « caisse pour boutique de vêtements » à Mechelen ?;FR;Mode;caisse pour boutique de vêtements;Prijs;geo.json;S;https://kassakompas.be/fr/retail/kleding/;;;;;;;Hypothese
+location de caisse pour boutique de vêtements à Mechelen;FR;Mode;caisse pour boutique de vêtements;Huur;geo.json;S;https://kassakompas.be/fr/retail/kleding/;;;;;;;Hypothese
+acheter une caisse pour boutique de vêtements à Mechelen;FR;Mode;caisse pour boutique de vêtements;Aankoop;geo.json;S;https://kassakompas.be/fr/retail/kleding/;;;;;;;Hypothese
+Quel est le prix d’une solution de type « caisse pour boutique de vêtements » à Sint-Niklaas ?;FR;Mode;caisse pour boutique de vêtements;Prijs;geo.json;S;https://kassakompas.be/fr/retail/kleding/;;;;;;;Hypothese
+location de caisse pour boutique de vêtements à Sint-Niklaas;FR;Mode;caisse pour boutique de vêtements;Huur;geo.json;S;https://kassakompas.be/fr/retail/kleding/;;;;;;;Hypothese
+acheter une caisse pour boutique de vêtements à Sint-Niklaas;FR;Mode;caisse pour boutique de vêtements;Aankoop;geo.json;S;https://kassakompas.be/fr/retail/kleding/;;;;;;;Hypothese
+Quel est le prix d’une solution de type « caisse pour boutique de vêtements » à Anvers ?;FR;Mode;caisse pour boutique de vêtements;Prijs;geo.json;S;https://kassakompas.be/fr/retail/kleding/;;;;;;;Hypothese
+location de caisse pour boutique de vêtements à Anvers;FR;Mode;caisse pour boutique de vêtements;Huur;geo.json;S;https://kassakompas.be/fr/retail/kleding/;;;;;;;Hypothese
+acheter une caisse pour boutique de vêtements à Anvers;FR;Mode;caisse pour boutique de vêtements;Aankoop;geo.json;S;https://kassakompas.be/fr/retail/kleding/;;;;;;;Hypothese

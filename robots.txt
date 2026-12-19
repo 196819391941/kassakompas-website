@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /seo/
+Sitemap: https://kassakompas.be/sitemap.xml

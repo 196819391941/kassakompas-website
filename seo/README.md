@@ -1,0 +1,33 @@
+# KassaKompas • review voor Serge
+
+**Besluit: productie aanhouden.** De laatste geslaagde GitHub Pages-build en main wezen beide naar 3c7c94e3644ddc5b852e446773e85a56be9c1e73. De Pages API noemt https://196819391941.github.io/kassakompas-website/ zonder eigen domeinnaam. De proxy weigert kassakompas.be en www met CONNECT 403. Dit zegt niets over de bereikbaarheid voor klanten. Vergelijk eerst de echte hosting, de shop, formulieren, prijzen en assets met deze versie. De URL’s voor SEO gaan uit van https://kassakompas.be/ op de domeinroot. Plaats ze niet zonder controle op een subpad.
+
+## Versie en herstel
+
+Alleen feature/seo-geo-ai-kassakompas bevat de kandidaat. backup/seo-3c7c94e bewaart de volledige bron en geschiedenis. Maak voor herstel een nieuwe branch vanaf die referentie en vergelijk met de huidige productie. Laat bestaande wijzigingen staan. De bron van een eventuele aparte webshop, hostingregels en externe databases vallen buiten deze Git-kopie. Geen DNS, productie, budget of tracking aangepast. Bewaar deze documentatiemap buiten het webroot bij latere uitrol. De GitHub-repository zelf is openbaar.
+
+## Audit en implementatie
+
+audit-voor.csv inventariseert zes HTML-bestanden. De bestaande proef-koppelingen is een apart ontwerp met noindex,nofollow en verwijzingen naar GitHub Pages. Ongewijzigd en buiten sitemap en testsite gehouden. De vijf commerciële pagina’s hadden één H1, geen canonicals, geen hreflang en drie JSON-LD-blokken in totaal. De NL-teksten, prijzen en oorspronkelijke menu’s zijn behouden. Nieuwe bovenbalk voor taal en werkgebied en onderaan directe offerte per e-mail en telefonie. Vertaalde pagina’s gebruiken dezelfde vormgeving en inhoudelijk ingekorte formuleringen. In FR en EN vervalt het Nederlandse e-mailonderwerp.
+
+audit-na.csv en SEO-matrix.csv bevatten de 18 kandidaatpagina’s. Elk heeft één H1, eigen titel, beschrijving, canonical, nl-BE, fr-BE, en-BE en x-default naar NL, sociale metadata en één JSON-LD-grafiek. /fr/ en /en/ behouden de onderliggende paden om relatieve links stabiel te houden. Geen automatische omleiding op taal of locatie. Bij publicatie index.html naar de map-URL normaliseren op de echte server en de canonicals opnieuw controleren.
+
+Ingesloten rasterbeelden zijn zonder hercompressie naar gedeelde bestanden verplaatst. De drie oorspronkelijke HTML-bestanden voor home, horeca en retail daalden samen van 1.602.517 naar 306.031 bytes zonder compressie. Beelden worden apart geladen. Dit meet geen laadtijd. Oude editor- en controlecode uit opgeslagen kopieën verwijderd. De externe PAX-foto gaf hier 403. Bij een laadfout verschijnt een bestaande algemene terminalfoto met aangepast bijschrift in de alt-tekst. Verifieer beeldrechten en lever desgewenst een eigen foto aan.
+
+## Bronanalyse en geografische grens
+
+MelodysWebsiteinSpe.xlsx, Search keyword report, rijen 4–133, 8 december 2025 t/m 6 januari 2026. Zonder totaalregels. 130 verschillende ruwe velden met matchnotatie. Na verwijderen van matchtekens en normalisatie van hoofdletters blijven 101 varianten over. Horeca 69 → 60, retail 32 → 24, webshop 20 → 12 en algemeen 9 → 5. origineel.csv bundelt de matchvormen en toont de correctie van kassasytemen. Woordvolgorde blijft traceerbaar. Gebruik de clusterkolom en mapping.csv voor synoniemen, niet voor extra pagina’s.
+
+274 vertoningen, 5 klikken, € 11,52 kosten en 1 geregistreerde conversie. Alleen ‘kassa’ (240 vertoningen, 4 klikken, € 11,30 en 1 conversie) en ‘kassasystemen’ (2 vertoningen, 1 klik, € 0,22) kregen klikken. Controleer eerst de conversiedefinitie. Geen bewijs voor omzet of actuele vraag. Historische eenheden staan alleen bij brontermen. Lokale en anderstalige varianten zijn onderzoekshypothesen. Haal in Keyword Planner per taal en ondersteunde gemeente de maandreeks, concurrentie en biedingsbandbreedte op. Behoud lege velden bij onvoldoende gegevens. Toets FR en EN ook met lokale klanten en echte zoekopdrachten.
+
+geo.json is de bron voor de 23 + 20 gemeenten, postcodekoppelingen, werkgebiedpagina’s, areaServed en lokale woorden. Kaart visueel gecontroleerd op vergrote uitsnede. Alleen blauw minus de zes expliciete uitsluitingen. Alles daarbuiten standaard uit, inclusief oranje en groen. Geen toegangsblokkade. Postplaatsen volgens [zipcode-belgium](https://github.com/jief/zipcode-belgium), aangevuld met Beveren en Vlekkem. Postplaatsen, districten en historische deelgemeenten vallen niet altijd samen. Controleer postcodes.csv vóór targeting bij bpost, Statbel en het Vlaams Adressenregister. Bpost was hier geblokkeerd. Let op Borsbeek onder Antwerpen, Moerbeke-Waas onder Lokeren, Beveren, Kruibeke en Zwijndrecht samen, en Puurs met Sint-Amands. Verwar Moerbeke 9500 niet met 9180. Wachtebeke valt onder uitgesloten Lochristi. Controleer grensgevallen zoals Oombergen op adresniveau en gebruik ze voorlopig niet. Bij een wijziging ook alle statische afgeleiden bijwerken en controleren.
+
+## Structured data en AI
+
+Organization met echte contactkanalen en 43 AdministrativeArea-namen, WebSite en gelokaliseerde WebPage, plus BreadcrumbList op binnenpagina’s. Geen verzonnen winkelvestigingen, reviews of productaanbiedingen. Alle 18 grafieken als JSON gelezen en aantallen gecontroleerd. Externe Schema Markup Validator en Rich Results Test op representatieve URL’s blijven nodig. Geen garantie op zoekverrijking.
+
+robots.txt laat publieke paden toe via de algemene regel voor onder meer Googlebot, Bingbot en OAI-SearchBot. Geen afzonderlijke wijziging voor trainingsbots zoals GPTBot. Controleer bestaande regels op het werkelijke domein vóór samenvoegen, inclusief CDN, firewall, X-Robots-Tag en trainingstoestemming. De vragen, bedragen, service en plaatsnamen staan in HTML. Geen experimenteel llms.txt toegevoegd. De privétest heeft noindex en een afzonderlijk robotsbestand. Geen bewijs van opname in zoekmachines of AI-antwoorden.
+
+## Testgrenzen
+
+browser.csv bevat 36 Chromium-controles op 390 en 1440 pixels. HTTP 200 lokaal, geen horizontale documentoverflow, geladen afbeeldingen na terugval, taalbalk bereikbaar met hit-testing. Interne bestanden en fragmenten, inclusief de taalroutes, en sociale beeldpaden zijn statisch gecontroleerd. Geen echte telefoongesprekken, e-mails, aankopen of aanvragen verzonden. De vijf basispagina’s bevatten geen HTML-formulier, checkout, afzonderlijke accessoireswinkel of demo-bevestiging. Test die op de werkelijke bron. Controleer voor vrijgave iOS/Safari, Android, tekstafbreking, toetsenbord, FR/EN eindredactie en offerte-opvolging. Meet LCP, INP en CLS na toestemming op de echte hosting met PageSpeed Insights en velddata. Controleer redirects, 404’s, caching en de XML-sitemap opnieuw na deployment.

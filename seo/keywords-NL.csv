@@ -1,0 +1,544 @@
+﻿Zoekwoord;Taal;Sector;Cluster;Intentie;Gebied;Prioriteit;URL;Aantal;Impressies;Klikken;EUR;Conversies;Volume;Status
+kassasysteem huren of kopen;NL;Algemeen;kassasysteem huren of kopen;Huur;geo.json;P;https://kassakompas.be/;;;;;;;Hypothese
+kassasysteem horeca;NL;Horeca;kassasysteem horeca;Vergelijken;geo.json;P;https://kassakompas.be/horeca.html;2;0.0;0.0;0.0;0.0;;Historisch
+kassasysteem winkel;NL;Retail;kassasysteem winkel;Vergelijken;geo.json;P;https://kassakompas.be/retail.html;2;0.0;0.0;0.0;0.0;;Historisch
+kassasysteem kledingwinkel;NL;Mode;kassasysteem kledingwinkel;Vergelijken;geo.json;P;https://kassakompas.be/retail/kleding/;;;;;;;Hypothese
+kassasoftware;NL;Software;kassasoftware;Vergelijken;geo.json;P;https://kassakompas.be/kassasoftware.html;;;;;;;Hypothese
+kassasystemen in mijn buurt;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;P;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassa kopen;NL;Algemeen;kassasysteem huren of kopen;Aankoop;geo.json;S;https://kassakompas.be/;;;;;;;Hypothese
+kassasysteem huren;NL;Algemeen;kassasysteem huren of kopen;Huur;geo.json;S;https://kassakompas.be/;;;;;;;Hypothese
+wat kost een kassasysteem;NL;Algemeen;kassasysteem huren of kopen;Prijs;geo.json;S;https://kassakompas.be/;;;;;;;Hypothese
+offerte kassasysteem;NL;Algemeen;kassasysteem huren of kopen;Prijs;geo.json;S;https://kassakompas.be/;;;;;;;Hypothese
+kassasysteem zonder abonnement;NL;Algemeen;kassasysteem huren of kopen;Vergelijken;geo.json;S;https://kassakompas.be/;;;;;;;Hypothese
+eenmalige licentie;NL;Algemeen;kassasysteem huren of kopen;Vergelijken;geo.json;S;https://kassakompas.be/;;;;;;;Hypothese
+professioneel kassasysteem;NL;Algemeen;kassasysteem huren of kopen;Vergelijken;geo.json;S;https://kassakompas.be/;;;;;;;Hypothese
+betaalbaar kassasysteem;NL;Algemeen;kassasysteem huren of kopen;Vergelijken;geo.json;S;https://kassakompas.be/;;;;;;;Hypothese
+digitaal kassasysteem;NL;Algemeen;kassasysteem huren of kopen;Vergelijken;geo.json;S;https://kassakompas.be/;;;;;;;Hypothese
+leverancier kassasystemen;NL;Algemeen;kassasysteem huren of kopen;Vergelijken;geo.json;S;https://kassakompas.be/;;;;;;;Hypothese
+horeca kassa huren;NL;Horeca;kassasysteem horeca;Huur;geo.json;S;https://kassakompas.be/horeca.html;;;;;;;Hypothese
+horeca kassa kopen;NL;Horeca;kassasysteem horeca;Aankoop;geo.json;S;https://kassakompas.be/horeca.html;;;;;;;Hypothese
+geregistreerd kassasysteem;NL;Horeca;kassasysteem horeca;Regelgeving;geo.json;S;https://kassakompas.be/horeca.html;2;0.0;0.0;0.0;0.0;;Historisch
+witte kassa;NL;Horeca;kassasysteem horeca;Regelgeving;geo.json;S;https://kassakompas.be/horeca.html;2;0.0;0.0;0.0;0.0;;Historisch
+gks 2.0;NL;Horeca;kassasysteem horeca;Regelgeving;geo.json;S;https://kassakompas.be/horeca.html;;;;;;;Hypothese
+blackbox 2.0;NL;Horeca;kassasysteem horeca;Regelgeving;geo.json;S;https://kassakompas.be/horeca.html;;;;;;;Hypothese
+fdm;NL;Horeca;kassasysteem horeca;Regelgeving;geo.json;S;https://kassakompas.be/horeca.html;;;;;;;Hypothese
+mobiele kassa;NL;Horeca;kassasysteem horeca;Mobiel;geo.json;S;https://kassakompas.be/horeca.html;;;;;;;Hypothese
+kassa op smartphone;NL;Horeca;kassasysteem horeca;Vergelijken;geo.json;S;https://kassakompas.be/horeca.html;;;;;;;Hypothese
+handheld kassasysteem;NL;Horeca;kassasysteem horeca;Mobiel;geo.json;S;https://kassakompas.be/horeca.html;1;0.0;0.0;0.0;0.0;;Historisch
+kassa op tablet;NL;Horeca;kassasysteem horeca;Mobiel;geo.json;S;https://kassakompas.be/horeca.html;;;;;;;Hypothese
+touchscreen kassasysteem;NL;Retail;kassasysteem winkel;Vergelijken;geo.json;S;https://kassakompas.be/retail.html;;;;;;;Hypothese
+kassasysteem voorraadbeheer;NL;Retail;kassasysteem winkel;Vergelijken;geo.json;S;https://kassakompas.be/retail.html;;;;;;;Hypothese
+keukenmanagement;NL;Software;kassasoftware;Vergelijken;geo.json;S;https://kassakompas.be/kassasoftware.html;;;;;;;Hypothese
+keukenscherm horeca;NL;Software;kassasoftware;Vergelijken;geo.json;S;https://kassakompas.be/kassasoftware.html;;;;;;;Hypothese
+bestelzuil;NL;Software;kassasoftware;Vergelijken;geo.json;S;https://kassakompas.be/kassasoftware.html;;;;;;;Hypothese
+mobiele bestelzuil;NL;Software;kassasoftware;Mobiel;geo.json;S;https://kassakompas.be/kassasoftware.html;;;;;;;Hypothese
+selfservice bestelzuil;NL;Software;kassasoftware;Vergelijken;geo.json;S;https://kassakompas.be/kassasoftware.html;;;;;;;Hypothese
+kassasysteem webshop;NL;Software;kassasoftware;Vergelijken;geo.json;S;https://kassakompas.be/kassasoftware.html;2;0.0;0.0;0.0;0.0;;Historisch
+woocommerce kassasysteem;NL;Software;kassasoftware;Vergelijken;geo.json;S;https://kassakompas.be/kassasoftware.html;2;0.0;0.0;0.0;0.0;;Historisch
+kassa met betaalterminal;NL;Software;kassasoftware;Vergelijken;geo.json;S;https://kassakompas.be/kassasoftware.html;;;;;;;Hypothese
+boekhoudkoppeling;NL;Software;kassasoftware;Vergelijken;geo.json;S;https://kassakompas.be/kassasoftware.html;;;;;;;Hypothese
+kassasysteem restaurant;NL;Horeca;kassasysteem horeca;Vergelijken;geo.json;S;https://kassakompas.be/horeca.html;1;0.0;0.0;0.0;0.0;;Historisch
+kassasysteem frituur;NL;Horeca;kassasysteem horeca;Vergelijken;geo.json;S;https://kassakompas.be/horeca.html;1;0.0;0.0;0.0;0.0;;Historisch
+kassasysteem café;NL;Horeca;kassasysteem horeca;Vergelijken;geo.json;S;https://kassakompas.be/horeca.html;1;0.0;0.0;0.0;0.0;;Historisch
+kassasysteem hotel;NL;Horeca;kassasysteem horeca;Vergelijken;geo.json;S;https://kassakompas.be/horeca.html;1;0.0;0.0;0.0;0.0;;Historisch
+kassasysteem cafetaria;NL;Horeca;kassasysteem horeca;Vergelijken;geo.json;S;https://kassakompas.be/horeca.html;1;0.0;0.0;0.0;0.0;;Historisch
+kassasysteem takeaway;NL;Horeca;kassasysteem horeca;Vergelijken;geo.json;S;https://kassakompas.be/horeca.html;1;0.0;0.0;0.0;0.0;;Historisch
+kassasysteem broodjeszaak;NL;Horeca;kassasysteem horeca;Vergelijken;geo.json;S;https://kassakompas.be/horeca.html;;;;;;;Hypothese
+kassasysteem snackbar;NL;Horeca;kassasysteem horeca;Vergelijken;geo.json;S;https://kassakompas.be/horeca.html;;;;;;;Hypothese
+kassasysteem brasserie;NL;Horeca;kassasysteem horeca;Vergelijken;geo.json;S;https://kassakompas.be/horeca.html;;;;;;;Hypothese
+kassasysteem foodtruck;NL;Horeca;kassasysteem horeca;Vergelijken;geo.json;S;https://kassakompas.be/horeca.html;;;;;;;Hypothese
+kassasysteem startende horecazaak;NL;Horeca;kassasysteem horeca;Vergelijken;geo.json;S;https://kassakompas.be/horeca.html;;;;;;;Hypothese
+kassasysteem bakkerij;NL;Retail;kassasysteem winkel;Vergelijken;geo.json;S;https://kassakompas.be/retail.html;;;;;;;Hypothese
+kassasysteem slagerij;NL;Retail;kassasysteem winkel;Vergelijken;geo.json;S;https://kassakompas.be/retail.html;;;;;;;Hypothese
+kassasysteem speciaalzaak;NL;Retail;kassasysteem winkel;Vergelijken;geo.json;S;https://kassakompas.be/retail.html;;;;;;;Hypothese
+kassasysteem groothandel;NL;Retail;kassasysteem winkel;Vergelijken;geo.json;S;https://kassakompas.be/retail.html;1;0.0;0.0;0.0;0.0;;Historisch
+kassa detailhandel;NL;Retail;kassasysteem winkel;Vergelijken;geo.json;S;https://kassakompas.be/retail.html;1;0.0;0.0;0.0;0.0;;Historisch
+kassasystemen winkel;NL;Retail;kassasysteem winkel;Vergelijken;geo.json;S;https://kassakompas.be/retail.html;1;0.0;0.0;0.0;0.0;;Historisch
+retail kassa;NL;Retail;kassasysteem winkel;Vergelijken;geo.json;S;https://kassakompas.be/retail.html;1;0.0;0.0;0.0;0.0;;Historisch
+kassasysteem detailhandel;NL;Retail;kassasysteem winkel;Vergelijken;geo.json;S;https://kassakompas.be/retail.html;2;0.0;0.0;0.0;0.0;;Historisch
+kassa retail;NL;Retail;kassasysteem winkel;Vergelijken;geo.json;S;https://kassakompas.be/retail.html;1;0.0;0.0;0.0;0.0;;Historisch
+detailhandel kassasysteem;NL;Retail;kassasysteem winkel;Vergelijken;geo.json;S;https://kassakompas.be/retail.html;2;0.0;0.0;0.0;0.0;;Historisch
+kassa groothandel;NL;Retail;kassasysteem winkel;Vergelijken;geo.json;S;https://kassakompas.be/retail.html;2;0.0;0.0;0.0;0.0;;Historisch
+kassasystemen retail;NL;Retail;kassasysteem winkel;Vergelijken;geo.json;S;https://kassakompas.be/retail.html;1;0.0;0.0;0.0;0.0;;Historisch
+kassasystemen detailhandel;NL;Retail;kassasysteem winkel;Vergelijken;geo.json;S;https://kassakompas.be/retail.html;1;0.0;0.0;0.0;0.0;;Historisch
+winkel kassasysteem;NL;Retail;kassasysteem winkel;Vergelijken;geo.json;S;https://kassakompas.be/retail.html;2;0.0;0.0;0.0;0.0;;Historisch
+detailhandel kassasystemen;NL;Retail;kassasysteem winkel;Vergelijken;geo.json;S;https://kassakompas.be/retail.html;1;0.0;0.0;0.0;0.0;;Historisch
+kassasystemen groothandel;NL;Retail;kassasysteem winkel;Vergelijken;geo.json;S;https://kassakompas.be/retail.html;1;0.0;0.0;0.0;0.0;;Historisch
+kassasysteem retail;NL;Retail;kassasysteem winkel;Vergelijken;geo.json;S;https://kassakompas.be/retail.html;2;0.0;0.0;0.0;0.0;;Historisch
+groothandel kassasysteem;NL;Retail;kassasysteem winkel;Vergelijken;geo.json;S;https://kassakompas.be/retail.html;1;0.0;0.0;0.0;0.0;;Historisch
+detailhandel kassa;NL;Retail;kassasysteem winkel;Vergelijken;geo.json;S;https://kassakompas.be/retail.html;1;0.0;0.0;0.0;0.0;;Historisch
+kassa winkel;NL;Retail;kassasysteem winkel;Vergelijken;geo.json;S;https://kassakompas.be/retail.html;2;0.0;0.0;0.0;0.0;;Historisch
+winkel kassa;NL;Retail;kassasysteem winkel;Vergelijken;geo.json;S;https://kassakompas.be/retail.html;2;0.0;0.0;0.0;0.0;;Historisch
+groothandel kassa;NL;Retail;kassasysteem winkel;Vergelijken;geo.json;S;https://kassakompas.be/retail.html;1;0.0;0.0;0.0;0.0;;Historisch
+groothandel kassasystemen;NL;Retail;kassasysteem winkel;Vergelijken;geo.json;S;https://kassakompas.be/retail.html;1;0.0;0.0;0.0;0.0;;Historisch
+retail kassasysteem;NL;Retail;kassasysteem winkel;Vergelijken;geo.json;S;https://kassakompas.be/retail.html;1;0.0;0.0;0.0;0.0;;Historisch
+winkel kassasystemen;NL;Retail;kassasysteem winkel;Vergelijken;geo.json;S;https://kassakompas.be/retail.html;1;0.0;0.0;0.0;0.0;;Historisch
+retail kassasystemen;NL;Retail;kassasysteem winkel;Vergelijken;geo.json;S;https://kassakompas.be/retail.html;1;0.0;0.0;0.0;0.0;;Historisch
+aankoopsysteem webshop;NL;Software;kassasoftware;Vergelijken;geo.json;S;https://kassakompas.be/kassasoftware.html;2;0.0;0.0;0.0;0.0;;Historisch
+e-commerce kassa;NL;Software;kassasoftware;Vergelijken;geo.json;S;https://kassakompas.be/kassasoftware.html;2;0.0;0.0;0.0;0.0;;Historisch
+kassa webshop;NL;Software;kassasoftware;Vergelijken;geo.json;S;https://kassakompas.be/kassasoftware.html;2;4.0;0.0;0.0;0.0;;Historisch
+kassasysteem woocommerce;NL;Software;kassasoftware;Vergelijken;geo.json;S;https://kassakompas.be/kassasoftware.html;2;1.0;0.0;0.0;0.0;;Historisch
+e-commerce kassasysteem;NL;Software;kassasoftware;Vergelijken;geo.json;S;https://kassakompas.be/kassasoftware.html;1;0.0;0.0;0.0;0.0;;Historisch
+webshop kassasysteem;NL;Software;kassasoftware;Vergelijken;geo.json;S;https://kassakompas.be/kassasoftware.html;2;0.0;0.0;0.0;0.0;;Historisch
+webshop kassa;NL;Software;kassasoftware;Vergelijken;geo.json;S;https://kassakompas.be/kassasoftware.html;2;0.0;0.0;0.0;0.0;;Historisch
+webshop aankoopsysteem;NL;Software;kassasoftware;Vergelijken;geo.json;S;https://kassakompas.be/kassasoftware.html;1;0.0;0.0;0.0;0.0;;Historisch
+kassa e-commerce;NL;Software;kassasoftware;Vergelijken;geo.json;S;https://kassakompas.be/kassasoftware.html;1;0.0;0.0;0.0;0.0;;Historisch
+kassasysteem e-commerce;NL;Software;kassasoftware;Vergelijken;geo.json;S;https://kassakompas.be/kassasoftware.html;1;0.0;0.0;0.0;0.0;;Historisch
+kassasystemen;NL;Algemeen;kassasysteem huren of kopen;Vergelijken;geo.json;S;https://kassakompas.be/;2;2.0;1.0;0.22;0.0;;Historisch
+kassa;NL;Algemeen;kassasysteem huren of kopen;Vergelijken;geo.json;S;https://kassakompas.be/;2;240.0;4.0;11.3;1.0;;Historisch
+kassa's;NL;Algemeen;kassasysteem huren of kopen;Vergelijken;geo.json;S;https://kassakompas.be/;1;0.0;0.0;0.0;0.0;;Historisch
+kassasysteem;NL;Algemeen;kassasysteem huren of kopen;Vergelijken;geo.json;S;https://kassakompas.be/;2;27.0;0.0;0.0;0.0;;Historisch
+pos systeem;NL;Algemeen;kassasysteem huren of kopen;Vergelijken;geo.json;S;https://kassakompas.be/;2;0.0;0.0;0.0;0.0;;Historisch
+kassa frituur;NL;Horeca;kassasysteem horeca;Vergelijken;geo.json;S;https://kassakompas.be/horeca.html;1;0.0;0.0;0.0;0.0;;Historisch
+kassasystemen restaurant;NL;Horeca;kassasysteem horeca;Vergelijken;geo.json;S;https://kassakompas.be/horeca.html;1;0.0;0.0;0.0;0.0;;Historisch
+kassasysteem geregistreerd;NL;Horeca;kassasysteem horeca;Regelgeving;geo.json;S;https://kassakompas.be/horeca.html;1;0.0;0.0;0.0;0.0;;Historisch
+kassasystemen cafetaria;NL;Horeca;kassasysteem horeca;Vergelijken;geo.json;S;https://kassakompas.be/horeca.html;1;0.0;0.0;0.0;0.0;;Historisch
+thuisbezorg kassa;NL;Horeca;kassasysteem horeca;Vergelijken;geo.json;S;https://kassakompas.be/horeca.html;1;0.0;0.0;0.0;0.0;;Historisch
+kassa's horeca;NL;Horeca;kassasysteem horeca;Vergelijken;geo.json;S;https://kassakompas.be/horeca.html;1;0.0;0.0;0.0;0.0;;Historisch
+kassasystemen voor frituur;NL;Horeca;kassasysteem horeca;Vergelijken;geo.json;S;https://kassakompas.be/horeca.html;1;0.0;0.0;0.0;0.0;;Historisch
+blackbox met kassasysteem;NL;Horeca;kassasysteem horeca;Regelgeving;geo.json;S;https://kassakompas.be/horeca.html;1;0.0;0.0;0.0;0.0;;Historisch
+kassa cafetaria;NL;Horeca;kassasysteem horeca;Vergelijken;geo.json;S;https://kassakompas.be/horeca.html;1;0.0;0.0;0.0;0.0;;Historisch
+café kassasystemen;NL;Horeca;kassasysteem horeca;Vergelijken;geo.json;S;https://kassakompas.be/horeca.html;1;0.0;0.0;0.0;0.0;;Historisch
+kassa met blackbox;NL;Horeca;kassasysteem horeca;Regelgeving;geo.json;S;https://kassakompas.be/horeca.html;2;0.0;0.0;0.0;0.0;;Historisch
+kassasystemen voor frituren;NL;Horeca;kassasysteem horeca;Vergelijken;geo.json;S;https://kassakompas.be/horeca.html;1;0.0;0.0;0.0;0.0;;Historisch
+restaurant kassa;NL;Horeca;kassasysteem horeca;Vergelijken;geo.json;S;https://kassakompas.be/horeca.html;1;0.0;0.0;0.0;0.0;;Historisch
+de witte kassa;NL;Horeca;kassasysteem horeca;Regelgeving;geo.json;S;https://kassakompas.be/horeca.html;1;0.0;0.0;0.0;0.0;;Historisch
+frituur kassasysteem;NL;Horeca;kassasysteem horeca;Vergelijken;geo.json;S;https://kassakompas.be/horeca.html;1;0.0;0.0;0.0;0.0;;Historisch
+takeaway kassa;NL;Horeca;kassasysteem horeca;Vergelijken;geo.json;S;https://kassakompas.be/horeca.html;1;0.0;0.0;0.0;0.0;;Historisch
+restaurant kassa's;NL;Horeca;kassasysteem horeca;Vergelijken;geo.json;S;https://kassakompas.be/horeca.html;1;0.0;0.0;0.0;0.0;;Historisch
+kassasystemen horeca;NL;Horeca;kassasysteem horeca;Vergelijken;geo.json;S;https://kassakompas.be/horeca.html;2;0.0;0.0;0.0;0.0;;Historisch
+horeca kassasystemen;NL;Horeca;kassasysteem horeca;Vergelijken;geo.json;S;https://kassakompas.be/horeca.html;1;0.0;0.0;0.0;0.0;;Historisch
+horeca kassasysteem;NL;Horeca;kassasysteem horeca;Vergelijken;geo.json;S;https://kassakompas.be/horeca.html;2;0.0;0.0;0.0;0.0;;Historisch
+kassa takeaway;NL;Horeca;kassasysteem horeca;Vergelijken;geo.json;S;https://kassakompas.be/horeca.html;1;0.0;0.0;0.0;0.0;;Historisch
+kassa horeca;NL;Horeca;kassasysteem horeca;Vergelijken;geo.json;S;https://kassakompas.be/horeca.html;2;0.0;0.0;0.0;0.0;;Historisch
+kassasystemen café;NL;Horeca;kassasysteem horeca;Vergelijken;geo.json;S;https://kassakompas.be/horeca.html;1;0.0;0.0;0.0;0.0;;Historisch
+kassasystemen frituur;NL;Horeca;kassasysteem horeca;Vergelijken;geo.json;S;https://kassakompas.be/horeca.html;1;0.0;0.0;0.0;0.0;;Historisch
+frituur kassasystemen;NL;Horeca;kassasysteem horeca;Vergelijken;geo.json;S;https://kassakompas.be/horeca.html;1;0.0;0.0;0.0;0.0;;Historisch
+kassa's restaurant;NL;Horeca;kassasysteem horeca;Vergelijken;geo.json;S;https://kassakompas.be/horeca.html;1;0.0;0.0;0.0;0.0;;Historisch
+geregistreerde kassa;NL;Horeca;kassasysteem horeca;Regelgeving;geo.json;S;https://kassakompas.be/horeca.html;2;0.0;0.0;0.0;0.0;;Historisch
+thuisbezorgd kassasysteem;NL;Horeca;kassasysteem horeca;Vergelijken;geo.json;S;https://kassakompas.be/horeca.html;2;0.0;0.0;0.0;0.0;;Historisch
+cafetaria kassasystemen;NL;Horeca;kassasysteem horeca;Vergelijken;geo.json;S;https://kassakompas.be/horeca.html;1;0.0;0.0;0.0;0.0;;Historisch
+restaurant kassasysteem;NL;Horeca;kassasysteem horeca;Vergelijken;geo.json;S;https://kassakompas.be/horeca.html;1;0.0;0.0;0.0;0.0;;Historisch
+kassa thuisbezorgd;NL;Horeca;kassasysteem horeca;Vergelijken;geo.json;S;https://kassakompas.be/horeca.html;1;0.0;0.0;0.0;0.0;;Historisch
+horeca kassa;NL;Horeca;kassasysteem horeca;Vergelijken;geo.json;S;https://kassakompas.be/horeca.html;1;0.0;0.0;0.0;0.0;;Historisch
+horeca kassa's;NL;Horeca;kassasysteem horeca;Vergelijken;geo.json;S;https://kassakompas.be/horeca.html;1;0.0;0.0;0.0;0.0;;Historisch
+hotel kassasysteem;NL;Horeca;kassasysteem horeca;Vergelijken;geo.json;S;https://kassakompas.be/horeca.html;1;0.0;0.0;0.0;0.0;;Historisch
+café kassasysteem;NL;Horeca;kassasysteem horeca;Vergelijken;geo.json;S;https://kassakompas.be/horeca.html;1;0.0;0.0;0.0;0.0;;Historisch
+takeaway kassasysteem;NL;Horeca;kassasysteem horeca;Vergelijken;geo.json;S;https://kassakompas.be/horeca.html;1;0.0;0.0;0.0;0.0;;Historisch
+blackbox met kassa;NL;Horeca;kassasysteem horeca;Regelgeving;geo.json;S;https://kassakompas.be/horeca.html;1;0.0;0.0;0.0;0.0;;Historisch
+kassa geregistreerd;NL;Horeca;kassasysteem horeca;Regelgeving;geo.json;S;https://kassakompas.be/horeca.html;1;0.0;0.0;0.0;0.0;;Historisch
+frituur kassa;NL;Horeca;kassasysteem horeca;Vergelijken;geo.json;S;https://kassakompas.be/horeca.html;1;0.0;0.0;0.0;0.0;;Historisch
+cafetaria kassasysteem;NL;Horeca;kassasysteem horeca;Vergelijken;geo.json;S;https://kassakompas.be/horeca.html;1;0.0;0.0;0.0;0.0;;Historisch
+frituur kassa's;NL;Horeca;kassasysteem horeca;Vergelijken;geo.json;S;https://kassakompas.be/horeca.html;1;0.0;0.0;0.0;0.0;;Historisch
+cafetaria kassa;NL;Horeca;kassasysteem horeca;Vergelijken;geo.json;S;https://kassakompas.be/horeca.html;1;0.0;0.0;0.0;0.0;;Historisch
+horeca tablet kassasysteem;NL;Horeca;kassasysteem horeca;Mobiel;geo.json;S;https://kassakompas.be/horeca.html;1;0.0;0.0;0.0;0.0;;Historisch
+kassasystemen voor frituristen;NL;Horeca;kassasysteem horeca;Vergelijken;geo.json;S;https://kassakompas.be/horeca.html;1;0.0;0.0;0.0;0.0;;Historisch
+kassa restaurant;NL;Horeca;kassasysteem horeca;Vergelijken;geo.json;S;https://kassakompas.be/horeca.html;1;0.0;0.0;0.0;0.0;;Historisch
+kassa café;NL;Horeca;kassasysteem horeca;Vergelijken;geo.json;S;https://kassakompas.be/horeca.html;1;0.0;0.0;0.0;0.0;;Historisch
+café kassa;NL;Horeca;kassasysteem horeca;Vergelijken;geo.json;S;https://kassakompas.be/horeca.html;1;0.0;0.0;0.0;0.0;;Historisch
+kassasysteem met blackbox;NL;Horeca;kassasysteem horeca;Regelgeving;geo.json;S;https://kassakompas.be/horeca.html;1;0.0;0.0;0.0;0.0;;Historisch
+restaurant kassasystemen;NL;Horeca;kassasysteem horeca;Vergelijken;geo.json;S;https://kassakompas.be/horeca.html;1;0.0;0.0;0.0;0.0;;Historisch
+kassasysteem thuisbezorg;NL;Horeca;kassasysteem horeca;Vergelijken;geo.json;S;https://kassakompas.be/horeca.html;1;0.0;0.0;0.0;0.0;;Historisch
+pos kassasysteem;NL;Algemeen;kassasysteem huren of kopen;Vergelijken;geo.json;S;https://kassakompas.be/;;;;;;;Hypothese
+kassasysteem kopen;NL;Algemeen;kassasysteem huren of kopen;Aankoop;geo.json;S;https://kassakompas.be/;;;;;;;Hypothese
+kassa huren;NL;Algemeen;kassasysteem huren of kopen;Huur;geo.json;S;https://kassakompas.be/;;;;;;;Hypothese
+kassasysteem prijs;NL;Algemeen;kassasysteem huren of kopen;Prijs;geo.json;S;https://kassakompas.be/;;;;;;;Hypothese
+kassasysteem met eenmalige licentie;NL;Algemeen;kassasysteem huren of kopen;Vergelijken;geo.json;S;https://kassakompas.be/;;;;;;;Hypothese
+kassasysteem voor startende horecazaken;NL;Horeca;kassasysteem horeca;Vergelijken;geo.json;S;https://kassakompas.be/horeca.html;;;;;;;Hypothese
+mobiel pos systeem;NL;Horeca;kassasysteem horeca;Mobiel;geo.json;S;https://kassakompas.be/horeca.html;;;;;;;Hypothese
+kassasysteem met keukenmanagement;NL;Algemeen;kassasysteem huren of kopen;Vergelijken;geo.json;S;https://kassakompas.be/;;;;;;;Hypothese
+bestelzuil horeca;NL;Horeca;kassasysteem horeca;Vergelijken;geo.json;S;https://kassakompas.be/horeca.html;;;;;;;Hypothese
+kassasysteem met betaalterminal;NL;Algemeen;kassasysteem huren of kopen;Vergelijken;geo.json;S;https://kassakompas.be/;;;;;;;Hypothese
+gks;NL;Horeca;kassasysteem horeca;Regelgeving;geo.json;S;https://kassakompas.be/horeca.html;;;;;;;Hypothese
+blackbox;NL;Horeca;kassasysteem horeca;Regelgeving;geo.json;S;https://kassakompas.be/horeca.html;;;;;;;Hypothese
+horeca kassa met blackbox;NL;Horeca;kassasysteem horeca;Regelgeving;geo.json;S;https://kassakompas.be/horeca.html;;;;;;;Hypothese
+kassasysteem huren of kopen Aalst;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasysteem horeca Aalst;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasysteem winkel Aalst;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasoftware Aalst;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+Welke kassa past bij mijn winkel in Aalst?;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasysteem huren of kopen Berlare;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasysteem horeca Berlare;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasysteem winkel Berlare;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasoftware Berlare;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+Welke kassa past bij mijn winkel in Berlare?;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasysteem huren of kopen Beveren-Kruibeke-Zwijndrecht;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasysteem horeca Beveren-Kruibeke-Zwijndrecht;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasysteem winkel Beveren-Kruibeke-Zwijndrecht;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasoftware Beveren-Kruibeke-Zwijndrecht;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+Welke kassa past bij mijn winkel in Beveren-Kruibeke-Zwijndrecht?;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasysteem huren of kopen Buggenhout;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasysteem horeca Buggenhout;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasysteem winkel Buggenhout;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasoftware Buggenhout;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+Welke kassa past bij mijn winkel in Buggenhout?;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasysteem huren of kopen Denderleeuw;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasysteem horeca Denderleeuw;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasysteem winkel Denderleeuw;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasoftware Denderleeuw;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+Welke kassa past bij mijn winkel in Denderleeuw?;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasysteem huren of kopen Dendermonde;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasysteem horeca Dendermonde;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasysteem winkel Dendermonde;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasoftware Dendermonde;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+Welke kassa past bij mijn winkel in Dendermonde?;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasysteem huren of kopen Erpe-Mere;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasysteem horeca Erpe-Mere;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasysteem winkel Erpe-Mere;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasoftware Erpe-Mere;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+Welke kassa past bij mijn winkel in Erpe-Mere?;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasysteem huren of kopen Geraardsbergen;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasysteem horeca Geraardsbergen;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasysteem winkel Geraardsbergen;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasoftware Geraardsbergen;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+Welke kassa past bij mijn winkel in Geraardsbergen?;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasysteem huren of kopen Haaltert;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasysteem horeca Haaltert;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasysteem winkel Haaltert;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasoftware Haaltert;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+Welke kassa past bij mijn winkel in Haaltert?;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasysteem huren of kopen Hamme;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasysteem horeca Hamme;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasysteem winkel Hamme;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasoftware Hamme;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+Welke kassa past bij mijn winkel in Hamme?;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasysteem huren of kopen Herzele;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasysteem horeca Herzele;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasysteem winkel Herzele;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasoftware Herzele;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+Welke kassa past bij mijn winkel in Herzele?;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasysteem huren of kopen Lebbeke;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasysteem horeca Lebbeke;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasysteem winkel Lebbeke;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasoftware Lebbeke;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+Welke kassa past bij mijn winkel in Lebbeke?;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasysteem huren of kopen Lede;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasysteem horeca Lede;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasysteem winkel Lede;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasoftware Lede;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+Welke kassa past bij mijn winkel in Lede?;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasysteem huren of kopen Lokeren;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasysteem horeca Lokeren;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasysteem winkel Lokeren;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasoftware Lokeren;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+Welke kassa past bij mijn winkel in Lokeren?;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasysteem huren of kopen Ninove;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasysteem horeca Ninove;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasysteem winkel Ninove;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasoftware Ninove;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+Welke kassa past bij mijn winkel in Ninove?;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasysteem huren of kopen Sint-Gillis-Waas;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasysteem horeca Sint-Gillis-Waas;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasysteem winkel Sint-Gillis-Waas;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasoftware Sint-Gillis-Waas;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+Welke kassa past bij mijn winkel in Sint-Gillis-Waas?;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasysteem huren of kopen Sint-Lievens-Houtem;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasysteem horeca Sint-Lievens-Houtem;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasysteem winkel Sint-Lievens-Houtem;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasoftware Sint-Lievens-Houtem;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+Welke kassa past bij mijn winkel in Sint-Lievens-Houtem?;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasysteem huren of kopen Sint-Niklaas;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasysteem horeca Sint-Niklaas;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasysteem winkel Sint-Niklaas;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasoftware Sint-Niklaas;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+Welke kassa past bij mijn winkel in Sint-Niklaas?;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasysteem huren of kopen Stekene;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasysteem horeca Stekene;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasysteem winkel Stekene;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasoftware Stekene;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+Welke kassa past bij mijn winkel in Stekene?;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasysteem huren of kopen Temse;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasysteem horeca Temse;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasysteem winkel Temse;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasoftware Temse;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+Welke kassa past bij mijn winkel in Temse?;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasysteem huren of kopen Waasmunster;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasysteem horeca Waasmunster;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasysteem winkel Waasmunster;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasoftware Waasmunster;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+Welke kassa past bij mijn winkel in Waasmunster?;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasysteem huren of kopen Wichelen;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasysteem horeca Wichelen;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasysteem winkel Wichelen;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasoftware Wichelen;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+Welke kassa past bij mijn winkel in Wichelen?;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasysteem huren of kopen Zele;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasysteem horeca Zele;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasysteem winkel Zele;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasoftware Zele;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+Welke kassa past bij mijn winkel in Zele?;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasysteem huren of kopen Aartselaar;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasysteem horeca Aartselaar;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasysteem winkel Aartselaar;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasoftware Aartselaar;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+Welke kassa past bij mijn winkel in Aartselaar?;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasysteem huren of kopen Antwerpen;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasysteem horeca Antwerpen;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasysteem winkel Antwerpen;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasoftware Antwerpen;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+Welke kassa past bij mijn winkel in Antwerpen?;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasysteem huren of kopen Bonheiden;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasysteem horeca Bonheiden;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasysteem winkel Bonheiden;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasoftware Bonheiden;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+Welke kassa past bij mijn winkel in Bonheiden?;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasysteem huren of kopen Boom;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasysteem horeca Boom;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasysteem winkel Boom;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasoftware Boom;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+Welke kassa past bij mijn winkel in Boom?;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasysteem huren of kopen Bornem;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasysteem horeca Bornem;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasysteem winkel Bornem;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasoftware Bornem;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+Welke kassa past bij mijn winkel in Bornem?;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasysteem huren of kopen Duffel;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasysteem horeca Duffel;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasysteem winkel Duffel;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasoftware Duffel;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+Welke kassa past bij mijn winkel in Duffel?;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasysteem huren of kopen Edegem;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasysteem horeca Edegem;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasysteem winkel Edegem;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasoftware Edegem;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+Welke kassa past bij mijn winkel in Edegem?;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasysteem huren of kopen Hemiksem;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasysteem horeca Hemiksem;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasysteem winkel Hemiksem;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasoftware Hemiksem;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+Welke kassa past bij mijn winkel in Hemiksem?;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasysteem huren of kopen Hove;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasysteem horeca Hove;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasysteem winkel Hove;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasoftware Hove;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+Welke kassa past bij mijn winkel in Hove?;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasysteem huren of kopen Kontich;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasysteem horeca Kontich;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasysteem winkel Kontich;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasoftware Kontich;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+Welke kassa past bij mijn winkel in Kontich?;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasysteem huren of kopen Lint;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasysteem horeca Lint;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasysteem winkel Lint;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasoftware Lint;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+Welke kassa past bij mijn winkel in Lint?;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasysteem huren of kopen Mechelen;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasysteem horeca Mechelen;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasysteem winkel Mechelen;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasoftware Mechelen;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+Welke kassa past bij mijn winkel in Mechelen?;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasysteem huren of kopen Mortsel;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasysteem horeca Mortsel;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasysteem winkel Mortsel;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasoftware Mortsel;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+Welke kassa past bij mijn winkel in Mortsel?;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasysteem huren of kopen Niel;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasysteem horeca Niel;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasysteem winkel Niel;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasoftware Niel;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+Welke kassa past bij mijn winkel in Niel?;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasysteem huren of kopen Puurs-Sint-Amands;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasysteem horeca Puurs-Sint-Amands;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasysteem winkel Puurs-Sint-Amands;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasoftware Puurs-Sint-Amands;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+Welke kassa past bij mijn winkel in Puurs-Sint-Amands?;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasysteem huren of kopen Rumst;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasysteem horeca Rumst;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasysteem winkel Rumst;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasoftware Rumst;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+Welke kassa past bij mijn winkel in Rumst?;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasysteem huren of kopen Schelle;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasysteem horeca Schelle;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasysteem winkel Schelle;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasoftware Schelle;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+Welke kassa past bij mijn winkel in Schelle?;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasysteem huren of kopen Sint-Katelijne-Waver;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasysteem horeca Sint-Katelijne-Waver;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasysteem winkel Sint-Katelijne-Waver;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasoftware Sint-Katelijne-Waver;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+Welke kassa past bij mijn winkel in Sint-Katelijne-Waver?;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasysteem huren of kopen Stabroek;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasysteem horeca Stabroek;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasysteem winkel Stabroek;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasoftware Stabroek;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+Welke kassa past bij mijn winkel in Stabroek?;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasysteem huren of kopen Willebroek;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasysteem horeca Willebroek;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasysteem winkel Willebroek;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassasoftware Willebroek;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+Welke kassa past bij mijn winkel in Willebroek?;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Hypothese
+kassa Gijzegem 9308;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Eerst postcode verifiëren
+kassa Hofstade 9308;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Eerst postcode verifiëren
+kassa Baardegem 9310;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Eerst postcode verifiëren
+kassa Herdersem 9310;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Eerst postcode verifiëren
+kassa Meldert 9310;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Eerst postcode verifiëren
+kassa Moorsel 9310;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Eerst postcode verifiëren
+kassa Erembodegem 9320;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Eerst postcode verifiëren
+kassa Nieuwerkerken 9320;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Eerst postcode verifiëren
+kassa Overmere 9290;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Eerst postcode verifiëren
+kassa Uitbergen 9290;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Eerst postcode verifiëren
+kassa Haasdonk 9120;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Eerst postcode verifiëren
+kassa Kallo 9120;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Eerst postcode verifiëren
+kassa Melsele 9120;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Eerst postcode verifiëren
+kassa Vrasene 9120;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Eerst postcode verifiëren
+kassa Beveren 9120;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Eerst postcode verifiëren
+kassa Doel 9130;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Eerst postcode verifiëren
+kassa Kallo 9130;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Eerst postcode verifiëren
+kassa Kieldrecht 9130;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Eerst postcode verifiëren
+kassa Verrebroek 9130;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Eerst postcode verifiëren
+kassa Bazel 9150;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Eerst postcode verifiëren
+kassa Kruibeke 9150;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Eerst postcode verifiëren
+kassa Rupelmonde 9150;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Eerst postcode verifiëren
+kassa Burcht 2070;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Eerst postcode verifiëren
+kassa Zwijndrecht 2070;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Eerst postcode verifiëren
+kassa Opdorp 9255;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Eerst postcode verifiëren
+kassa Iddergem 9472;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Eerst postcode verifiëren
+kassa Welle 9473;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Eerst postcode verifiëren
+kassa Appels 9200;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Eerst postcode verifiëren
+kassa Baasrode 9200;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Eerst postcode verifiëren
+kassa Grembergen 9200;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Eerst postcode verifiëren
+kassa Mespelare 9200;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Eerst postcode verifiëren
+kassa Oudegem 9200;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Eerst postcode verifiëren
+kassa Schoonaarde 9200;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Eerst postcode verifiëren
+kassa Sint-Gillis-Dendermonde 9200;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Eerst postcode verifiëren
+kassa Aaigem 9420;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Eerst postcode verifiëren
+kassa Bambrugge 9420;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Eerst postcode verifiëren
+kassa Burst 9420;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Eerst postcode verifiëren
+kassa Erondegem 9420;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Eerst postcode verifiëren
+kassa Erpe 9420;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Eerst postcode verifiëren
+kassa Mere 9420;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Eerst postcode verifiëren
+kassa Ottergem 9420;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Eerst postcode verifiëren
+kassa Vlekkem 9420;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Eerst postcode verifiëren
+kassa Goeferdinge 9500;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Eerst postcode verifiëren
+kassa Moerbeke 9500;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Eerst postcode verifiëren
+kassa Nederboelare 9500;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Eerst postcode verifiëren
+kassa Onkerzele 9500;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Eerst postcode verifiëren
+kassa Ophasselt 9500;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Eerst postcode verifiëren
+kassa Overboelare 9500;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Eerst postcode verifiëren
+kassa Viane 9500;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Eerst postcode verifiëren
+kassa Zarlardinge 9500;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Eerst postcode verifiëren
+kassa Grimminge 9506;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Eerst postcode verifiëren
+kassa Idegem 9506;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Eerst postcode verifiëren
+kassa Nieuwenhove 9506;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Eerst postcode verifiëren
+kassa Schendelbeke 9506;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Eerst postcode verifiëren
+kassa Smeerebbe-Vloerzegem 9506;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Eerst postcode verifiëren
+kassa Waarbeke 9506;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Eerst postcode verifiëren
+kassa Zandbergen 9506;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Eerst postcode verifiëren
+kassa Denderhoutem 9450;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Eerst postcode verifiëren
+kassa Heldergem 9450;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Eerst postcode verifiëren
+kassa Kerksken 9451;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Eerst postcode verifiëren
+kassa Moerzeke 9220;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Eerst postcode verifiëren
+kassa Hillegem 9550;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Eerst postcode verifiëren
+kassa Sint-Antelinks 9550;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Eerst postcode verifiëren
+kassa Sint-Lievens-Esse 9550;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Eerst postcode verifiëren
+kassa Steenhuize-Wijnhuize 9550;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Eerst postcode verifiëren
+kassa Woubrechtegem 9550;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Eerst postcode verifiëren
+kassa Ressegem 9551;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Eerst postcode verifiëren
+kassa Borsbeke 9552;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Eerst postcode verifiëren
+kassa Denderbelle 9280;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Eerst postcode verifiëren
+kassa Wieze 9280;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Eerst postcode verifiëren
+kassa Impe 9340;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Eerst postcode verifiëren
+kassa Oordegem 9340;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Eerst postcode verifiëren
+kassa Smetlede 9340;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Eerst postcode verifiëren
+kassa Wanzele 9340;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Eerst postcode verifiëren
+kassa Daknam 9160;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Eerst postcode verifiëren
+kassa Eksaarde 9160;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Eerst postcode verifiëren
+kassa Moerbeke-Waas 9180;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Eerst postcode verifiëren
+kassa Appelterre-Eichem 9400;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Eerst postcode verifiëren
+kassa Denderwindeke 9400;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Eerst postcode verifiëren
+kassa Lieferinge 9400;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Eerst postcode verifiëren
+kassa Nederhasselt 9400;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Eerst postcode verifiëren
+kassa Okegem 9400;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Eerst postcode verifiëren
+kassa Voorde 9400;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Eerst postcode verifiëren
+kassa Pollare 9401;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Eerst postcode verifiëren
+kassa Meerbeke 9402;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Eerst postcode verifiëren
+kassa Neigem 9403;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Eerst postcode verifiëren
+kassa Aspelare 9404;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Eerst postcode verifiëren
+kassa Outer 9406;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Eerst postcode verifiëren
+kassa De Klinge 9170;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Eerst postcode verifiëren
+kassa Meerdonk 9170;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Eerst postcode verifiëren
+kassa Sint-Pauwels 9170;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Eerst postcode verifiëren
+kassa Bavegem 9520;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Eerst postcode verifiëren
+kassa Vlierzele 9520;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Eerst postcode verifiëren
+kassa Zonnegem 9520;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Eerst postcode verifiëren
+kassa Letterhoutem 9521;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Eerst postcode verifiëren
+kassa Nieuwkerken-Waas 9100;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Eerst postcode verifiëren
+kassa Belsele 9111;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Eerst postcode verifiëren
+kassa Sinaai-Waas 9112;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Eerst postcode verifiëren
+kassa Kemzeke 9190;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Eerst postcode verifiëren
+kassa Elversele 9140;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Eerst postcode verifiëren
+kassa Steendorp 9140;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Eerst postcode verifiëren
+kassa Tielrode 9140;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Eerst postcode verifiëren
+kassa Schellebelle 9260;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Eerst postcode verifiëren
+kassa Serskamp 9260;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Eerst postcode verifiëren
+kassa Berendrecht 2040;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Eerst postcode verifiëren
+kassa Lillo 2040;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Eerst postcode verifiëren
+kassa Zandvliet 2040;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Eerst postcode verifiëren
+kassa Deurne 2100;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Eerst postcode verifiëren
+kassa Borgerhout 2140;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Eerst postcode verifiëren
+kassa Borsbeek 2150;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Eerst postcode verifiëren
+kassa Merksem 2170;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Eerst postcode verifiëren
+kassa Ekeren 2180;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Eerst postcode verifiëren
+kassa Berchem 2600;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Eerst postcode verifiëren
+kassa Wilrijk 2610;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Eerst postcode verifiëren
+kassa Hoboken 2660;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Eerst postcode verifiëren
+kassa Rijmenam 2820;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Eerst postcode verifiëren
+kassa Hingene 2880;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Eerst postcode verifiëren
+kassa Mariekerke 2880;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Eerst postcode verifiëren
+kassa Weert 2880;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Eerst postcode verifiëren
+kassa Waarloos 2550;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Eerst postcode verifiëren
+kassa Walem 2800;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Eerst postcode verifiëren
+kassa Heffen 2801;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Eerst postcode verifiëren
+kassa Hombeek 2811;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Eerst postcode verifiëren
+kassa Leest 2811;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Eerst postcode verifiëren
+kassa Muizen 2812;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Eerst postcode verifiëren
+kassa Breendonk 2870;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Eerst postcode verifiëren
+kassa Liezele 2870;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Eerst postcode verifiëren
+kassa Puurs 2870;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Eerst postcode verifiëren
+kassa Ruisbroek 2870;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Eerst postcode verifiëren
+kassa Lippelo 2890;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Eerst postcode verifiëren
+kassa Oppuurs 2890;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Eerst postcode verifiëren
+kassa Sint-Amands 2890;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Eerst postcode verifiëren
+kassa Reet 2840;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Eerst postcode verifiëren
+kassa Terhagen 2840;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Eerst postcode verifiëren
+kassa Onze-Lieve-Vrouw-Waver 2861;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Eerst postcode verifiëren
+kassa Hoevenen 2940;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Eerst postcode verifiëren
+kassa Blaasveld 2830;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Eerst postcode verifiëren
+kassa Heindonk 2830;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Eerst postcode verifiëren
+kassa Tisselt 2830;NL;Lokaal;kassasystemen in mijn buurt;Lokaal;geo.json;S;https://kassakompas.be/werkgebied.html;;;;;;;Eerst postcode verifiëren
+Wat kost een kassasysteem horeca in Aalst?;NL;Horeca;kassasysteem horeca;Prijs;geo.json;S;https://kassakompas.be/horeca.html;;;;;;;Hypothese
+kassasysteem horeca huren in Aalst;NL;Horeca;kassasysteem horeca;Huur;geo.json;S;https://kassakompas.be/horeca.html;;;;;;;Hypothese
+kassasysteem horeca kopen in Aalst;NL;Horeca;kassasysteem horeca;Aankoop;geo.json;S;https://kassakompas.be/horeca.html;;;;;;;Hypothese
+Wat kost een kassasysteem horeca in Mechelen?;NL;Horeca;kassasysteem horeca;Prijs;geo.json;S;https://kassakompas.be/horeca.html;;;;;;;Hypothese
+kassasysteem horeca huren in Mechelen;NL;Horeca;kassasysteem horeca;Huur;geo.json;S;https://kassakompas.be/horeca.html;;;;;;;Hypothese
+kassasysteem horeca kopen in Mechelen;NL;Horeca;kassasysteem horeca;Aankoop;geo.json;S;https://kassakompas.be/horeca.html;;;;;;;Hypothese
+Wat kost een kassasysteem horeca in Sint-Niklaas?;NL;Horeca;kassasysteem horeca;Prijs;geo.json;S;https://kassakompas.be/horeca.html;;;;;;;Hypothese
+kassasysteem horeca huren in Sint-Niklaas;NL;Horeca;kassasysteem horeca;Huur;geo.json;S;https://kassakompas.be/horeca.html;;;;;;;Hypothese
+kassasysteem horeca kopen in Sint-Niklaas;NL;Horeca;kassasysteem horeca;Aankoop;geo.json;S;https://kassakompas.be/horeca.html;;;;;;;Hypothese
+Wat kost een kassasysteem horeca in Antwerpen?;NL;Horeca;kassasysteem horeca;Prijs;geo.json;S;https://kassakompas.be/horeca.html;;;;;;;Hypothese
+kassasysteem horeca huren in Antwerpen;NL;Horeca;kassasysteem horeca;Huur;geo.json;S;https://kassakompas.be/horeca.html;;;;;;;Hypothese
+kassasysteem horeca kopen in Antwerpen;NL;Horeca;kassasysteem horeca;Aankoop;geo.json;S;https://kassakompas.be/horeca.html;;;;;;;Hypothese
+Wat kost een kassasysteem winkel in Aalst?;NL;Retail;kassasysteem winkel;Prijs;geo.json;S;https://kassakompas.be/retail.html;;;;;;;Hypothese
+kassasysteem winkel huren in Aalst;NL;Retail;kassasysteem winkel;Huur;geo.json;S;https://kassakompas.be/retail.html;;;;;;;Hypothese
+kassasysteem winkel kopen in Aalst;NL;Retail;kassasysteem winkel;Aankoop;geo.json;S;https://kassakompas.be/retail.html;;;;;;;Hypothese
+Wat kost een kassasysteem winkel in Mechelen?;NL;Retail;kassasysteem winkel;Prijs;geo.json;S;https://kassakompas.be/retail.html;;;;;;;Hypothese
+kassasysteem winkel huren in Mechelen;NL;Retail;kassasysteem winkel;Huur;geo.json;S;https://kassakompas.be/retail.html;;;;;;;Hypothese
+kassasysteem winkel kopen in Mechelen;NL;Retail;kassasysteem winkel;Aankoop;geo.json;S;https://kassakompas.be/retail.html;;;;;;;Hypothese
+Wat kost een kassasysteem winkel in Sint-Niklaas?;NL;Retail;kassasysteem winkel;Prijs;geo.json;S;https://kassakompas.be/retail.html;;;;;;;Hypothese
+kassasysteem winkel huren in Sint-Niklaas;NL;Retail;kassasysteem winkel;Huur;geo.json;S;https://kassakompas.be/retail.html;;;;;;;Hypothese
+kassasysteem winkel kopen in Sint-Niklaas;NL;Retail;kassasysteem winkel;Aankoop;geo.json;S;https://kassakompas.be/retail.html;;;;;;;Hypothese
+Wat kost een kassasysteem winkel in Antwerpen?;NL;Retail;kassasysteem winkel;Prijs;geo.json;S;https://kassakompas.be/retail.html;;;;;;;Hypothese
+kassasysteem winkel huren in Antwerpen;NL;Retail;kassasysteem winkel;Huur;geo.json;S;https://kassakompas.be/retail.html;;;;;;;Hypothese
+kassasysteem winkel kopen in Antwerpen;NL;Retail;kassasysteem winkel;Aankoop;geo.json;S;https://kassakompas.be/retail.html;;;;;;;Hypothese
+Wat kost een kassasysteem kledingwinkel in Aalst?;NL;Mode;kassasysteem kledingwinkel;Prijs;geo.json;S;https://kassakompas.be/retail/kleding/;;;;;;;Hypothese
+kassasysteem kledingwinkel huren in Aalst;NL;Mode;kassasysteem kledingwinkel;Huur;geo.json;S;https://kassakompas.be/retail/kleding/;;;;;;;Hypothese
+kassasysteem kledingwinkel kopen in Aalst;NL;Mode;kassasysteem kledingwinkel;Aankoop;geo.json;S;https://kassakompas.be/retail/kleding/;;;;;;;Hypothese
+Wat kost een kassasysteem kledingwinkel in Mechelen?;NL;Mode;kassasysteem kledingwinkel;Prijs;geo.json;S;https://kassakompas.be/retail/kleding/;;;;;;;Hypothese
+kassasysteem kledingwinkel huren in Mechelen;NL;Mode;kassasysteem kledingwinkel;Huur;geo.json;S;https://kassakompas.be/retail/kleding/;;;;;;;Hypothese
+kassasysteem kledingwinkel kopen in Mechelen;NL;Mode;kassasysteem kledingwinkel;Aankoop;geo.json;S;https://kassakompas.be/retail/kleding/;;;;;;;Hypothese
+Wat kost een kassasysteem kledingwinkel in Sint-Niklaas?;NL;Mode;kassasysteem kledingwinkel;Prijs;geo.json;S;https://kassakompas.be/retail/kleding/;;;;;;;Hypothese
+kassasysteem kledingwinkel huren in Sint-Niklaas;NL;Mode;kassasysteem kledingwinkel;Huur;geo.json;S;https://kassakompas.be/retail/kleding/;;;;;;;Hypothese
+kassasysteem kledingwinkel kopen in Sint-Niklaas;NL;Mode;kassasysteem kledingwinkel;Aankoop;geo.json;S;https://kassakompas.be/retail/kleding/;;;;;;;Hypothese
+Wat kost een kassasysteem kledingwinkel in Antwerpen?;NL;Mode;kassasysteem kledingwinkel;Prijs;geo.json;S;https://kassakompas.be/retail/kleding/;;;;;;;Hypothese
+kassasysteem kledingwinkel huren in Antwerpen;NL;Mode;kassasysteem kledingwinkel;Huur;geo.json;S;https://kassakompas.be/retail/kleding/;;;;;;;Hypothese
+kassasysteem kledingwinkel kopen in Antwerpen;NL;Mode;kassasysteem kledingwinkel;Aankoop;geo.json;S;https://kassakompas.be/retail/kleding/;;;;;;;Hypothese
