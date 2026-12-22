@@ -26,7 +26,8 @@ country={'nl':'België','fr':'Belgique','en':'Belgium'}
 def localized_address(l):return address.replace('België',country[l])
 holder=identity.get('holder','')
 def legal_block(l):
- business=escape('KassaKompas'+(' · '+holder if holder else '')+' · '+localized_address(l))
+ # Use the trade name in the shared footer. The proprietor remains identified in article 1.
+ business=escape('KassaKompas · '+localized_address(l))
  return f'<!-- legal-identity --><div class="wrap kk-legal" style="width:min(1180px,calc(100% - 40px));margin:16px auto 0;padding:16px 0 8px;border-top:1px solid #aebdca;font-size:14px;line-height:1.55;display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;justify-content:space-between"><div><strong>{business}</strong><br><strong>{btw[l]}:</strong> BE0861.944.176 · {b2b[l]}</div><a href="{paths[l]}" style="display:inline-flex;align-items:center;min-height:44px;padding:8px 14px;border:1px solid currentColor;border-radius:4px;font-weight:700;text-decoration:underline;text-underline-offset:3px">{labels[l]}</a></div><!-- /legal-identity -->'
 def notice(l):
  return f'<!-- legal-notice --><div style="width:min(1180px,calc(100% - 40px));margin:14px auto;padding:10px 14px;border:1px solid #c9dbe8;border-left:3px solid #477da5;border-radius:4px;font-size:14px;line-height:1.6"><strong>{b2b[l]}.</strong> <a style="text-decoration:underline;font-weight:700;text-underline-offset:3px" href="{paths[l]}">{labels[l]}</a></div><!-- /legal-notice -->'
