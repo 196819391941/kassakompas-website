@@ -14,7 +14,7 @@ titles={l:labels[l]+' B2B | KassaKompas' for l in paths}
 desc={'nl':'Algemene B2B-voorwaarden van KassaKompas voor verkoop, verhuur, kassasoftware, installatie, garantie, onderhoud en support.',
 'fr':'Conditions générales B2B de KassaKompas pour la vente, la location, les logiciels de caisse, l’installation, la garantie, la maintenance et l’assistance.',
 'en':'KassaKompas B2B terms for sales, rental, POS software, installation, warranty, maintenance and support.'}
-version={'nl':'Versie 22 december 2026 – revisie 3','fr':'Version du 22 décembre 2026 – révision 3','en':'Version of 22 December 2026 – revision 3'}
+version={'nl':'Versie 22 december 2026 – revisie 4','fr':'Version du 22 décembre 2026 – révision 4','en':'Version of 22 December 2026 – revision 4'}
 contents={'nl':'Inhoud','fr':'Sommaire','en':'Contents'}
 printlabel={'nl':'Afdrukken / opslaan als PDF','fr':'Imprimer / enregistrer en PDF','en':'Print / save as PDF'}
 contacts={l:(D/('' if l=='nl' else l)/'contact/index.html') for l in paths}
