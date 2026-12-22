@@ -14,7 +14,7 @@ titles={l:labels[l]+' B2B | KassaKompas' for l in paths}
 desc={'nl':'Algemene B2B-voorwaarden van KassaKompas voor verkoop, verhuur, kassasoftware, installatie, garantie, onderhoud en support.',
 'fr':'Conditions générales B2B de KassaKompas pour la vente, la location, les logiciels de caisse, l’installation, la garantie, la maintenance et l’assistance.',
 'en':'KassaKompas B2B terms for sales, rental, POS software, installation, warranty, maintenance and support.'}
-version={'nl':'Versie 22 december 2026 – revisie 5','fr':'Version du 22 décembre 2026 – révision 5','en':'Version of 22 December 2026 – revision 5'}
+version={'nl':'Versie 22 december 2026 – revisie 6','fr':'Version du 22 décembre 2026 – révision 6','en':'Version of 22 December 2026 – revision 6'}
 contents={'nl':'Inhoud','fr':'Sommaire','en':'Contents'}
 printlabel={'nl':'Afdrukken / opslaan als PDF','fr':'Imprimer / enregistrer en PDF','en':'Print / save as PDF'}
 contacts={l:(D/('' if l=='nl' else l)/'contact/index.html') for l in paths}
@@ -62,7 +62,21 @@ for l,path in paths.items():
  footer=html.tostring(doc.xpath('//footer')[0],encoding='unicode')
  links='\n'.join(f'<link rel="alternate" hreflang="{k}-BE" href="{origin+v}">' for k,v in paths.items())+f'\n<link rel="alternate" hreflang="x-default" href="{origin+paths["nl"]}">'
  toc=''.join(f'<li><a href="#artikel-{i}">{escape(h.split(". ",1)[1])}</a></li>' for i,(h,_) in enumerate(articles,1))
- sections=''.join(f'<section id="artikel-{i}"><h2>{escape(h)}</h2><p>{escape(p)}</p></section>' for i,(h,p) in enumerate(articles,1))
+ # Keep the new payment provisions easy to read, with a directly linkable mandate subsection.
+ split_markers={
+  'nl': ('Een gemotiveerde factuurbetwisting','Wanneer een afzonderlijk overeengekomen','Betaling via Europese domiciliëring (SEPA)','Domiciliëring (SEPA)'),
+  'fr': ('Toute contestation motivée','En cas de manquement important à un échéancier','Le paiement par domiciliation européenne (SEPA)','Domiciliation (SEPA)'),
+  'en': ('Any reasoned invoice dispute','If a separately agreed instalment plan','Payment by SEPA direct debit','Direct debit (SEPA)')
+ }
+ def legal_section(i,h,p):
+  if i!=4:return f'<section id="artikel-{i}"><h2>{escape(h)}</h2><p>{escape(p)}</p></section>'
+  a,b,c,label=split_markers[l]
+  segments=[]
+  for marker in (a,b,c):
+   assert marker in p
+   before,after=p.split(marker,1);segments.append(before.strip());p=marker+after
+  return f'<section id="artikel-{i}"><h2>{escape(h)}</h2>'+''.join(f'<p>{escape(v)}</p>' for v in segments)+f'<h3 id="sepa-mandaat">{escape(label)}</h3><p>{escape(p)}</p></section>'
+ sections=''.join(legal_section(i,h,p) for i,(h,p) in enumerate(articles,1))
  data=f'''<!doctype html>
 <html lang="{l}-BE" translate="no"><head><meta name="google" content="notranslate"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>{escape(titles[l])}</title>
 <meta name="description" content="{escape(desc[l],quote=True)}"><link rel="canonical" href="{origin+path}">{links}
