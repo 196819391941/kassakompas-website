@@ -223,5 +223,10 @@
     "nl": "/shop/winkelmandje/",
     "fr": "/fr/boutique/panier/",
     "en": "/en/shop/basket/"
+  },
+  "algemene-voorwaarden/index.html": {
+    "nl": "/algemene-voorwaarden/",
+    "fr": "/fr/conditions-generales/",
+    "en": "/en/terms-and-conditions/"
   }
 }

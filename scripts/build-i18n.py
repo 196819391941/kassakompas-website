@@ -84,6 +84,8 @@ def localize_script(code,lang):
   return token
  return re.sub(pattern,convert,code)
 for page,paths in PAGES.items():
+ # Legal copy is maintained independently in all three languages.
+ if page=='algemene-voorwaarden/index.html':continue
  basepath=DIST/(paths['nl'].lstrip('/')+('index.html' if paths['nl'].endswith('/') else ''))
  source=re.sub(r'\sdata-language-page="[^"]*"','',strip_pilot(basepath.read_text()))
  # Saved browser challenge is a stale capture artefact, not part of the website.
@@ -108,3 +110,8 @@ runtime=(ROOT/'scripts/i18n-runtime.template.js').read_text().replace('__TRANSLA
 (DIST/'i18n-runtime.js').write_text(runtime)
 (DIST/'language-pilot.js').write_text("import '/i18n-runtime.js';\nimport \'/site-header.js\';\nexport const language=document.documentElement.lang.split('-')[0];\nexport const t=value=>window.KassaKompasI18n.t(value);\nexport const localizedMoney=(cents,fallback)=>window.KassaKompasI18n.money(cents,fallback);\nexport const localizedUrl=value=>window.KassaKompasI18n.url(value);\n")
 print('Unmapped strings for review:',json.dumps(sorted(missing),ensure_ascii=False))
+
+# Reapply maintained trilingual legal content after the translation build.
+if (ROOT/"legal/identity.json").exists():
+ import subprocess,sys
+ subprocess.run([sys.executable,str(ROOT/"scripts/build-legal.py")],check=True)

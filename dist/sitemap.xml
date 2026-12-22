@@ -1986,4 +1986,25 @@
       <image:loc>https://kassakompas.be/shop/assets/lcd-klantenscherm-illustratie.webp</image:loc>
     </image:image>
   </url>
+  <url>
+    <loc>https://kassakompas.be/algemene-voorwaarden/</loc>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://kassakompas.be/algemene-voorwaarden/" />
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://kassakompas.be/fr/conditions-generales/" />
+    <xhtml:link rel="alternate" hreflang="en-BE" href="https://kassakompas.be/en/terms-and-conditions/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kassakompas.be/algemene-voorwaarden/" />
+  </url>
+  <url>
+    <loc>https://kassakompas.be/fr/conditions-generales/</loc>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://kassakompas.be/algemene-voorwaarden/" />
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://kassakompas.be/fr/conditions-generales/" />
+    <xhtml:link rel="alternate" hreflang="en-BE" href="https://kassakompas.be/en/terms-and-conditions/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kassakompas.be/algemene-voorwaarden/" />
+  </url>
+  <url>
+    <loc>https://kassakompas.be/en/terms-and-conditions/</loc>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://kassakompas.be/algemene-voorwaarden/" />
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://kassakompas.be/fr/conditions-generales/" />
+    <xhtml:link rel="alternate" hreflang="en-BE" href="https://kassakompas.be/en/terms-and-conditions/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kassakompas.be/algemene-voorwaarden/" />
+  </url>
 </urlset>
