@@ -120,7 +120,9 @@ def page_hash(url, data, cache):
 
 
 def verify_asset(path):
-    status, data, _ = get(BASE+quote(path))
+    # Sites serves standalone HTML at its extensionless route (307 on .html).
+    route = '/kk-measure' if path == '/kk-measure.html' else path
+    status, data, _ = get(BASE+quote(route))
     require(status == 200 and data == asset_file(path).read_bytes(), 'Live asset mismatch '+path)
 
 
@@ -152,7 +154,7 @@ def payload(urls):
 
 def get(url):
     try:
-        with build_opener(Direct).open(url, timeout=25) as response:
+        with build_opener(Direct).open(Request(url, headers={"Cache-Control":"no-cache"}), timeout=25) as response:
             return response.status, response.read(), ','.join(response.headers.get_all('X-Robots-Tag', []))
     except HTTPError as exc:
         if exc.code in (301, 308, 404, 410):

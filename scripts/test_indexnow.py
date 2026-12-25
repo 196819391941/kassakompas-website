@@ -139,6 +139,8 @@ class Tests(unittest.TestCase):
         pages = m.snapshot()
         dist = m.DIST.resolve()
         def fake(url):
+            if url == m.BASE+'/kk-measure':
+                return 200,m.asset_file('/kk-measure.html').read_bytes(),''
             p = m.path_for(url) if url in pages else m.asset_file(m.unquote(m.urlsplit(url).path))
             return 200,p.read_bytes(),''
         with tempfile.TemporaryDirectory() as tmp, patch.object(m,'DIST',dist), patch.object(m,'get',fake), patch.object(m,'send',return_value=202) as send:
