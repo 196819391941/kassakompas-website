@@ -13,6 +13,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - name: Offline IndexNow checks
+        run: python3 -B scripts/test_indexnow.py
       - name: Check published files and notify IndexNow
         env:
           INDEXNOW_ENABLED: ${{ vars.INDEXNOW_ENABLED }}

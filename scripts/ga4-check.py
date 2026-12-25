@@ -8,7 +8,7 @@ from urllib.parse import urlsplit,unquote
 root='https://kassakompas.be'
 link='#kk-no-ga4-86ce29718a4d'
 with sync_playwright() as pw:
- for name in sys.argv[1:] or ['Desktop Chrome','iPhone 13','Pixel 7','iPad Pro 11']:
+ for name in [v for v in sys.argv[1:] if v != "--demo"] or ['Desktop Chrome','iPhone 13','Pixel 7','iPad Pro 11']:
   device=pw.devices[name].copy()
   engine=device.pop('default_browser_type')
   b=getattr(pw,engine).launch(**({'executable_path':'/usr/bin/chromium'} if engine=='chromium' else {}))
@@ -36,6 +36,20 @@ with sync_playwright() as pw:
   def visit(path):
    p.goto(root+path)
    p.wait_for_timeout(300)
+  if '--demo' in sys.argv:
+   visit('/')
+   p.locator('#kk-choice button').last.click()
+   p.wait_for_timeout(900)
+   p.locator('.estimate-trigger').first.evaluate('b=>b.click()')
+   for field in ['business','situation',None,'timing','format']:
+    if field:p.locator('dialog[open] [name='+field+']').first.evaluate('b=>b.click()')
+    p.locator('[data-command='+('request' if field=='format' else 'next')+']').click()
+   p.wait_for_timeout(6400)
+   p.reload();p.wait_for_timeout(6400)
+   assert ' '.join(events).count('en=demo_click')==1 and 'en=generate_lead' not in ' '.join(events),re.findall('en=([a-z_]+)',' '.join(events))
+   print(name,p.url.split('?')[0],re.findall('en=([a-z_]+)',' '.join(events)))
+   b.close()
+   continue
   quote = name in ['Desktop Chrome','iPhone 13']
   p.goto(root+'/contact/?utm_campaign=horeca&utm_content=private&utm_term=private%40mail.be&token=private',referer='https://chatgpt.com/c/private')
   if not quote:

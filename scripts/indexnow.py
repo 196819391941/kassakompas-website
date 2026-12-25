@@ -1,6 +1,7 @@
 """Offline preview by default. Only release workflows may submit a verified snapshot."""
 import argparse
 import hashlib
+from functools import lru_cache
 import json
 import os
 import re
@@ -9,6 +10,7 @@ import xml.etree.ElementTree as ET
 from concurrent.futures import ThreadPoolExecutor
 from html.parser import HTMLParser
 from pathlib import Path
+from urllib.parse import urljoin, urlsplit, quote, unquote
 from urllib.error import HTTPError
 from urllib.request import build_opener, HTTPRedirectHandler, Request
 
@@ -68,6 +70,60 @@ def fingerprint(data):
     return hashlib.sha256(data).hexdigest()
 
 
+# Follow literal same-origin dependencies, including CSS url()/imports, srcset,
+# responsive images, module imports and images referenced by shared catalogues.
+ASSET = re.compile(r"""(?:^|[\s"'(=\x60,])([^\s"'()<>\x60,]+?\.(?:css|m?js|webp|avif|png|jpe?g|gif|svg|ico))(?:[?#][^\s"'()<>\x60,]*)?(?=$|[\s"')<>\x60,])""", re.I)
+TRACKING = {'/kk-privacy.js','/kk-exclusion.js'}
+
+
+def asset_file(path):
+    p = (DIST / path.lstrip('/')).resolve()
+    require(p.is_relative_to(DIST.resolve()), 'Invalid asset path')
+    return p
+
+
+@lru_cache(maxsize=256)
+def references(raw):
+    return ASSET.findall(raw.decode('utf-8'))
+
+
+def dependencies(url, data, cache):
+    found = {}
+    todo = [(url, data)]
+    while todo:
+        base, raw = todo.pop()
+        for value in references(raw):
+            if len(value) > 1024 or '${' in value:
+                continue
+            parsed = urlsplit(urljoin(base, value))
+            if parsed.scheme != 'https' or parsed.netloc != HOST:
+                continue
+            path = unquote(parsed.path)
+            if path in TRACKING or path in found or '..' in path.split('/'):
+                continue
+            if path not in cache:
+                file = asset_file(path)
+                if not file.is_file():
+                    continue
+                content = file.read_bytes()
+                nested = content if file.suffix.lower() in ('.css','.js','.mjs') else None
+                cache[path] = hashlib.sha256(content).hexdigest(), nested
+            found[path], nested = cache[path]
+            if nested:
+                todo.append((BASE+quote(path), nested))
+    return found
+
+
+def page_hash(url, data, cache):
+    assets = dependencies(url, data, cache)
+    return hashlib.sha256(json.dumps([fingerprint(data), assets],sort_keys=True).encode()).hexdigest()
+
+
+def verify_asset(path):
+    status, data, _ = get(BASE+quote(path))
+    require(status == 200 and data == asset_file(path).read_bytes(), 'Live asset mismatch '+path)
+
+
 def snapshot():
     require((DIST / FILE[1:]).read_bytes() == KEY.encode(), 'Wrong verification file')
     root = ET.parse(DIST / 'sitemap.xml').getroot()
@@ -75,11 +131,11 @@ def snapshot():
     require(root.tag == ns+'urlset', 'Expected urlset')
     urls = {node.findtext(ns+'loc', '').strip() for node in root.findall(ns+'url')}
     require(urls and len(urls) <= 10000, 'Invalid sitemap size')
-    result = {}
+    result, cache = {}, {}
     for url in sorted(urls):
         data = path_for(url).read_bytes()
         if inspect_page(url, data):
-            result[url] = fingerprint(data)
+            result[url] = page_hash(url, data, cache)
     require(result, 'No indexable pages')
     return result
 
@@ -108,7 +164,7 @@ def verify(url, current):
     status, data, robots = get(url)
     if url in current:
         require(status == 200 and not blocked(robots) and
-                data == path_for(url).read_bytes() and fingerprint(data) == current[url], 'Live mismatch '+url)
+                data == path_for(url).read_bytes(), 'Live mismatch '+url)
     else:
         # A previously indexable page may now be gone, redirected or deindexed.
         require(status in (301,308,404,410) or (status == 200 and
@@ -155,7 +211,16 @@ def release(current):
     require(len(urls) <= 10000, 'Split large batch before sending')
     require(get(BASE+FILE)[:2] == (200,KEY.encode()), 'Live key mismatch')
     require(get(BASE+'/sitemap.xml')[:2] == (200,(DIST/'sitemap.xml').read_bytes()), 'Live sitemap mismatch')
+    assets = {}
+    for url in urls:
+        if url in current:
+            dependencies(url, path_for(url).read_bytes(), assets)
+    # Tracking stays out of page fingerprints but must be deployed with the release.
+    for path in TRACKING | {'/kk-measure.html'}:
+        if asset_file(path).is_file():
+            assets[path] = None
     with ThreadPoolExecutor(4) as pool:
+        list(pool.map(verify_asset, sorted(assets)))
         list(pool.map(lambda u: verify(u,current), urls))
     # Persist before POST. An interrupted or ambiguous request must never auto-repeat.
     checkpoint = save(parent, {'pages':old,'pending':urls,'target':current})

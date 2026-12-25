@@ -26,6 +26,8 @@
   }
   window.kkGa4Allowed = allowed;
   function stop() {
+    arrived = false;
+    try { sessionStorage.removeItem(demoKey); } catch {}
     pending = [];
     if (frame) {
       frame.contentWindow?.stopMeasurement?.();
@@ -86,6 +88,17 @@
     }
     return {ref, query:clean.toString()};
   }
+  // The estimate wizard navigates immediately. Consume a one-use marker on arrival
+  // so the outgoing frame cannot lose or duplicate this interaction.
+  const demoKey = 'kk.ga4.demo';
+  let arrived = false;
+  try {
+    const time = Number(sessionStorage.getItem(demoKey));
+    sessionStorage.removeItem(demoKey);
+    arrived = allowed() && Date.now() >= time && Date.now() - time < 60000 &&
+      /^\/(?:en\/|fr\/)?contact\/$/.test(path) &&
+      new URLSearchParams(location.search).get('richtprijs') === 'demo';
+  } catch {}
   let pending = [];
   function record(event) {
     if (!allowed() || !frame) return;
@@ -95,7 +108,9 @@
   document.addEventListener('click', e => {
     const a = e.target.closest?.('a[href]');
     if (a?.protocol === 'tel:') record('phone_click');
-    if (e.target.closest?.('button[data-command="request"]:enabled')) record('demo_click');
+    if (e.target.closest?.('button[data-command="request"]:enabled') && allowed()) {
+      try { sessionStorage.setItem(demoKey, String(Date.now())); } catch {}
+    }
     if (e.target.closest?.('#kk-quote:checked')) record('quote_click');
   },true);
   document.addEventListener('kk-accepted', e => record(e.detail === 'quote' ? 'quote' : 'contact'));
@@ -111,6 +126,10 @@
     frame.onload = () => {
       if (!allowed() || !frame) return;
       frame.contentWindow.measure?.(path, attribution());
+      if (arrived) {
+        arrived = false;
+        record('demo_click');
+      }
       pending.splice(0).forEach(record);
     };
     document.body.append(frame);

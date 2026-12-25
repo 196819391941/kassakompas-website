@@ -34,6 +34,43 @@ class Tests(unittest.TestCase):
         self.assertEqual(m.changes({U:1},{U:1}),[])
         self.assertEqual(m.fingerprint(b'x'),m.fingerprint(b'x<script defer src="/kk-privacy.js" data-path="/"></script>'))
 
+    def test_asset_scope(self):
+        with tempfile.TemporaryDirectory() as tmp, patch.object(m,'DIST',Path(tmp)):
+            d = Path(tmp)
+            (d/'shared.css').write_text('@import "theme.css";')
+            (d/'theme.css').write_text('body{background:url(img.webp)}')
+            (d/'main.js').write_text("import './helper.js';")
+            (d/'helper.js').write_text('export const name="A";')
+            (d/'img.webp').write_bytes(b'original')
+            (d/'kk-privacy.js').write_text('/* v1 */')
+            html = b'<link href="/shared.css"><script src="/main.js"></script><script src="/kk-privacy.js"></script>'
+            def pages():
+                cache = {}
+                return {U:m.page_hash(U,html,cache), A:m.page_hash(A,html,cache),
+                        B:m.page_hash(B,b'<img srcset="/img.webp 2x">',cache)}
+            for file,expected in [('helper.js',[U,A]),('theme.css',[U,A]),
+                                  ('img.webp',[U,A,B]),('kk-privacy.js',[]),('unused.css',[])]:
+                old = pages()
+                with (d/file).open('ab') as stream:
+                    stream.write(b' ')
+                self.assertEqual(m.changes(old,pages()),expected)
+
+    def test_stale_publication(self):
+        data = m.path_for(U).read_bytes()
+        current = {U:m.page_hash(U,data,{})}
+        def fake(url):
+            if url == m.BASE+m.FILE:
+                return 200,m.KEY.encode(),''
+            if url == m.BASE+'/sitemap.xml':
+                return 200,(m.DIST/'sitemap.xml').read_bytes(),''
+            return 200,b'old version',''
+        with patch.object(m,'load',return_value=('',{})), patch.object(m,'get',fake), patch.object(m,'send') as send:
+            with self.assertRaisesRegex(ValueError,'Live asset mismatch'):
+                m.release(current)
+            with self.assertRaisesRegex(ValueError,'Live mismatch'):
+                m.verify(U,current)
+            send.assert_not_called()
+
     def test_deleted(self):
         for code in (301,308,404,410):
             with patch.object(m,'get',return_value=(code,b'','')):
@@ -55,7 +92,7 @@ class Tests(unittest.TestCase):
         pages = m.snapshot()
         dist = m.DIST.resolve()
         def fake(url):
-            p = dist/url.split('/')[-1] if url.endswith(('.txt','.xml')) else m.path_for(url)
+            p = m.path_for(url) if url in pages else m.asset_file(m.unquote(m.urlsplit(url).path))
             return 200,p.read_bytes(),''
         with tempfile.TemporaryDirectory() as tmp, patch.object(m,'DIST',dist), patch.object(m,'get',fake), patch.object(m,'send',return_value=202) as send:
             old = os.getcwd()
