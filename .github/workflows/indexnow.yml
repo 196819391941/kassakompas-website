@@ -1,0 +1,22 @@
+name: IndexNow after production backup
+on:
+  push:
+    branches: ['backup/**', 'release/**']
+permissions:
+  contents: write
+concurrency:
+  group: indexnow-kassakompas
+  cancel-in-progress: false
+jobs:
+  notify:
+    if: vars.INDEXNOW_ENABLED == 'true'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check published files and notify IndexNow
+        env:
+          INDEXNOW_ENABLED: ${{ vars.INDEXNOW_ENABLED }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          python3 scripts/indexnow.py --release
