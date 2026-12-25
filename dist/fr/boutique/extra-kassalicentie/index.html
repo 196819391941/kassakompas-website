@@ -1,42 +1,4 @@
-<!doctype html><html lang="fr-BE" data-language-page="shop/extra-kassalicentie/index.html" translate="no"><head><meta charset="utf-8"><script>
-(() => {
-  const key = 'kk.ga4.exclude';
-  const link = '#kk-no-ga4-86ce29718a4d';
-  const excluded = () => {
-    try { return localStorage.getItem(key) !== null; }
-    catch { return true; }
-  };
-  // Only integration point for a future approved ID and explicit analytics consent.
-  // Never start a tag on a management visit, including after undo.
-  let managed = false;
-  window.kkGa4Allowed = () => {
-    const approvedId = null;
-    const consent = false;
-    return !managed && location.hash !== link && !excluded() && !!approvedId && consent === true;
-  };
-  function manage() {
-    if (location.hash !== link) return;
-    managed = true;
-    let active = false;
-    try {
-      localStorage.setItem(key, '1');
-      active = localStorage.getItem(key) === '1';
-    } catch {}
-    history.replaceState(history.state, '', location.pathname + location.search);
-    const show = () => {
-      const script = document.createElement('script');
-      script.src = '/kk-exclusion.js';
-      script.dataset.active = String(active);
-      document.head.append(script);
-    };
-    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', show, {once:true});
-    else show();
-  }
-  manage();
-  addEventListener('hashchange', manage);
-})();
-</script>
-<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#173e63"><title>Licence de caisse supplémentaire | KassaKompas</title><link rel="canonical" href="https://kassakompas.be/fr/boutique/extra-kassalicentie/"><link rel="stylesheet" href="/shop/shop.css"><script type="module" src="/shop/shop.js"></script><script type="application/ld+json">{"@context":"https://schema.org","@type":"Product","name":"Licence de caisse supplémentaire","description":"Étendez votre installation pour utiliser une caisse supplémentaire en parallèle.","url":"https://kassakompas.be/fr/boutique/extra-kassalicentie/","image":"https://kassakompas.be/shop/assets/kassakompas-softwaredoos.webp"}</script><meta name="product-image-description" content="Softwaredoos als verpakkingsillustratie voor een digitale licentie"><!--language-pilot-head--><meta name="google" content="notranslate"><link rel="stylesheet" href="/language-pilot.css"><script type="module" src="/language-pilot.js"></script><link rel="alternate" hreflang="nl-BE" href="https://kassakompas.be/shop/extra-kassalicentie/"><link rel="alternate" hreflang="fr-BE" href="https://kassakompas.be/fr/boutique/extra-kassalicentie/"><link rel="alternate" hreflang="en-BE" href="https://kassakompas.be/en/shop/extra-kassalicentie/"><link rel="alternate" hreflang="x-default" href="https://kassakompas.be/shop/extra-kassalicentie/"><!--/language-pilot-head--><meta name="description" content="Étendez votre installation pour utiliser une caisse supplémentaire en parallèle. Découvrez la composition et les prix HTVA chez KassaKompas.">
+<!doctype html><html lang="fr-BE" data-language-page="shop/extra-kassalicentie/index.html" translate="no"><head><meta charset="utf-8"><script defer src="/kk-privacy.js" data-path="/fr/boutique/extra-kassalicentie/"></script><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#173e63"><title>Licence de caisse supplémentaire | KassaKompas</title><link rel="canonical" href="https://kassakompas.be/fr/boutique/extra-kassalicentie/"><link rel="stylesheet" href="/shop/shop.css"><script type="module" src="/shop/shop.js"></script><script type="application/ld+json">{"@context":"https://schema.org","@type":"Product","name":"Licence de caisse supplémentaire","description":"Étendez votre installation pour utiliser une caisse supplémentaire en parallèle.","url":"https://kassakompas.be/fr/boutique/extra-kassalicentie/","image":"https://kassakompas.be/shop/assets/kassakompas-softwaredoos.webp"}</script><meta name="product-image-description" content="Softwaredoos als verpakkingsillustratie voor een digitale licentie"><!--language-pilot-head--><meta name="google" content="notranslate"><link rel="stylesheet" href="/language-pilot.css"><script type="module" src="/language-pilot.js"></script><link rel="alternate" hreflang="nl-BE" href="https://kassakompas.be/shop/extra-kassalicentie/"><link rel="alternate" hreflang="fr-BE" href="https://kassakompas.be/fr/boutique/extra-kassalicentie/"><link rel="alternate" hreflang="en-BE" href="https://kassakompas.be/en/shop/extra-kassalicentie/"><link rel="alternate" hreflang="x-default" href="https://kassakompas.be/shop/extra-kassalicentie/"><!--/language-pilot-head--><meta name="description" content="Étendez votre installation pour utiliser une caisse supplémentaire en parallèle. Découvrez la composition et les prix HTVA chez KassaKompas.">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Licence de caisse supplémentaire | KassaKompas">

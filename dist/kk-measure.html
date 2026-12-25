@@ -1,0 +1,29 @@
+<!doctype html><meta charset="utf-8"><meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer"><title>KassaKompas</title>
+<script>
+/* Keep the tag away from page forms, clicks, titles, referrers and query strings. */
+(() => {
+  const id = 'G-ZZ5CPRMBME';
+  let started = false;
+  window.stopMeasurement = () => { window['ga-disable-'+id] = true; };
+  window.measure = path => {
+    if (started || parent === window || !parent.kkGa4Allowed?.() ||
+        path !== parent.document.querySelector('script[src="/kk-privacy.js"]').dataset.path) return;
+    started = true;
+    history.replaceState(null,'',path);
+    window.dataLayer = [];
+    function gtag(){ dataLayer.push(arguments); }
+    gtag('consent','default',{analytics_storage:'granted',ad_storage:'denied',
+      ad_user_data:'denied',ad_personalization:'denied'});
+    gtag('js',new Date());
+    const page = {page_location:location.origin+path, page_title:'KassaKompas',page_referrer:''};
+    gtag('config',id,{...page,send_page_view:true,allow_google_signals:false,
+      allow_ad_personalization_signals:false,allow_enhanced_conversions:false,
+      cookie_domain:'none',cookie_expires:15552000,cookie_update:false});
+    const tag = document.createElement('script');
+    tag.async = true;
+    tag.src = 'https://www.googletagmanager.com/gtag/js?id='+id;
+    document.head.append(tag);
+  };
+})();
+</script>

@@ -1,42 +1,4 @@
-<!doctype html><html lang="nl-BE" data-language-page="shop/winkelmandje/index.html" translate="no"><head><meta charset="utf-8"><script>
-(() => {
-  const key = 'kk.ga4.exclude';
-  const link = '#kk-no-ga4-86ce29718a4d';
-  const excluded = () => {
-    try { return localStorage.getItem(key) !== null; }
-    catch { return true; }
-  };
-  // Only integration point for a future approved ID and explicit analytics consent.
-  // Never start a tag on a management visit, including after undo.
-  let managed = false;
-  window.kkGa4Allowed = () => {
-    const approvedId = null;
-    const consent = false;
-    return !managed && location.hash !== link && !excluded() && !!approvedId && consent === true;
-  };
-  function manage() {
-    if (location.hash !== link) return;
-    managed = true;
-    let active = false;
-    try {
-      localStorage.setItem(key, '1');
-      active = localStorage.getItem(key) === '1';
-    } catch {}
-    history.replaceState(history.state, '', location.pathname + location.search);
-    const show = () => {
-      const script = document.createElement('script');
-      script.src = '/kk-exclusion.js';
-      script.dataset.active = String(active);
-      document.head.append(script);
-    };
-    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', show, {once:true});
-    else show();
-  }
-  manage();
-  addEventListener('hashchange', manage);
-})();
-</script>
-<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#173e63"><title>Winkelmandje | KassaKompas</title><link rel="canonical" href="https://kassakompas.be/shop/winkelmandje/"><link rel="stylesheet" href="/shop/shop.css"><script type="module" src="/shop/shop.js"></script><!--language-pilot-head--><meta name="google" content="notranslate"><link rel="stylesheet" href="/language-pilot.css"><script type="module" src="/language-pilot.js"></script><link rel="alternate" hreflang="nl-BE" href="https://kassakompas.be/shop/winkelmandje/"><link rel="alternate" hreflang="fr-BE" href="https://kassakompas.be/fr/boutique/panier/"><link rel="alternate" hreflang="en-BE" href="https://kassakompas.be/en/shop/basket/"><link rel="alternate" hreflang="x-default" href="https://kassakompas.be/shop/winkelmandje/"><!--/language-pilot-head--><meta name="description" content="Bekijk en wijzig je winkelmandje bij KassaKompas.">
+<!doctype html><html lang="nl-BE" data-language-page="shop/winkelmandje/index.html" translate="no"><head><meta charset="utf-8"><script defer src="/kk-privacy.js" data-path="/shop/winkelmandje/"></script><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#173e63"><title>Winkelmandje | KassaKompas</title><link rel="canonical" href="https://kassakompas.be/shop/winkelmandje/"><link rel="stylesheet" href="/shop/shop.css"><script type="module" src="/shop/shop.js"></script><!--language-pilot-head--><meta name="google" content="notranslate"><link rel="stylesheet" href="/language-pilot.css"><script type="module" src="/language-pilot.js"></script><link rel="alternate" hreflang="nl-BE" href="https://kassakompas.be/shop/winkelmandje/"><link rel="alternate" hreflang="fr-BE" href="https://kassakompas.be/fr/boutique/panier/"><link rel="alternate" hreflang="en-BE" href="https://kassakompas.be/en/shop/basket/"><link rel="alternate" hreflang="x-default" href="https://kassakompas.be/shop/winkelmandje/"><!--/language-pilot-head--><meta name="description" content="Bekijk en wijzig je winkelmandje bij KassaKompas.">
 <meta name="robots" content="noindex,follow">
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="Winkelmandje | KassaKompas">
