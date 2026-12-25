@@ -9,7 +9,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   notify:
-    if: vars.INDEXNOW_ENABLED == 'true'
+    if: vars.INDEXNOW_ENABLED != 'false'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -17,8 +17,10 @@ jobs:
         run: python3 -B scripts/test_indexnow.py
       - name: Check published files and notify IndexNow
         env:
-          INDEXNOW_ENABLED: ${{ vars.INDEXNOW_ENABLED }}
+          INDEXNOW_ENABLED: 'true'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          python3 scripts/indexnow.py --release
+          # Bootstrap is run once after live verification. Never resubmit the
+          # entire site automatically if the state branch disappears.
+          python3 scripts/indexnow.py --release --require-state

@@ -2,11 +2,9 @@
 
 De map dist is publiek. Alleen het sleutelbestand wordt daar toegevoegd. Houd scripts/indexnow.py en .github/workflows/indexnow.yml in de volledige bron bij volgende publicaties. De offline voorvertoning met `python3 scripts/indexnow.py` toont de volledige eerste batch. `python3 scripts/test_indexnow.py` gebruikt een tijdelijke lokale Git-remote en een nagebootste API.
 
-## Activering na uitdrukkelijke goedkeuring
+## Activering en pauzeren
 
-Publiceer de goedgekeurde versie met het sleutelbestand. Controleer het bestand op HTTPS. Stel na toestemming voor verzending de GitHub Actions-repositoryvariabele INDEXNOW_ENABLED in op de tekst `true` vóór de eerste push van de volledige productieback-up op een nieuwe branch onder backup/ of release/. Gebruik voor deze push een account dat GitHub Actions mag starten. Een push met de standaard GITHUB_TOKEN van een andere workflow start dit proces niet. Een Sites-publicatie zonder back-uppush geeft geen melding. Bij een al uitgevoerde back-up kan een nieuwe goedgekeurde releasebranch op dezelfde productiecommit de controle starten.
-
-De workflow vereist GitHub Actions en schrijfrechten voor de aparte branch indexnow-state. Bewaar die branch permanent. Zonder status start de eerstvolgende geactiveerde uitvoering met de hele actuele sitemap. Werkversies onder draft/ activeren niets. De variabele verwijderen of uitschakelen pauzeert volgende uitvoeringen.
+Na live verificatie wordt de eerste goedgekeurde aanmelding eenmalig uitgevoerd met de releasefunctie. De workflow voor toekomstige back-ups onder backup/ en release/ vereist een bevestigde indexnow-state met HTTP 200 of 202 en niet-lege paginastatus. Bij ontbrekende of onzekere status stopt hij zonder verzending. Stel INDEXNOW_ENABLED op false om de workflow te pauzeren. De eerste archiefkopie staat onder archive/ en start geen workflow. Gebruik voor volgende productieback-ups een account dat Actions mag starten. Een Sites-publicatie zonder back-uppush geeft geen melding.
 
 ## Controle en herstel
 

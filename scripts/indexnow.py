@@ -200,9 +200,12 @@ def send(urls):
         return response.status
 
 
-def release(current):
+def release(current, require_state=False):
     parent, state = load()
     require(not state.get('pending'), 'Unconfirmed prior request. Reconcile before resuming.')
+    if require_state:
+        require(parent and state.get('status') in (200,202) and state.get('pages'),
+                'Missing confirmed IndexNow state. No automatic first batch.')
     old = state.get('pages', {})
     urls = changes(old,current)
     if not urls:
@@ -233,12 +236,13 @@ def release(current):
 if __name__ == '__main__':
     parser = argparse.ArgumentParser()
     parser.add_argument('--release',action='store_true')
+    parser.add_argument('--require-state',action='store_true')
     args = parser.parse_args()
     pages = snapshot()
     if args.release:
         require(os.getenv('INDEXNOW_ENABLED') == 'true' and os.getenv('GITHUB_EVENT_NAME') == 'push'
                 and os.getenv('GITHUB_REF','').startswith(('refs/heads/backup/','refs/heads/release/')),
                 'Not an enabled release')
-        release(pages)
+        release(pages, require_state=args.require_state)
     else:
         print(json.dumps(payload(pages),indent=2))

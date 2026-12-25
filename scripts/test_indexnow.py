@@ -57,6 +57,12 @@ class Tests(unittest.TestCase):
                 self.assertEqual(send.call_count,3)
                 self.assertEqual(set(state['pages']),set(base+added[1:]))
 
+    def test_automatic_activation(self):
+        with patch.object(m,'send') as send, patch.object(m,'load',return_value=('',{})):
+            with self.assertRaisesRegex(ValueError,'Missing confirmed'):
+                m.release({U:'abc'},require_state=True)
+            send.assert_not_called()
+
     def test_scope(self):
         for bad in (U+'?a=1',U+'#x',U+'../a',U+'/bad','https://other.invalid/'):
             with self.assertRaises(ValueError):
@@ -145,7 +151,7 @@ class Tests(unittest.TestCase):
                 m.git('config','user.name','Local test')
                 m.git('config','user.email','test@example.invalid')
                 m.release(pages)
-                m.release(pages)
+                m.release(pages, require_state=True)
                 send.assert_called_once_with(sorted(pages))
                 sha, state = m.load()
                 self.assertEqual(state['status'],202)
