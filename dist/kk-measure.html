@@ -17,6 +17,7 @@
     gtag('consent','default',{analytics_storage:'granted',ad_storage:'denied',
       ad_user_data:'denied',ad_personalization:'denied'});
     gtag('set','page_referrer',attribution.ref);
+    gtag('set',{cookie_expires:15552000,cookie_update:false,cookie_domain:'none'});
     gtag('js',new Date());
     const page = {page_location:location.origin+landing, page_title:'KassaKompas',page_referrer:attribution.ref};
     gtag('config',id,{...page,send_page_view:true,allow_google_signals:false,

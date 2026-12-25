@@ -162,9 +162,55 @@
   ads.type = 'checkbox';
   ads.id = 'kk-ad-choice';
   label.append(ads,' '+options[1]);
-  panel.append(info,label,deny,accept);
+  const notice = lang === 'fr' ? [
+    'Confidentialité et cookies',
+    'KassaKompas (BE 0861.944.176) utilise Google Analytics 4 uniquement avec votre consentement. Refuser ne limite pas le site. Nous mesurons les pages consultées, les sources et campagnes, les clics sur le téléphone, les demandes de démo, les choix de devis et les formulaires acceptés pour évaluer nos pages et nos campagnes.',
+    'Google Ireland reçoit des identifiants pseudonymes, des données de session, d’appareil et de navigateur, la langue, le chemin de page et certaines sources et campagnes. La connexion expose votre adresse IP à Google. Les champs du formulaire et les URL complètes de provenance ne sont pas transmis à Analytics. Des données peuvent être traitées aux États-Unis.',
+    'Le cookie _ga distingue les navigateurs. _ga_ZZ5CPRMBME conserve la session. Leur durée configurée est de 180 jours chacun, parfois moins selon le navigateur. Les données détaillées chez Google suivent le réglage de conservation GA4 (2 ou 14 mois pour une propriété standard). Les rapports agrégés peuvent être conservés plus longtemps.',
+    'Le classement local des clics publicitaires est facultatif et nécessite aussi votre accord pour les statistiques. Seuls la source et le canal déduits des identifiants Google ou Bing sont utilisés. Les identifiants bruts ne sont ni enregistrés par ce module ni transmis à Analytics. Pas de personnalisation publicitaire.',
+    'Les choix et l’exclusion restent dans le stockage local du navigateur jusqu’à modification ou effacement. Un horodatage temporaire de démo est lu à la navigation suivante, valable 60 secondes au maximum et supprimé au plus tard à la fin de la session de l’onglet.',
+    'Pour retirer votre consentement, ouvrez Cookies en bas de page et choisissez Refuser. La mesure cesse et les cookies GA sont supprimés dans ce navigateur. Pour retirer uniquement l’option publicitaire, décochez-la et choisissez Accepter. Le retrait ne change pas le traitement antérieur. Pour exercer vos droits (accès, rectification, effacement ou limitation), contactez sales@kassakompas.com. Vous pouvez saisir l’Autorité de protection des données belge.'
+  ] : lang === 'en' ? [
+    'Privacy and cookies',
+    'KassaKompas (BE 0861.944.176) uses Google Analytics 4 only with your consent. Declining does not limit the site. We measure page views, sources and campaigns, phone clicks, demo requests, quote selections and accepted forms to evaluate our pages and campaigns.',
+    'Google Ireland receives pseudonymous identifiers, session, device and browser data, language, the page path and selected sources and campaigns. Connecting exposes your IP address to Google. Form fields and full referring URLs are excluded from Analytics. Data may be processed in the United States.',
+    'The _ga cookie distinguishes browsers. _ga_ZZ5CPRMBME maintains session information. Both cookies are set for 180 days. Your browser may shorten this period. Detailed data at Google follows the GA4 retention setting (2 or 14 months for a standard property). Aggregated reports may be kept longer.',
+    'Local ad click classification is optional and also requires analytics consent. We use only the source and channel inferred from Google or Bing click IDs. This module does not store raw click IDs or send them to Analytics. Ad personalisation is off.',
+    'Choices and exclusions remain in local browser storage until changed or cleared. A temporary demo timestamp is read on the next navigation, is valid for up to 60 seconds and is deleted by the end of the tab session.',
+    'To withdraw consent, open Cookies in the footer and choose Decline. Measurement stops and GA cookies are deleted in this browser. To withdraw only the ad click option, uncheck it and choose Allow. Withdrawal does not affect earlier processing. For access, correction, erasure or restriction, contact sales@kassakompas.com. You can complain to the Belgian Data Protection Authority.'
+  ] : [
+    'Privacy en cookies',
+    'KassaKompas (BE 0861.944.176) gebruikt Google Analytics 4 alleen met je toestemming. Weigeren beperkt de website niet. We meten paginaweergaven, herkomst en campagnes, telefoonklikken, demoaanvragen, offertekeuzes en aanvaarde formulieren om onze pagina’s en campagnes te beoordelen.',
+    'Google Ireland ontvangt pseudonieme identificatoren, sessie-, apparaat- en browsergegevens, taal, het paginapad en geselecteerde bron- en campagnegegevens. Google ziet je IP-adres bij de verbinding. Formuliervelden en volledige verwijzende URL’s gaan niet naar Analytics. Gegevens kunnen in de Verenigde Staten worden verwerkt.',
+    'De cookie _ga onderscheidt browsers. _ga_ZZ5CPRMBME bewaart sessiegegevens. Beide cookies zijn ingesteld op 180 dagen. Je browser kan die termijn verkorten. Voor gedetailleerde gegevens bij Google geldt de GA4-bewaarinstelling (2 of 14 maanden voor een standaardproperty). Samengevoegde rapporten kunnen langer bewaard blijven.',
+    'Lokale herkenning van advertentieklikken is optioneel en vereist ook toestemming voor statistieken. We gebruiken alleen de bron en het kanaal die we uit Google- of Bing-klik-ID’s afleiden. Deze module bewaart de ruwe ID’s niet en stuurt ze niet naar Analytics. Advertentiepersonalisatie staat uit.',
+    'Je keuzes en uitsluiting blijven in de lokale browseropslag tot je ze wijzigt of wist. Een tijdelijk tijdstip voor een demoklik wordt bij de volgende navigatie uitgelezen, is maximaal 60 seconden geldig en verdwijnt uiterlijk aan het einde van de tabbladsessie.',
+    'Je kunt je toestemming intrekken via Cookies onderaan de pagina. Kies Weigeren om de meting te stoppen en de GA-cookies in deze browser te verwijderen. Wil je alleen de advertentieoptie intrekken, vink ze dan uit en kies Toestaan. Intrekking verandert niets aan eerdere verwerking. Voor inzage, correctie, verwijdering of beperking kun je mailen naar sales@kassakompas.com. Je kunt een klacht indienen bij de Belgische Gegevensbeschermingsautoriteit.'
+  ];
+  function disclosure() {
+    const details = document.createElement('details');
+    details.style.cssText = 'background:white;color:#142838;padding:8px;max-width:44rem;font:15px/1.5 system-ui;text-align:left';
+    const summary = document.createElement('summary');
+    summary.style.cssText = 'cursor:pointer;font-weight:600';
+    summary.textContent = notice[0];
+    details.append(summary);
+    for (const paragraph of notice.slice(1)) {
+      const item = document.createElement('p');
+      item.style.cssText = 'color:#142838;font:inherit;margin:10px 0;overflow-wrap:anywhere';
+      item.textContent = paragraph;
+      details.append(item);
+    }
+    return details;
+  }
+  const fallbackNotice = disclosure();
+  fallbackNotice.hidden = true;
+  open.after(fallbackNotice);
+  const policy = disclosure();
+  panel.append(info,policy,label,deny,accept);
+
   document.body.append(panel);
   function show() {
+    policy.open = false;
     const v = read(choice);
     ads.checked = read('kk.click.v1') === 'yes';
     info.textContent = description + ' ' + options[0] + (v ? ' '+current+' — '+(v === 'yes' ? yes : no) : '');
@@ -198,6 +244,7 @@
     }
     const blocked = read(key) !== null || managed || navigator.globalPrivacyControl || failed;
     open.hidden = !!blocked;
+    fallbackNotice.hidden = !blocked;
     if (blocked || read(choice) || read('kk.analytics.v1') === 'no') panel.close(); else show();
     if (allowed()) start(); else if (frame || blocked || read(choice)==='no') stop();
   }

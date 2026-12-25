@@ -13,10 +13,49 @@ B = U+'fr/'
 class Tests(unittest.TestCase):
     def test_initial(self):
         pages = m.snapshot()
-        self.assertEqual(len(pages),135)
-        for lang in ('fr','en'):
-            self.assertEqual(sum(u.startswith(U+lang+'/') for u in pages),45)
+        sitemap = m.ET.parse(m.DIST/'sitemap.xml')
+        urls = {e.text.strip() for e in sitemap.findall('{*}url/{*}loc')}
+        expected = {url for url in urls if m.inspect_page(url,m.path_for(url).read_bytes())}
+        self.assertTrue(expected)
+        self.assertEqual(set(pages),expected)
+        self.assertEqual(m.payload(pages)['urlList'],sorted(expected))
         self.assertEqual(m.payload([A,A,B])['urlList'],[A,B])
+
+    def test_changing_sitemap(self):
+        # Exercise the release path with different counts in every language.
+        with tempfile.TemporaryDirectory() as tmp, patch.object(m,'DIST',Path(tmp)):
+            (m.DIST/m.FILE[1:]).write_text(m.KEY)
+            state = {}
+            def save(parent, value):
+                state.clear()
+                state.update(value)
+                return 'checkpoint'
+            def live(url):
+                p = m.DIST/url.split('/')[-1] if url.endswith(('.xml','.txt')) else m.path_for(url)
+                return (200,p.read_bytes(),'') if p.is_file() else (404,b'','')
+            def publish(urls):
+                nodes = ''.join(f'<url><loc>{u}</loc></url>' for u in urls)
+                (m.DIST/'sitemap.xml').write_text(
+                    f'<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{nodes}</urlset>')
+                for url in urls:
+                    file = m.path_for(url)
+                    file.parent.mkdir(parents=True,exist_ok=True)
+                    file.write_text(f'<link rel="canonical" href="{url}">')
+                m.release(m.snapshot())
+            with patch.object(m,'load',lambda: ('checkpoint',dict(state))), patch.object(m,'save',save), \
+                 patch.object(m,'get',live), patch.object(m,'send',return_value=200) as send:
+                base = [U,A,B]
+                publish(base)
+                send.assert_called_once_with(sorted(base))
+                added = [B+'nouveau/',A+'new/',A+'second/']
+                publish(base+added+[added[0]])
+                send.assert_called_with(sorted(added))
+                m.path_for(added[0]).unlink()
+                publish(base+added[1:])
+                send.assert_called_with([added[0]])
+                publish(base+added[1:])
+                self.assertEqual(send.call_count,3)
+                self.assertEqual(set(state['pages']),set(base+added[1:]))
 
     def test_scope(self):
         for bad in (U+'?a=1',U+'#x',U+'../a',U+'/bad','https://other.invalid/'):
@@ -56,8 +95,8 @@ class Tests(unittest.TestCase):
                 self.assertEqual(m.changes(old,pages()),expected)
 
     def test_stale_publication(self):
-        data = m.path_for(U).read_bytes()
-        current = {U:m.page_hash(U,data,{})}
+        current = m.snapshot()
+        sample = next(iter(current))
         def fake(url):
             if url == m.BASE+m.FILE:
                 return 200,m.KEY.encode(),''
@@ -68,14 +107,14 @@ class Tests(unittest.TestCase):
             with self.assertRaisesRegex(ValueError,'Live asset mismatch'):
                 m.release(current)
             with self.assertRaisesRegex(ValueError,'Live mismatch'):
-                m.verify(U,current)
+                m.verify(sample,current)
             send.assert_not_called()
 
     def test_deleted(self):
         for code in (301,308,404,410):
             with patch.object(m,'get',return_value=(code,b'','')):
                 m.verify(A,{})
-        with patch.object(m,'get',return_value=(200,m.path_for(A).read_bytes(),'')):
+        with patch.object(m,'get',return_value=(200,f'<link rel="canonical" href="{A}">'.encode(),'')):
             with self.assertRaises(ValueError):
                 m.verify(A,{})
 
@@ -84,9 +123,11 @@ class Tests(unittest.TestCase):
             with self.assertRaises(ValueError):
                 m.release({A:'test'})
             send.assert_not_called()
-        with patch.object(m,'get',return_value=(200,m.path_for(A).read_bytes(),'noindex')):
+        pages = m.snapshot()
+        sample = next(iter(pages))
+        with patch.object(m,'get',return_value=(200,m.path_for(sample).read_bytes(),'noindex')):
             with self.assertRaises(ValueError):
-                m.verify(A,m.snapshot())
+                m.verify(sample,pages)
 
     def test_local_git_and_mock_post(self):
         pages = m.snapshot()
@@ -108,7 +149,8 @@ class Tests(unittest.TestCase):
                 send.assert_called_once_with(sorted(pages))
                 sha, state = m.load()
                 self.assertEqual(state['status'],202)
-                del state['pages'][A]
+                retry = next(iter(pages))
+                del state['pages'][retry]
                 m.save(sha,state)
                 send.side_effect = TimeoutError
                 with self.assertRaises(TimeoutError):
@@ -116,7 +158,7 @@ class Tests(unittest.TestCase):
                 with self.assertRaises(ValueError):
                     m.release(pages)
                 self.assertEqual(send.call_count,2)
-                self.assertEqual(m.load()[1]['pending'],[A])
+                self.assertEqual(m.load()[1]['pending'],[retry])
             finally:
                 os.chdir(old)
 
