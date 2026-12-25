@@ -62,6 +62,12 @@ def inspect_page(url, data):
     return not head.denied and head.canonicals == [url]
 
 
+def fingerprint(data):
+    # The independent GA4 rollout adds exactly this loader to all language pages.
+    data = re.sub(rb'<script defer src="/kk-privacy.js" data-path="/[A-Za-z0-9._/-]*"></script>', b'', data)
+    return hashlib.sha256(data).hexdigest()
+
+
 def snapshot():
     require((DIST / FILE[1:]).read_bytes() == KEY.encode(), 'Wrong verification file')
     root = ET.parse(DIST / 'sitemap.xml').getroot()
@@ -73,7 +79,7 @@ def snapshot():
     for url in sorted(urls):
         data = path_for(url).read_bytes()
         if inspect_page(url, data):
-            result[url] = hashlib.sha256(data).hexdigest()
+            result[url] = fingerprint(data)
     require(result, 'No indexable pages')
     return result
 
@@ -102,7 +108,7 @@ def verify(url, current):
     status, data, robots = get(url)
     if url in current:
         require(status == 200 and not blocked(robots) and
-                hashlib.sha256(data).hexdigest() == current[url], 'Live mismatch '+url)
+                data == path_for(url).read_bytes() and fingerprint(data) == current[url], 'Live mismatch '+url)
     else:
         # A previously indexable page may now be gone, redirected or deindexed.
         require(status in (301,308,404,410) or (status == 200 and
