@@ -1,4 +1,42 @@
-<!doctype html><html lang="fr-BE"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Systèmes de caisse dans 43 communes | Zone KassaKompas</title><link rel="canonical" href="https://kassakompas.be/fr/zone-intervention/"><link rel="alternate" hreflang="nl-BE" href="https://kassakompas.be/werkgebied/"><link rel="alternate" hreflang="fr-BE" href="https://kassakompas.be/fr/zone-intervention/"><link rel="alternate" hreflang="en-BE" href="https://kassakompas.be/en/service-area/"><link rel="alternate" hreflang="x-default" href="https://kassakompas.be/werkgebied/"><style>
+<!doctype html><html lang="fr-BE"><head><meta charset="utf-8"><script>
+(() => {
+  const key = 'kk.ga4.exclude';
+  const link = '#kk-no-ga4-86ce29718a4d';
+  const excluded = () => {
+    try { return localStorage.getItem(key) !== null; }
+    catch { return true; }
+  };
+  // Only integration point for a future approved ID and explicit analytics consent.
+  // Never start a tag on a management visit, including after undo.
+  let managed = false;
+  window.kkGa4Allowed = () => {
+    const approvedId = null;
+    const consent = false;
+    return !managed && location.hash !== link && !excluded() && !!approvedId && consent === true;
+  };
+  function manage() {
+    if (location.hash !== link) return;
+    managed = true;
+    let active = false;
+    try {
+      localStorage.setItem(key, '1');
+      active = localStorage.getItem(key) === '1';
+    } catch {}
+    history.replaceState(history.state, '', location.pathname + location.search);
+    const show = () => {
+      const script = document.createElement('script');
+      script.src = '/kk-exclusion.js';
+      script.dataset.active = String(active);
+      document.head.append(script);
+    };
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', show, {once:true});
+    else show();
+  }
+  manage();
+  addEventListener('hashchange', manage);
+})();
+</script>
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>Systèmes de caisse dans 43 communes | Zone KassaKompas</title><link rel="canonical" href="https://kassakompas.be/fr/zone-intervention/"><link rel="alternate" hreflang="nl-BE" href="https://kassakompas.be/werkgebied/"><link rel="alternate" hreflang="fr-BE" href="https://kassakompas.be/fr/zone-intervention/"><link rel="alternate" hreflang="en-BE" href="https://kassakompas.be/en/service-area/"><link rel="alternate" hreflang="x-default" href="https://kassakompas.be/werkgebied/"><style>
  :root{--blue:#173e63;--line:#dce7ee;--bg:#f4f8fb}*{box-sizing:border-box}body{margin:0;color:#233b50;background:#fff;font:16px/1.65 system-ui,Arial,sans-serif}header{border-bottom:1px solid var(--line);background:#fff}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}nav{display:flex;align-items:center;justify-content:space-between;padding:18px 0;gap:20px;flex-wrap:wrap}.brand{font-weight:750;color:var(--blue);font-size:25px;text-decoration:none}.navlinks{display:flex;gap:18px;flex-wrap:wrap}a{color:var(--blue)}.hero{background:var(--bg);padding:56px 0 42px}h1{font-size:clamp(32px,5vw,56px);line-height:1.13;letter-spacing:-.04em;margin:12px 0}h2{font-size:25px;color:var(--blue);margin-top:0}.hero p{max-width:760px}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;padding:34px 0}.panel{border:1px solid var(--line);padding:28px}ul{columns:2;list-style:none;padding:0}li{padding:6px 0;break-inside:avoid}.cta{display:inline-block;background:var(--blue);color:white;padding:13px 22px;text-decoration:none;font-weight:bold;border-radius:4px}footer{border-top:1px solid var(--line);padding:25px 0;margin-top:35px}@media(max-width:700px){.grid{grid-template-columns:1fr}ul{columns:1}.hero{padding:30px 0}}
  </style><meta name="description" content="KassaKompas cible 43 communes en Flandre-Orientale et dans la province d’Anvers. Découvrez sa zone d’intervention pour les commerces et l’horeca.">
 <meta name="robots" content="index,follow,max-image-preview:large">

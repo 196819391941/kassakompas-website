@@ -1,5 +1,43 @@
 <!doctype html>
-<html lang="en-BE" translate="no"><head><meta name="google" content="notranslate"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Terms and conditions B2B | KassaKompas</title>
+<html lang="en-BE" translate="no"><head><meta name="google" content="notranslate"><meta charset="utf-8"><script>
+(() => {
+  const key = 'kk.ga4.exclude';
+  const link = '#kk-no-ga4-86ce29718a4d';
+  const excluded = () => {
+    try { return localStorage.getItem(key) !== null; }
+    catch { return true; }
+  };
+  // Only integration point for a future approved ID and explicit analytics consent.
+  // Never start a tag on a management visit, including after undo.
+  let managed = false;
+  window.kkGa4Allowed = () => {
+    const approvedId = null;
+    const consent = false;
+    return !managed && location.hash !== link && !excluded() && !!approvedId && consent === true;
+  };
+  function manage() {
+    if (location.hash !== link) return;
+    managed = true;
+    let active = false;
+    try {
+      localStorage.setItem(key, '1');
+      active = localStorage.getItem(key) === '1';
+    } catch {}
+    history.replaceState(history.state, '', location.pathname + location.search);
+    const show = () => {
+      const script = document.createElement('script');
+      script.src = '/kk-exclusion.js';
+      script.dataset.active = String(active);
+      document.head.append(script);
+    };
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', show, {once:true});
+    else show();
+  }
+  manage();
+  addEventListener('hashchange', manage);
+})();
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1"><title>Terms and conditions B2B | KassaKompas</title>
 <meta name="description" content="KassaKompas B2B terms for sales, rental, POS software, installation, warranty, maintenance and support."><link rel="canonical" href="https://kassakompas.be/en/terms-and-conditions/"><link rel="alternate" hreflang="nl-BE" href="https://kassakompas.be/algemene-voorwaarden/">
 <link rel="alternate" hreflang="fr-BE" href="https://kassakompas.be/fr/conditions-generales/">
 <link rel="alternate" hreflang="en-BE" href="https://kassakompas.be/en/terms-and-conditions/">
