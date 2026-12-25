@@ -2,7 +2,7 @@
   'use strict';
   if (window.kkGa4Allowed) return;
   const path = document.currentScript.dataset.path;
-  const key = 'kk.ga4.exclude', choice = 'kk.analytics.v1', link = '#kk-no-ga4-86ce29718a4d';
+  const key = 'kk.ga4.exclude', choice = 'kk.analytics.v2', link = '#kk-no-ga4-86ce29718a4d';
   const lang = path.split('/')[1];
   const [settings, description, no, yes, error, current] = ({
     fr: ['Cookies', 'Avec votre accord, Google Analytics 4 utilise des cookies pour compter les visites des pages. Google reçoit le chemin de la page, un identifiant de navigateur et des données techniques, dont votre adresse IP lors de la connexion. Choix modifiable en bas de page.', 'Refuser', 'Accepter', 'Enregistrement impossible. Statistiques désactivées.', 'Choix actuel'],
@@ -26,6 +26,7 @@
   }
   window.kkGa4Allowed = allowed;
   function stop() {
+    pending = [];
     if (frame) {
       frame.contentWindow?.stopMeasurement?.();
       frame.remove();
@@ -36,17 +37,81 @@
         document.cookie = name+'=; Max-Age=0; Path=/'+domain;
     }
   }
+  // Only public, pre-approved campaign labels. Never forward a free-form query.
+  function attribution() {
+    const params = new URLSearchParams(location.search);
+    const hosts = {
+      google:['google.be','google.com','google.fr','google.nl','google.co.uk','google.de','google.ca'],
+      bing:['bing.com'], chatgpt:['chatgpt.com','chat.openai.com'],
+      gemini:['gemini.google.com'], copilot:['copilot.microsoft.com','copilot.com'],
+      perplexity:['perplexity.ai']
+    };
+    const sourceFor = h => Object.keys(hosts).find(s => hosts[s].includes(h.replace(/^www\./,'')));
+    let ref = '', referral;
+    try {
+      const u = new URL(document.referrer);
+      if (u.protocol === 'https:' && !u.port && (referral = sourceFor(u.hostname))) ref = u.origin+'/';
+    } catch {}
+    function one(k) {
+      const all = params.getAll(k);
+      return all.length === 1 ? all[0].toLowerCase() : '';
+    }
+    const raw = one('utm_source');
+    let source = Object.hasOwn(hosts,raw) ? raw : sourceFor(raw);
+    let medium = one('utm_medium');
+    if (!['organic','referral','cpc','ppc','paid_search','social','email','display'].includes(medium)) medium = '';
+    // Separate opt-in permits local classification only. No raw click identifier leaves the browser.
+    if (read('kk.click.v1') === 'yes') {
+      const google = ['gclid','gbraid','wbraid'].some(k => /^[a-z0-9_-]{20,180}$/.test(one(k)));
+      const bing = /^[a-f0-9]{32}$/.test(one('msclkid'));
+      if (google !== bing && (!source || source === (google ? 'google' : 'bing'))) {
+        source = google ? 'google' : 'bing';
+        medium = medium || 'cpc';
+      }
+    }
+    source ||= referral;
+    const clean = new URLSearchParams();
+    if (source) {
+      clean.set('utm_source',source);
+      clean.set('utm_medium',medium || (['google','bing'].includes(source) ? 'organic' : 'referral'));
+    }
+    const approved = {
+      utm_campaign:['kassakompas','brand','horeca','retail','demo','kassa','zomer','winter','voorjaar','najaar'],
+      utm_content:['banner','text','video','cta','header','footer','a','b'],
+      utm_term:['kassa','kassasysteem','horeca','retail','pos']
+    };
+    for (const [k,values] of Object.entries(approved)) {
+      const v = one(k);
+      if (values.includes(v) || (k==='utm_campaign' && /^(horeca|retail|brand|demo|zomer|winter|voorjaar|najaar)[_-]20[2-3]\d$/.test(v))) clean.set(k,v);
+    }
+    return {ref, query:clean.toString()};
+  }
+  let pending = [];
+  function record(event) {
+    if (!allowed() || !frame) return;
+    if (frame.contentWindow?.record) frame.contentWindow.record(event);
+    else if (pending.length < 10) pending.push(event);
+  }
+  document.addEventListener('click', e => {
+    const a = e.target.closest?.('a[href]');
+    if (a?.protocol === 'tel:') record('phone_click');
+    if (e.target.closest?.('button[data-command="request"]:enabled')) record('demo_click');
+    if (e.target.closest?.('#kk-quote:checked')) record('quote_click');
+  },true);
+  document.addEventListener('kk-accepted', e => record(e.detail === 'quote' ? 'quote' : 'contact'));
   function start() {
     if (measured || !allowed() || document.prerendering) return;
     measured = true;
     frame = document.createElement('iframe');
-    frame.hidden = true;
-    frame.style.display = 'none';
+    frame.setAttribute('aria-hidden','true'); frame.tabIndex = -1;
+    frame.style.cssText = 'position:fixed;left:0;top:0;width:100vw;height:100vh;opacity:0;pointer-events:none;border:0';
     frame.title = 'GA4';
     frame.referrerPolicy = 'no-referrer';
     frame.src = '/kk-measure.html';
     frame.onload = () => {
-      if (allowed()) frame?.contentWindow?.measure?.(path);
+      if (!allowed() || !frame) return;
+      frame.contentWindow.measure?.(path, attribution());
+      pending.splice(0).forEach(record);
     };
     document.body.append(frame);
   }
@@ -67,16 +132,28 @@
   const info = document.createElement('div');
   info.setAttribute('role','status');
   const deny = button(no), accept = button(yes);
-  panel.append(info,deny,accept);
+  const options = lang === 'fr'
+    ? ['Sources, campagnes, clics et demandes acceptées sont mesurés.', 'Autoriser aussi le classement local des clics publicitaires (Google et Bing)']
+    : lang === 'en'
+    ? ['Sources, campaigns, clicks and accepted requests are measured.', 'Also allow local classification of Google and Bing ad clicks']
+    : ['We meten herkomst, campagnes, klikken en aanvaarde aanvragen.', 'Ook Google- en Bing-advertentieklikken lokaal herkennen'];
+  const label = document.createElement('label');
+  label.style.cssText = 'display:block;margin:10px 0';
+  const ads = document.createElement('input');
+  ads.type = 'checkbox';
+  ads.id = 'kk-ad-choice';
+  label.append(ads,' '+options[1]);
+  panel.append(info,label,deny,accept);
   document.body.append(panel);
   function show() {
     const v = read(choice);
-    info.textContent = description + (v ? ' '+current+' — '+(v === 'yes' ? yes : no) : '');
+    ads.checked = read('kk.click.v1') === 'yes';
+    info.textContent = description + ' ' + options[0] + (v ? ' '+current+' — '+(v === 'yes' ? yes : no) : '');
     if (!panel.open) panel.show();
   }
   open.onclick = show;
   function decide(value) {
-    if (!save(choice,value)) {
+    if (!save('kk.click.v1',value === 'yes' && ads.checked ? 'yes' : 'no') || !save(choice,value)) {
       stop();
       info.textContent = error;
       accept.hidden = true;
@@ -102,7 +179,7 @@
     }
     const blocked = read(key) !== null || managed || navigator.globalPrivacyControl || failed;
     open.hidden = !!blocked;
-    if (blocked || read(choice)) panel.close(); else show();
+    if (blocked || read(choice) || read('kk.analytics.v1') === 'no') panel.close(); else show();
     if (allowed()) start(); else if (frame || blocked || read(choice)==='no') stop();
   }
   addEventListener('hashchange',sync);

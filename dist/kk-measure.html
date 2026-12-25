@@ -1,25 +1,33 @@
 <!doctype html><meta charset="utf-8"><meta name="robots" content="noindex,nofollow">
 <meta name="referrer" content="no-referrer"><title>KassaKompas</title>
-<script>
+<style>html{min-height:300vh}</style><script>
 /* Keep the tag away from page forms, clicks, titles, referrers and query strings. */
 (() => {
   const id = 'G-ZZ5CPRMBME';
   let started = false;
   window.stopMeasurement = () => { window['ga-disable-'+id] = true; };
-  window.measure = path => {
+  window.measure = (path, attribution) => {
     if (started || parent === window || !parent.kkGa4Allowed?.() ||
         path !== parent.document.querySelector('script[src="/kk-privacy.js"]').dataset.path) return;
     started = true;
-    history.replaceState(null,'',path);
+    const landing = path + (attribution.query ? '?' + attribution.query : '');
+    history.replaceState(null,'',landing);
     window.dataLayer = [];
     function gtag(){ dataLayer.push(arguments); }
     gtag('consent','default',{analytics_storage:'granted',ad_storage:'denied',
       ad_user_data:'denied',ad_personalization:'denied'});
+    gtag('set','page_referrer',attribution.ref);
     gtag('js',new Date());
-    const page = {page_location:location.origin+path, page_title:'KassaKompas',page_referrer:''};
+    const page = {page_location:location.origin+landing, page_title:'KassaKompas',page_referrer:attribution.ref};
     gtag('config',id,{...page,send_page_view:true,allow_google_signals:false,
       allow_ad_personalization_signals:false,allow_enhanced_conversions:false,
       cookie_domain:'none',cookie_expires:15552000,cookie_update:false});
+    window.record = kind => {
+      if (!parent.kkGa4Allowed() || window['ga-disable-'+id]) return;
+      const options = {send_to:id};
+      if (['phone_click','quote_click','demo_click'].includes(kind)) gtag('event',kind,options);
+      if (['quote','contact'].includes(kind)) gtag('event','generate_lead',{...options,lead_type:kind});
+    };
     const tag = document.createElement('script');
     tag.async = true;
     tag.src = 'https://www.googletagmanager.com/gtag/js?id='+id;
