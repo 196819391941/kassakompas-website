@@ -46,13 +46,16 @@
       google:['google.be','google.com','google.fr','google.nl','google.co.uk','google.de','google.ca'],
       bing:['bing.com'], chatgpt:['chatgpt.com','chat.openai.com'],
       gemini:['gemini.google.com'], copilot:['copilot.microsoft.com','copilot.com'],
-      perplexity:['perplexity.ai']
+      perplexity:['perplexity.ai'], claude:['claude.ai'], grok:['grok.com'],
+      deepseek:['chat.deepseek.com']
     };
     const sourceFor = h => Object.keys(hosts).find(s => hosts[s].includes(h.replace(/^www\./,'')));
-    let ref = '', referral;
+    let ref = '', referral, external = false;
     try {
       const u = new URL(document.referrer);
-      if (u.protocol === 'https:' && !u.port && (referral = sourceFor(u.hostname))) ref = u.origin+'/';
+      external = ['https:','http:'].includes(u.protocol) && !u.port &&
+        u.hostname !== 'kassakompas.be' && !u.hostname.endsWith('.kassakompas.be');
+      if (external && u.protocol === 'https:' && (referral = sourceFor(u.hostname))) ref = u.origin+'/';
     } catch {}
     function one(k) {
       const all = params.getAll(k);
@@ -72,11 +75,16 @@
       }
     }
     source ||= referral;
+    // Keep an explicit campaign medium. Google AI Mode and Overviews are search.
+    const assistant = source && !['google','bing'].includes(source);
+    if (assistant && (!medium || medium === 'referral')) medium = 'ai-assistant';
     const clean = new URLSearchParams();
     if (source) {
       clean.set('utm_source',source);
       clean.set('utm_medium',medium || (['google','bing'].includes(source) ? 'organic' : 'referral'));
     }
+    // Unknown referrers: no host, path, query or invented source.
+    if (!source && external) clean.set('utm_medium','referral');
     const approved = {
       utm_campaign:['kassakompas','brand','horeca','retail','demo','kassa','zomer','winter','voorjaar','najaar'],
       utm_content:['banner','text','video','cta','header','footer','a','b'],
