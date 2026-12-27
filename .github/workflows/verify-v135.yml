@@ -26,6 +26,11 @@ jobs:
         run: |
           PYTHONPATH=scripts python3 -B - <<'PY'
           import indexnow as m
+          for path, target in [('/', 'index.html'),('/kk-measure','kk-measure.html'),('/prijzen/','prijzen/index.html')]:
+              status, body, robots=m.get(m.BASE+path)
+              content=(m.DIST/target).read_bytes()
+              i=next((i for i,(l,r) in enumerate(zip(body,content)) if l!=r),min(len(body),len(content)))
+              print('DIFF',path,status,len(body),len(content),i,robots,body[i:i+250],content[i:i+80])
           pages = m.snapshot()
           assert len(pages)==135
           assert m.get(m.BASE+m.FILE)[:2]==(200,m.KEY.encode())
