@@ -119,11 +119,31 @@ def page_hash(url, data, cache):
     return hashlib.sha256(json.dumps([fingerprint(data), assets],sort_keys=True).encode()).hexdigest()
 
 
+def live_matches(data, file):
+    expected = file.read_bytes()
+    if data == expected:
+        return True
+    # Sites may append a single per-request Cloudflare challenge to HTML.
+    # Require the entire original document, including its closing tags.
+    size = len(data) - len(expected)
+    if file.suffix != '.html' or not 0 < size <= 4096:
+        return False
+    pos = expected.lower().rfind(b'</body>')
+    if pos < 0:
+        pos = len(expected)
+    extra = data[pos:pos+size]
+    return (extra.startswith(b'<script>(function(){function c(){var b=a.contentDocument') and
+            extra.endswith(b'</script>') and extra.count(b'<script>') == 1 and
+            extra.count(b'</script>') == 1 and b'window.__CF$cv$params' in extra and
+            b'/cdn-cgi/challenge-platform/' in extra and
+            data[:pos] + data[pos+size:] == expected)
+
+
 def verify_asset(path):
     # Sites serves standalone HTML at its extensionless route (307 on .html).
     route = '/kk-measure' if path == '/kk-measure.html' else path
     status, data, _ = get(BASE+quote(route))
-    require(status == 200 and data == asset_file(path).read_bytes(), 'Live asset mismatch '+path)
+    require(status == 200 and live_matches(data, asset_file(path)), 'Live asset mismatch '+path)
 
 
 def snapshot():
@@ -166,7 +186,7 @@ def verify(url, current):
     status, data, robots = get(url)
     if url in current:
         require(status == 200 and not blocked(robots) and
-                data == path_for(url).read_bytes(), 'Live mismatch '+url)
+                live_matches(data, path_for(url)), 'Live mismatch '+url)
     else:
         # A previously indexable page may now be gone, redirected or deindexed.
         require(status in (301,308,404,410) or (status == 200 and
