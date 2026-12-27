@@ -1,0 +1,41 @@
+name: Verify KassaKompas production 135
+on:
+  push:
+    branches: ['release/geo-aeo-v135']
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 1f34e3f059ba6fa2596c9e9573e3d127cb7c56d3
+      - name: Verify the backup tree and every file
+        run: |
+          test "$(git rev-parse HEAD^{tree})" = 9ae12266fae74e8ccccd7f5a7a6db6ed287a4d28
+          git ls-files -z | xargs -0 sha256sum > /tmp/manifest
+          git fetch origin backup/kassakompas-production-v135
+          test "$(git rev-parse FETCH_HEAD)" = "$(git rev-parse HEAD)"
+          mkdir /tmp/verified
+          git archive FETCH_HEAD | tar -xC /tmp/verified
+          cd /tmp/verified
+          sha256sum --quiet -c /tmp/manifest
+          wc -l /tmp/manifest
+      - name: Verify published pages and assets
+        run: |
+          PYTHONPATH=scripts python3 -B - <<'PY'
+          import indexnow as m
+          pages = m.snapshot()
+          assert len(pages)==135
+          assert m.get(m.BASE+m.FILE)[:2]==(200,m.KEY.encode())
+          assert m.get(m.BASE+'/sitemap.xml')[:2]==(200,(m.DIST/'sitemap.xml').read_bytes())
+          assets={}
+          for u in pages:
+              m.dependencies(u,m.path_for(u).read_bytes(),assets)
+          files=sorted(set(assets)|m.TRACKING|{'/kk-measure.html','/robots.txt'})
+          with m.ThreadPoolExecutor(4) as pool:
+              list(pool.map(lambda u: m.verify(u,pages),pages))
+              list(pool.map(m.verify_asset,files))
+          print(len(pages),len(files))
+          PY
