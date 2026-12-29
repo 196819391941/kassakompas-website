@@ -194,7 +194,7 @@ if (copy) {
   let timing = -1;
   let format = -1;
   // Same app order across all three languages.
-  const multiple = [0, 1, 2, 5]; // handheld, kiosk, kitchen display, payment integration
+  const multiple = [0, 1, 2, 4, 5]; // handheld, kiosk, kitchen display, digital menus, payment integration
   const quantities = copy.apps.map(() => 0);
   const count = () => quantities.reduce((sum, n) => sum + n, 0);
   const breakdown = () => copy.apps.flatMap((name, i) =>
