@@ -26,7 +26,7 @@
     const n = Number(read('years'));
     const term = n+' '+(n===1 ? year : years);
     const count = 12*n;
-    const rental = prepaid ? 7000 : 8500;
+    const rental = prepaid ? 7500 : 8500;
     const add = fields.map(cents);
     const invalid = add.includes(null);
     fields.forEach((f,i) => {
@@ -42,11 +42,12 @@
       return;
     }
     const extra = [add[0]+add[1]*count,add[2]+add[3]*count];
-    const totals = [rental*count+extra[0],219500+(food ? count*1000 : 0)+extra[1]];
+    const insuranceCost = food ? count*1000 : 0;
+    const totals = [rental*count+extra[0]+insuranceCost,219500+insuranceCost+extra[1]];
     const description = [(food ? hospitality : retail), (prepaid ? annual : monthly),term].join(' · ');
     get('.pc-period').textContent = description;
     const parts = [count+' '+months+' × '+money(rental),money(219500)];
-    if (food) parts[1] += ' + '+count+' × '+money(1000)+' ('+insurance+')';
+    if (food) for (const i of [0,1]) parts[i] += ' + '+count+' × '+money(1000)+' ('+insurance+')';
     cards.forEach((card,i) => {
       card.querySelector('strong').textContent = money(totals[i]);
       card.querySelector('small').textContent = parts[i]+(extra[i]?' + '+money(extra[i])+' ('+extras+')':'');

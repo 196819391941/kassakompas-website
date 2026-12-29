@@ -138,15 +138,31 @@
       },
       {
         "id": "jaar",
-        "label": "Jaarbetaling — €70 per maand",
+        "label": "Jaarbetaling — €75 per maand",
         "once": 0,
         "month": 0,
-        "year": 84000,
-        "notes": "€840 ineens per jaar, gelijk aan €70 per maand."
+        "year": 90000,
+        "notes": "€900 ineens per jaar, gelijk aan €75 per maand."
+      },
+      {
+        "id": "maand-horeca",
+        "label": "Horeca · maandbetaling met blackboxverzekering",
+        "once": 0,
+        "month": 9500,
+        "year": 0,
+        "notes": "€ 85 huur en € 10 blackboxverzekering per maand."
+      },
+      {
+        "id": "jaar-horeca",
+        "label": "Horeca · jaarbetaling met blackboxverzekering",
+        "once": 0,
+        "month": 1000,
+        "year": 90000,
+        "notes": "€ 900 huur per jaar vooraf en € 10 blackboxverzekering per maand."
       }
     ],
     "badge": "Huren",
-    "note": "De hardware-afbeelding is illustratief. Installatie ter plaatse is niet inbegrepen. Looptijd en samenstelling worden in je voorstel bevestigd."
+    "note": "De hardware-afbeelding is illustratief. Bij de horecamodule komt € 10 per maand voor de lifetime-blackboxverzekering. Support 24/7 inbegrepen. Looptijd en samenstelling worden in je voorstel bevestigd."
   },
   {
     "id": "retail-maandlicentie",
