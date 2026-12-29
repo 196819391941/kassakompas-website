@@ -114,3 +114,26 @@ html[data-language-page="prijzen/index.html"] .request-rail .request-demo {
 @media (prefers-reduced-motion: reduce) {
   .estimate-trigger-floating { transition: none; }
 }
+
+.estimate-counts{margin:1rem 0;border:1px solid #d6e2ed;border-radius:10px}
+.estimate-dialog .estimate-qty{display:flex;align-items:center;justify-content:space-between;gap:.45rem;padding:.4rem .65rem;flex-wrap:wrap}
+.estimate-qty+.estimate-qty{border-top:1px solid #d6e2ed}
+.estimate-dialog .estimate-qty label{border:0;padding:0;min-height:0;font-weight:600;flex:1 1 8rem;overflow-wrap:anywhere}
+.estimate-qty>div{display:flex;align-items:center;gap:4px;margin-left:auto}
+.estimate-dialog .estimate-qty button[data-delta]{width:44px;padding:0;background:#edf5fa;font-size:1.3rem;font-weight:700}
+.estimate-dialog .estimate-qty button[data-delta]:disabled{opacity:.42;cursor:default}
+.estimate-dialog .estimate-qty input{appearance:textfield;box-sizing:border-box;width:3.2rem;height:44px;padding:0;text-align:center;border:1px solid #a5bfd4;border-radius:6px;color:#173e63;font-family:inherit;font-size:1rem;font-weight:600}
+.estimate-qty input::-webkit-inner-spin-button,.estimate-qty input::-webkit-outer-spin-button{appearance:none;margin:0}
+.estimate-dialog .estimate-qty input:invalid{border-color:#ad2525}
+.estimate-dialog #estimate-error{color:#ad2525}
+.estimate-dialog .estimate-running{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;padding:.8rem;border-radius:8px;background:#edf5fa}
+.estimate-running strong{font-size:1.35rem}
+.estimate-dialog .estimate-qty :focus-visible{outline:2px solid #145d8c;outline-offset:1px}
+@media(max-width:480px){
+  .estimate-dialog:has(.estimate-counts) .estimate-progress{margin-bottom:1.2rem}
+  .estimate-dialog .estimate-qty label{font-size:.9rem}
+}
+@media(max-width:365px){
+  .estimate-dialog .estimate-qty label{flex-basis:100%}
+  .estimate-qty>div{margin:0 auto}
+}

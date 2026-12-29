@@ -22,8 +22,8 @@ const copy = {
     situationLabel: 'Situatie', businessLabel: 'Type zaak', estimateLabel: 'Software per maand excl. btw',
     sectors: ['Horeca', 'Retail'],
     registers: ['Horecakassa', 'Retailkassa'], included: 'Inbegrepen in je basisprijs',
-    apps: ['Handheldbestellingen', 'Kiosksoftware', 'Keukenweergave', 'Afroeping', 'Digitale menukaarten', 'Betaalintegratie', 'Online bestellen', 'QR-bestellen', 'Reservaties', 'Klantenloyaliteit', 'Netwerkbeheer'],
-    description: 'Elke gekozen applicatie kost voor deze indicatie €10 per maand extra.',
+    apps: ['Handhelds', 'Kiosksoftware', 'Keukenweergave', 'Afroeping', 'Digitale menukaarten', 'Betaalintegratie', 'Online bestellen', 'QR-bestellen', 'Reservaties', 'Klantenloyaliteit', 'Netwerkbeheer'],
+    description: 'Kies het aantal licenties per vestiging. Elke licentie telt voor € 10 per maand, excl. btw.', single: 'Andere toepassingen · één keer per vestiging', less: 'Minder', more: 'Meer', invalid: 'Geef een geheel getal van 0 tot 999 in.',
     base: 'Kassasoftware', extras: 'Extra applicaties', unit: 'per maand excl. btw',
     note: 'Dit is een budgetindicatie. Hardware en extra software-indelingen bespreken we apart. De definitieve prijs bepalen we samen.',
     next: 'Volgende', back: 'Vorige', close: 'Sluiten', path: '/contact/',
@@ -49,7 +49,7 @@ const copy = {
     sectors: ['Horeca', 'Commerce'],
     registers: ['Caisse horeca', 'Caisse magasin'], included: 'Inclus dans votre tarif de base',
     apps: ['Prise de commande mobile', 'Logiciel de borne', 'Affichage en cuisine', 'Appel des commandes', 'Menus numériques', 'Intégration des paiements', 'Commande en ligne', 'Commande par QR code', 'Réservations', 'Fidélité', 'Gestion réseau'],
-    description: 'Pour cette estimation, chaque application choisie ajoute 10 € par mois.',
+    description: 'Indiquez le nombre de licences par établissement. Comptez 10 € par licence et par mois, hors TVA.', single: 'Autres applications · une fois par établissement', less: 'Diminuer', more: 'Augmenter', invalid: 'Saisissez un nombre entier de 0 à 999.',
     base: 'Logiciel de caisse', extras: 'Applications supplémentaires', unit: 'par mois HTVA',
     note: 'Ce montant est indicatif. Le matériel et les agencements supplémentaires du logiciel se discutent séparément. Nous fixons le prix définitif ensemble.',
     next: 'Suivant', back: 'Précédent', close: 'Fermer', path: '/fr/contact/',
@@ -75,7 +75,7 @@ const copy = {
     sectors: ['Hospitality', 'Retail'],
     registers: ['Hospitality POS', 'Retail POS'], included: 'Included in your base price',
     apps: ['Handheld ordering', 'Kiosk software', 'Kitchen display software', 'Order pickup display', 'Digital menus', 'Payment integration', 'Online ordering', 'QR ordering', 'Reservations', 'Customer loyalty', 'Network management'],
-    description: 'Each selected application adds €10 per month to this estimate.',
+    description: 'Choose the number of licences per location. Each licence adds €10 per month excluding VAT.', single: 'Other apps · once per location', less: 'Decrease', more: 'Increase', invalid: 'Enter a whole number from 0 to 999.',
     base: 'POS software', extras: 'Extra applications', unit: 'per month excluding VAT',
     note: 'This is a budget estimate. Hardware and additional software layouts are discussed separately. We agree the final price together.',
     next: 'Next', back: 'Back', close: 'Close', path: '/en/contact/',
@@ -193,16 +193,22 @@ if (copy) {
   let locations = '1';
   let timing = -1;
   let format = -1;
-  const selected = new Set();
+  // Same app order across all three languages.
+  const multiple = [0, 1, 2, 5]; // handheld, kiosk, kitchen display, payment integration
+  const quantities = copy.apps.map(() => 0);
+  const count = () => quantities.reduce((sum, n) => sum + n, 0);
+  const breakdown = () => copy.apps.flatMap((name, i) =>
+    quantities[i] ? [multiple.includes(i) ? `${quantities[i]} × ${name}` : name] : []);
+  const validCounts = () => !dialog.querySelector('.estimate-qty input:invalid');
   const money = new Intl.NumberFormat(document.documentElement.lang, {
     style: 'currency', currency: 'EUR', maximumFractionDigits: 0,
   });
 
   const choices = (name, options, picked) =>
     options.map((option, i) => `<label><input type="radio" name="${name}" value="${i}" ${i === picked ? 'checked' : ''}> ${option}</label>`).join('');
-  const total = () => [39, 19][group] + selected.size * 10;
+  const total = () => [39, 19][group] + count() * 10;
   const businessName = () => sectors[language][group][business]?.[0] ?? copy.other;
-  const canContinue = () => [business >= 0, situation >= 0 && (situation !== 1 || purchaseYear >= 0), true, timing >= 0, false][step];
+  const canContinue = () => [business >= 0, situation >= 0 && (situation !== 1 || purchaseYear >= 0), validCounts(), timing >= 0, false][step];
 
   const gksSource = language === 'fr'
     ? 'https://www.systemedecaisseenregistreuse.be/fr/actualites/le-nouveau-systeme-de-caisse-enregistreuse-sce-20-devient-obligatoire-partir-du-1er'
@@ -236,8 +242,17 @@ if (copy) {
           <div aria-live="polite">${gksDetails()}</div>` : ''}`;
     }
     if (step === 2) {
-      return `<p class="estimate-base"><strong>${copy.registers[group]}</strong> · ${copy.included} (${money.format([39, 19][group])} ${copy.unit})</p><p>${copy.description}</p><fieldset aria-labelledby="estimate-heading">${copy.apps.map((app, i) =>
-        `<label><input type="checkbox" value="${i}" ${selected.has(i) ? 'checked' : ''}> ${app}</label>`).join('')}</fieldset>`;
+      return `<p class="estimate-base"><strong>${copy.registers[group]}</strong> · ${copy.included} (${money.format([39, 19][group])} ${copy.unit})</p><p>${copy.description}</p><div class="estimate-counts">
+        ${multiple.map(i => `<div class="estimate-qty">
+          <label for="qty-${i}">${copy.apps[i]}</label>
+          <div><button type="button" data-delta="-1" aria-label="${copy.less} · ${copy.apps[i]}" ${quantities[i] ? '' : 'disabled'}>−</button>
+          <input id="qty-${i}" data-app="${i}" type="number" inputmode="numeric" min="0" max="999" step="1" required value="${quantities[i]}" aria-describedby="estimate-error">
+          <button type="button" data-delta="1" aria-label="${copy.more} · ${copy.apps[i]}" ${quantities[i]===999?'disabled':''}>+</button></div>
+        </div>`).join('')}</div>
+        <p id="estimate-error" role="alert" hidden>${copy.invalid}</p>
+        <fieldset><legend>${copy.single}</legend>${copy.apps.map((app,i) => multiple.includes(i) ? '' :
+          `<label><input type="checkbox" value="${i}" ${quantities[i] ? 'checked' : ''}> ${app}</label>`).join('')}</fieldset>
+        <p class="estimate-running" aria-live="polite">${copy.estimateLabel} <strong>${money.format(total())}</strong></p>`;
     }
     if (step === 3) {
       return `<label class="estimate-select">${copy.locations}<select name="locations">${['1','2','3','4','5+'].map(value =>
@@ -246,7 +261,8 @@ if (copy) {
     }
     return `
       <p class="estimate-total"><strong>${money.format(total())}</strong> ${copy.unit}</p>
-      <ul><li>${copy.registers[group]}: ${money.format([39, 19][group])}</li><li>${copy.extras} (${selected.size}): ${money.format(selected.size * 10)}</li></ul>
+      <ul><li>${copy.registers[group]}: ${money.format([39, 19][group])}</li><li>${copy.extras} (${count()}): ${money.format(count() * 10)}</li></ul>
+      ${count() ? `<p class="estimate-items">${breakdown().join(' · ')}</p>` : ''}
       <p>${copy.note}</p>
       ${locations !== '1' ? `<p>${copy.locationNote}</p>` : ''}
       ${situation === 1 ? gksDetails() : ''}
@@ -271,6 +287,22 @@ if (copy) {
     if (dialog.open && moveFocus) dialog.querySelector('h2').focus();
   }
 
+  function refreshEstimate() {
+    const valid = validCounts();
+    dialog.querySelector('#estimate-error').hidden = valid;
+    dialog.querySelector('[data-command="next"]').disabled = !valid;
+    dialog.querySelector('.estimate-running strong').textContent = valid ? money.format(total()) : '—';
+  }
+  dialog.addEventListener('input', ({target}) => {
+    if (!target.matches('[data-app]')) return;
+    const valid = target.validity.valid;
+    const n = target.valueAsNumber;
+    target.setAttribute('aria-invalid', String(!valid));
+    if (valid) quantities[target.dataset.app] = n;
+    target.previousElementSibling.disabled = valid && n === 0;
+    target.nextElementSibling.disabled = valid && n === 999;
+    refreshEstimate();
+  });
   dialog.addEventListener('change', ({ target }) => {
     const id = Number(target.value);
     switch (target.name) {
@@ -293,14 +325,22 @@ if (copy) {
       case 'format': format = id; break;
       default:
         if (target.type === 'checkbox') {
-          if (target.checked) selected.add(id);
-          else selected.delete(id);
+          quantities[id] = Number(target.checked);
+          refreshEstimate();
         }
     }
     if (step < 4) dialog.querySelector('[data-command="next"]').disabled = !canContinue();
     else dialog.querySelector('[data-command="request"]').disabled = format < 0;
   });
   dialog.addEventListener('click', ({ target }) => {
+    const button = target.closest('[data-delta]');
+    if (button) {
+      const field = button.parentElement.querySelector('input');
+      const current = field.validity.valid ? field.valueAsNumber : quantities[field.dataset.app];
+      field.value = Math.max(0, Math.min(999, current + Number(button.dataset.delta)));
+      field.dispatchEvent(new Event('input', { bubbles: true }));
+      return;
+    }
     const command = target.closest('button')?.dataset.command;
     if (command === 'close') dialog.close();
     if (command === 'back' || (command === 'next' && canContinue())) {
@@ -316,7 +356,7 @@ if (copy) {
         ...(situation === 1 ? [`${copy.purchase} ${copy.years[purchaseYear]}`] : []),
         `${copy.locations}: ${locations}`,
         `${copy.timing} ${copy.times[timing]}`,
-        `${copy.extras} (${selected.size})${selected.size ? ': ' + [...selected].sort((a, b) => a - b).map(i => copy.apps[i]).join(', ') : ''}`,
+        `${copy.extras} (${count()})${count() ? ': ' + breakdown().join(', ') : ''}`,
         `${copy.estimateLabel}: ${money.format(total())}`,
       ].join('\n');
       const url = new URL(copy.path, location.origin);
