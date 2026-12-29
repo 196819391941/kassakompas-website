@@ -20,6 +20,7 @@ const copy = {
     demoNote: 'Kies je voorkeur. We spreken daarna samen een moment af.',
     request: 'Demo aanvragen',
     situationLabel: 'Situatie', businessLabel: 'Type zaak', estimateLabel: 'Software per maand excl. btw',
+    insuredTotal: 'Totaal per maand excl. btw', insurance: 'Blackboxverzekering GKS 2.0', insuranceNote: 'Bij deze overstap rekenen we de verzekering één keer per vestiging aan, ongeacht het aantal schermen.',
     sectors: ['Horeca', 'Retail'],
     registers: ['Horecakassa', 'Retailkassa'], included: 'Inbegrepen in je basisprijs',
     apps: ['Handhelds', 'Kiosksoftware', 'Keukenweergave', 'Afroeping', 'Digitale menukaarten', 'Betaalintegratie', 'Online bestellen', 'QR-bestellen', 'Reservaties', 'Klantenloyaliteit', 'Netwerkbeheer'],
@@ -46,6 +47,7 @@ const copy = {
     demoNote: 'Indiquez votre préférence. Nous conviendrons ensuite d’un rendez-vous.',
     request: 'Demander une démo',
     situationLabel: 'Projet', businessLabel: 'Type d’activité', estimateLabel: 'Logiciel par mois HTVA',
+    insuredTotal: 'Total par mois HTVA', insurance: 'Assurance de la boîte noire SCE 2.0', insuranceNote: 'Pour cette transition, l’assurance est facturée une seule fois par établissement chaque mois, quel que soit le nombre d’écrans.',
     sectors: ['Horeca', 'Commerce'],
     registers: ['Caisse horeca', 'Caisse magasin'], included: 'Inclus dans votre tarif de base',
     apps: ['Prise de commande mobile', 'Logiciel de borne', 'Affichage en cuisine', 'Appel des commandes', 'Menus numériques', 'Intégration des paiements', 'Commande en ligne', 'Commande par QR code', 'Réservations', 'Fidélité', 'Gestion réseau'],
@@ -72,6 +74,7 @@ const copy = {
     demoNote: 'Choose your preference. We’ll arrange a time together.',
     request: 'Request a demo',
     situationLabel: 'Project', businessLabel: 'Business type', estimateLabel: 'Monthly software excluding VAT',
+    insuredTotal: 'Monthly total excluding VAT', insurance: 'GKS 2.0 black box insurance', insuranceNote: 'For this upgrade, the insurance applies once per month per location, regardless of the number of screens.',
     sectors: ['Hospitality', 'Retail'],
     registers: ['Hospitality POS', 'Retail POS'], included: 'Included in your base price',
     apps: ['Handheld ordering', 'Kiosk software', 'Kitchen display software', 'Order pickup display', 'Digital menus', 'Payment integration', 'Online ordering', 'QR ordering', 'Reservations', 'Customer loyalty', 'Network management'],
@@ -206,7 +209,11 @@ if (copy) {
 
   const choices = (name, options, picked) =>
     options.map((option, i) => `<label><input type="radio" name="${name}" value="${i}" ${i === picked ? 'checked' : ''}> ${option}</label>`).join('');
-  const total = () => [39, 19][group] + count() * 10;
+  // Only an explicitly selected upgrade adds insurance, independent of screen counts.
+  const insurance = () => situation === 1 ? 10 : 0;
+  const insuranceLine = () => `${copy.insurance} · +${money.format(insurance())} ${copy.unit}`;
+  const totalLabel = () => insurance() ? copy.insuredTotal : copy.estimateLabel;
+  const total = () => [39, 19][group] + count() * 10 + insurance();
   const businessName = () => sectors[language][group][business]?.[0] ?? copy.other;
   const canContinue = () => [business >= 0, situation >= 0 && (situation !== 1 || purchaseYear >= 0), validCounts(), timing >= 0, false][step];
 
@@ -237,12 +244,15 @@ if (copy) {
     }
     if (step === 1) {
       return `<fieldset aria-labelledby="estimate-heading">${choices('situation', copy.situations, situation)}</fieldset>
-        ${situation === 1 ? `<fieldset class="estimate-year"><legend>${copy.purchase}</legend>
+        ${situation === 1 ? `<p class="estimate-base estimate-insurance"><strong>${insuranceLine()}</strong><br>${copy.insuranceNote}</p>
+          <fieldset class="estimate-year"><legend>${copy.purchase}</legend>
           ${choices('purchaseYear', copy.years, purchaseYear)}</fieldset>
           <div aria-live="polite">${gksDetails()}</div>` : ''}`;
     }
     if (step === 2) {
-      return `<p class="estimate-base"><strong>${copy.registers[group]}</strong> · ${copy.included} (${money.format([39, 19][group])} ${copy.unit})</p><p>${copy.description}</p><div class="estimate-counts">
+      return `<p class="estimate-base"><strong>${copy.registers[group]}</strong> · ${copy.included} (${money.format([39, 19][group])} ${copy.unit})</p>
+        ${insurance() ? `<p class="estimate-insurance">${insuranceLine()}</p>` : ''}
+        <p>${copy.description}</p><div class="estimate-counts">
         ${multiple.map(i => `<div class="estimate-qty">
           <label for="qty-${i}">${copy.apps[i]}</label>
           <div><button type="button" data-delta="-1" aria-label="${copy.less} · ${copy.apps[i]}" ${quantities[i] ? '' : 'disabled'}>−</button>
@@ -252,7 +262,7 @@ if (copy) {
         <p id="estimate-error" role="alert" hidden>${copy.invalid}</p>
         <fieldset><legend>${copy.single}</legend>${copy.apps.map((app,i) => multiple.includes(i) ? '' :
           `<label><input type="checkbox" value="${i}" ${quantities[i] ? 'checked' : ''}> ${app}</label>`).join('')}</fieldset>
-        <p class="estimate-running" aria-live="polite">${copy.estimateLabel} <strong>${money.format(total())}</strong></p>`;
+        <p class="estimate-running" aria-live="polite">${totalLabel()} <strong>${money.format(total())}</strong></p>`;
     }
     if (step === 3) {
       return `<label class="estimate-select">${copy.locations}<select name="locations">${['1','2','3','4','5+'].map(value =>
@@ -261,7 +271,8 @@ if (copy) {
     }
     return `
       <p class="estimate-total"><strong>${money.format(total())}</strong> ${copy.unit}</p>
-      <ul><li>${copy.registers[group]}: ${money.format([39, 19][group])}</li><li>${copy.extras} (${count()}): ${money.format(count() * 10)}</li></ul>
+      <ul><li>${copy.registers[group]}: ${money.format([39, 19][group])}</li><li>${copy.extras} (${count()}): ${money.format(count() * 10)}</li>
+        ${insurance() ? `<li class="estimate-insurance">${copy.insurance}: ${money.format(insurance())}</li>` : ''}</ul>
       ${count() ? `<p class="estimate-items">${breakdown().join(' · ')}</p>` : ''}
       <p>${copy.note}</p>
       ${locations !== '1' ? `<p>${copy.locationNote}</p>` : ''}
@@ -357,7 +368,8 @@ if (copy) {
         `${copy.locations}: ${locations}`,
         `${copy.timing} ${copy.times[timing]}`,
         `${copy.extras} (${count()})${count() ? ': ' + breakdown().join(', ') : ''}`,
-        `${copy.estimateLabel}: ${money.format(total())}`,
+        ...(insurance() ? [insuranceLine()] : []),
+        `${totalLabel()}: ${money.format(total())}`,
       ].join('\n');
       const url = new URL(copy.path, location.origin);
       url.searchParams.set('onderwerp', subject);
