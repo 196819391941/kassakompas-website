@@ -253,7 +253,7 @@ export const products = [
     "features": [
       "DISH-kassalicentie · € 69 per maand",
       "Backoffice inbegrepen",
-      "Server",
+      "Server inbegrepen in de € 995",
       "Moderne gietijzeren staander met ingewerkte afreken- en bonprinter",
       "Geldlade",
       "Installatie en instructies",
