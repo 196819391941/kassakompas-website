@@ -2330,7 +2330,18 @@
     "Horeca · maandbetaling met blackboxverzekering": "Horeca · paiement mensuel avec assurance de la boîte noire",
     "Horeca · jaarbetaling met blackboxverzekering": "Horeca · paiement annuel avec assurance de la boîte noire",
     "€ 85 huur en € 10 blackboxverzekering per maand.": "85 € de location et 10 € d’assurance de la boîte noire par mois.",
-    "€ 900 huur per jaar vooraf en € 10 blackboxverzekering per maand.": "900 € de location par an d’avance et 10 € par mois d’assurance de la boîte noire."
+    "€ 900 huur per jaar vooraf en € 10 blackboxverzekering per maand.": "900 € de location par an d’avance et 10 € par mois d’assurance de la boîte noire.",
+    "Maak van je iPad een DISH-kassa met backoffice en support 7/7. Je koopt de tablet apart.": "Transformez votre iPad en caisse DISH avec back-office et assistance 7 j/7. Tablette à acheter séparément.",
+    "Zonder blackbox · € 69/mnd": "Sans blackbox · 69 €/mois",
+    "Met FDM GKS 2.0 · € 82/mnd": "Avec FDM SCE 2.0 · 82 €/mois",
+    "DISH-kassalicentie · € 69 per maand": "Licence de caisse DISH · 69 € par mois",
+    "Backoffice inbegrepen": "Back-office inclus",
+    "Server": "Serveur",
+    "Moderne gietijzeren staander met ingewerkte afreken- en bonprinter": "Support moderne en fonte avec imprimante encastrée pour notes et tickets",
+    "Installatie en instructies": "Installation et formation",
+    "Support 7/7": "Assistance 7 j/7",
+    "Tablet apart aan te kopen": "Tablette à acheter séparément",
+    "Met FDM GKS 2.0-blackbox · € 13 extra per maand (€ 82 in totaal)": "Avec blackbox FDM SCE 2.0 · 13 € de plus par mois (82 € au total)"
   },
   "en": {
     "Aanvraag versturen →": "Send enquiry →",
@@ -4663,6 +4674,17 @@
     "Horeca · maandbetaling met blackboxverzekering": "Hospitality · monthly billing with black box insurance",
     "Horeca · jaarbetaling met blackboxverzekering": "Hospitality · annual billing with black box insurance",
     "€ 85 huur en € 10 blackboxverzekering per maand.": "€85 rental and €10 black box insurance per month.",
-    "€ 900 huur per jaar vooraf en € 10 blackboxverzekering per maand.": "€900 rental annually in advance and €10 monthly black box insurance."
+    "€ 900 huur per jaar vooraf en € 10 blackboxverzekering per maand.": "€900 rental annually in advance and €10 monthly black box insurance.",
+    "Maak van je iPad een DISH-kassa met backoffice en support 7/7. Je koopt de tablet apart.": "Turn your iPad into a DISH till with back-office tools and support seven days a week. Buy the tablet separately.",
+    "Zonder blackbox · € 69/mnd": "Without blackbox · €69/month",
+    "Met FDM GKS 2.0 · € 82/mnd": "With FDM GKS 2.0 · €82/month",
+    "DISH-kassalicentie · € 69 per maand": "DISH POS licence · €69 per month",
+    "Backoffice inbegrepen": "Back-office included",
+    "Server": "Server",
+    "Moderne gietijzeren staander met ingewerkte afreken- en bonprinter": "Modern cast iron stand with a fitted bill and receipt printer",
+    "Installatie en instructies": "Installation and training",
+    "Support 7/7": "Support seven days a week",
+    "Tablet apart aan te kopen": "Tablet purchased separately",
+    "Met FDM GKS 2.0-blackbox · € 13 extra per maand (€ 82 in totaal)": "With FDM GKS 2.0 blackbox · €13 extra per month (€82 total)"
   }
 }

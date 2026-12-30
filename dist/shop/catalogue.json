@@ -249,18 +249,32 @@
     "name": "DISH-tabletkassa",
     "category": "Touchscreens",
     "image": "/shop/assets/dish-ipad.jpeg",
-    "summary": "Installatie, instructies, support 7/7, een geldlade en een gietijzeren staander met ingewerkte afreken- en bonprinter zijn inbegrepen. Je koopt de tablet apart.",
+    "summary": "Maak van je iPad een DISH-kassa met backoffice en support 7/7. Je koopt de tablet apart.",
     "features": [
-      "Moderne gietijzeren staander met ingewerkte afreken- en bonprinter.",
-      "DISH-kassalicentie voor € 45,00 per maand",
-      "Geldlade, installatie, instructies en support 7/7 inbegrepen. Tablet apart aan te kopen."
+      "DISH-kassalicentie · € 69 per maand",
+      "Backoffice inbegrepen",
+      "Server",
+      "Moderne gietijzeren staander met ingewerkte afreken- en bonprinter",
+      "Geldlade",
+      "Installatie en instructies",
+      "Support 7/7",
+      "Tablet apart aan te kopen",
+      "Met FDM GKS 2.0-blackbox · € 13 extra per maand (€ 82 in totaal)"
     ],
     "variants": [
       {
         "id": "koop",
-        "label": "DISH-pakket zonder tablet",
+        "label": "Zonder blackbox · € 69/mnd",
         "once": 99500,
-        "month": 4500,
+        "month": 6900,
+        "year": 0,
+        "notes": ""
+      },
+      {
+        "id": "fdm",
+        "label": "Met FDM GKS 2.0 · € 82/mnd",
+        "once": 99500,
+        "month": 8200,
         "year": 0,
         "notes": ""
       }
