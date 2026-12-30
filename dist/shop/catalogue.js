@@ -249,11 +249,11 @@ export const products = [
     "name": "DISH-tabletkassa",
     "category": "Touchscreens",
     "image": "/shop/assets/dish-ipad.jpeg",
-    "summary": "Installatie, instructies, gietijzeren staander met ingewerkte afreken- en bonprinter en geldlade inbegrepen. Support 7/7 inbegrepen. Je koopt de tablet apart.",
+    "summary": "Installatie, instructies, support 7/7, een geldlade en een gietijzeren staander met ingewerkte afreken- en bonprinter zijn inbegrepen. Je koopt de tablet apart.",
     "features": [
       "Moderne gietijzeren staander met ingewerkte afreken- en bonprinter.",
       "DISH-kassalicentie voor € 45,00 per maand",
-      "Geldlade, installatie en instructies inbegrepen. Tablet apart aan te kopen."
+      "Geldlade, installatie, instructies en support 7/7 inbegrepen. Tablet apart aan te kopen."
     ],
     "variants": [
       {
