@@ -249,17 +249,17 @@
     "name": "DISH-tabletkassa",
     "category": "Touchscreens",
     "image": "/shop/assets/dish-ipad.jpeg",
-    "summary": "DISH-kassasoftware op iPad, met aankoop van de tablet en een maandelijkse kassalicentie.",
+    "summary": "Installatie, instructies, gietijzeren staander met ingebouwde printer en geldlade inbegrepen. Je koopt de tablet apart.",
     "features": [
-      "iPad als touchscreenkassa",
+      "Moderne gietijzeren staander met ingebouwde printer voor kassabonnen, afrekeningen en keukenbonnen",
       "DISH-kassalicentie voor € 45,00 per maand",
-      "Tablet éénmalig aangekocht"
+      "Geldlade, installatie en instructies inbegrepen. Tablet apart aan te kopen."
     ],
     "variants": [
       {
         "id": "koop",
-        "label": "Tablet met huurlicentie",
-        "once": 87900,
+        "label": "DISH-pakket zonder tablet",
+        "once": 95900,
         "month": 4500,
         "year": 0,
         "notes": ""
