@@ -87,7 +87,7 @@ def metadata(p,url,lang,key,raw):
   title={'nl':'DISH-instapkassa | KassaKompas','fr':'Caisse d’entrée de gamme DISH | KassaKompas','en':'DISH entry-level POS system | KassaKompas'}[lang]
  if key=='shop/touchscreen-klantendisplay/index.html':
   title={'nl':'DISH-tabletkassa op iPad | KassaKompas','fr':'Caisse DISH sur iPad | KassaKompas','en':'DISH iPad POS system | KassaKompas'}[lang]
-  description={'nl':'DISH-tabletkassa voor € 959 eenmalig + € 45 per maand excl. btw. Inclusief installatie, instructies, staander met printer en geldlade. Tablet apart.','fr':'Caisse DISH à 959 € + 45 € par mois HTVA. Installation, formation, support avec imprimante et tiroir-caisse inclus. Tablette à acheter séparément.','en':'DISH tablet POS for €959 upfront + €45 per month excl. VAT. Includes installation, training, stand with printer and cash drawer. Buy the tablet separately.'}[lang]
+  description={'nl':'DISH-tabletkassa voor € 995 eenmalig + € 45 per maand excl. btw. Inclusief installatie, instructies, staander met printer en geldlade. Tablet apart.','fr':'Caisse DISH à 995 € + 45 € par mois HTVA. Installation, formation, support avec imprimante et tiroir-caisse inclus. Tablette à acheter séparément.','en':'DISH tablet POS for €995 upfront + €45 per month excl. VAT. Includes installation, training, stand with printer and cash drawer. Buy the tablet separately.'}[lang]
  # Keep original price-specific titles for products and sector pages.
  raw=re.sub(r'<title\b[^>]*>.*?</title>',lambda m:'<title>'+escape(title)+'</title>',raw,count=1,flags=re.S|re.I)
  def upd_img(m):

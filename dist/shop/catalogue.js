@@ -259,7 +259,7 @@ export const products = [
       {
         "id": "koop",
         "label": "DISH-pakket zonder tablet",
-        "once": 95900,
+        "once": 99500,
         "month": 4500,
         "year": 0,
         "notes": ""
