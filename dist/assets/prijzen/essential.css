@@ -43,7 +43,8 @@
 #pakketten .purchase-row :is(.blackbox-extra,.essential-info) p{font-size:13px;line-height:1.5;margin:5px 0 0;color:#41596b}
 #pakketten .purchase-row .blackbox-extra b{color:#07695a}
 #pakketten .purchase-row .plan-benefits>:is(.purchase-device,.entry-purchase-device,.essential-photo){grid-row:4;justify-self:center}
-#gks-prices :is(#gks-1,#gks-2){background:#10395c;color:#fff;border-color:#10395c}
+#gks-prices #gks-1{background:#10395c;color:#fff;border-color:#10395c}
+#gks-prices #gks-2{background:#07569b;color:#fff;border-color:#07569b}
 #gks-prices :is(#gks-1,#gks-2) strong{color:#65ffbc}
 #pakketten .essential-photo{filter:brightness(1.065);mix-blend-mode:multiply}
 #pakketten .blackbox-extra b{display:inline-block}
