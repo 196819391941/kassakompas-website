@@ -3,8 +3,8 @@ export const catalogue=products;
 export const VAT=21;
 export const money=cents=>new Intl.NumberFormat('nl-BE',{style:'currency',currency:'EUR'}).format(cents/100);
 export function bundleOptions(id){
- if(id==='premium-kassabundel')return {installation:true,service:true,licenses:[]};
- if(id==='kassabundel')return {installation:true,extra:false,licenses:[['retail-maandlicentie','maand'],['retail-jaarlicentie','jaar'],['lifetime-licentie','retail'],['lifetime-licentie','horeca']]};
+ if(id==='touchscreen-slim-lcd')return {installation:true,service:true,licenses:[]};
+ if(['kassabundel','premium-kassabundel'].includes(id))return {installation:true,extra:false,licenses:[['retail-maandlicentie','maand'],['retail-jaarlicentie','jaar'],['lifetime-licentie','retail'],['lifetime-licentie','horeca']]};
  if(id==='huur-kassabundel')return {installation:true,extra:true,licenses:[['extra-kassalicentie','maand'],['extra-kassalicentie','jaar'],['lifetime-licentie','retail'],['lifetime-licentie','horeca']]};
  if(id==='hapos-compleet')return {installation:true,service:true,extra:true,licenses:[['extra-kassalicentie','maand'],['extra-kassalicentie','jaar']]};
  return null;

@@ -92,29 +92,28 @@ export const products = [
   },
   {
     "id": "premium-kassabundel",
-    "name": "HAPOS Essential",
+    "name": "Premium kassabundel",
     "category": "Kassasystemen",
-    "image": "/assets/prijzen/hapos-essential-gks-2.webp",
-    "summary": "Tablet met lifetime Basis-kassalicentie, bon- en afrekenprinter, geldlade en FDM GKS 2.0. Geen vaste maandkosten.",
+    "image": "/assets/prijzen/android-kassa.png",
+    "summary": "Een verzorgde kassaopstelling met een slank touchscreen en een LCD-scherm voor je klant.",
     "features": [
-      "Touchscreen tablet",
-      "Lifetime Basis-kassalicentie",
-      "Bon- en afrekenprinter en geldlade",
-      "FDM GKS 2.0-blackbox",
-      "Gratis gekoppelde betaalapp"
+      "Touchscreen in slanke uitvoering",
+      "Groter LCD-klantenscherm aan de achterkant inbegrepen",
+      "Bonprinter, scanner en afsluitbare geldlade",
+      "Softwarelicentie en installatie afzonderlijk"
     ],
     "variants": [
       {
-        "id": "essential",
-        "label": "Basis-kassalicentie",
-        "once": 125000,
+        "id": "koop",
+        "label": "Aankoop hardwarebundel",
+        "once": 129500,
         "month": 0,
         "year": 0,
         "notes": ""
       }
     ],
     "badge": "",
-    "note": "Support 7/7 in regie. Je betaalt voor de bestede tijd."
+    "note": "Illustratief hardwarebeeld uit de aangeleverde HAPOS-documentatie. De uiteindelijke samenstelling bevestigen we vóór bestelling."
   },
   {
     "id": "huur-kassabundel",
@@ -285,27 +284,29 @@ export const products = [
   },
   {
     "id": "touchscreen-slim-lcd",
-    "name": "Slank touchscreen + LCD-klantenscherm",
-    "category": "Touchscreens",
-    "image": "/assets/prijzen/android-kassa.png",
-    "summary": "Een slanke kassaopstelling met een LCD-klantenscherm voor een overzichtelijke toonbank.",
+    "name": "HAPOS Essential",
+    "category": "Kassasystemen",
+    "image": "/assets/prijzen/hapos-essential-gks-2.webp",
+    "summary": "Tablet met lifetime Basis-kassalicentie, bon- en afrekenprinter, geldlade en FDM GKS 2.0. Geen vaste maandkosten.",
     "features": [
-      "Slanke touchscreenuitvoering",
-      "Groter LCD-klantenscherm aan de achterkant inbegrepen",
-      "Losse hardware, zonder softwarelicentie"
+      "Touchscreen tablet",
+      "Lifetime Basis-kassalicentie",
+      "Bon- en afrekenprinter en geldlade",
+      "FDM GKS 2.0-blackbox",
+      "Gratis gekoppelde betaalapp"
     ],
     "variants": [
       {
-        "id": "koop",
-        "label": "Aankoop",
-        "once": 107900,
+        "id": "essential",
+        "label": "Basis-kassalicentie",
+        "once": 125000,
         "month": 0,
         "year": 0,
         "notes": ""
       }
     ],
     "badge": "",
-    "note": "Illustratief beeld. De precieze uitvoering en aansluitingen worden bij bestelling bevestigd."
+    "note": "Support 7/7 in regie. Je betaalt voor de bestede tijd."
   },
   {
     "id": "los-touchscreen",
