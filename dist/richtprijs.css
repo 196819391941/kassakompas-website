@@ -145,6 +145,11 @@ footer #kk-settings:not([hidden]) {
   margin-left: auto !important;
   margin-right: max(16px, env(safe-area-inset-right)) !important;
 }
+@media (min-width: 381px) and (max-width: 1200px) {
+  body:has(.request-rail) footer #kk-settings:not([hidden]) {
+    margin-bottom: calc(88px + env(safe-area-inset-bottom)) !important;
+  }
+}
 @media (max-width: 380px) {
   footer #kk-settings:not([hidden]) {
     margin-bottom: calc(88px + env(safe-area-inset-bottom)) !important;
