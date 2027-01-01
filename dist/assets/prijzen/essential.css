@@ -43,14 +43,37 @@
 #pakketten .purchase-row :is(.blackbox-extra,.essential-info) p{font-size:13px;line-height:1.5;margin:5px 0 0;color:#41596b}
 #pakketten .purchase-row .blackbox-extra b{color:#07695a}
 #pakketten .purchase-row .plan-benefits>:is(.purchase-device,.entry-purchase-device,.essential-photo){grid-row:4;justify-self:center}
-@media(max-width:1040px){
- #pakketten .purchase-row{grid-template-columns:repeat(4,minmax(246px,1fr))}
- #pakketten .purchase-row{overflow-x:auto;scroll-snap-type:x proximity;padding-bottom:10px}
- #pakketten .purchase-row>.plan{scroll-snap-align:start}
+#gks-prices #gks-1{background:#10395c;color:#fff;border-color:#10395c}
+#gks-prices #gks-1 strong{color:#65ffbc}
+#pakketten .essential-photo{filter:brightness(1.065);mix-blend-mode:multiply}
+#pakketten .blackbox-extra b{display:inline-block}
+#pakketten .plan{overflow-wrap:anywhere}
+#pakketten .plan>.btn{white-space:normal}
+@media(min-width:1510px){
+ #pakketten>.wrap{width:calc(100% - 32px);max-width:1820px}
+ #pakketten .plan-comparison{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:0 10px}
+ #pakketten .plan-comparison .plans{display:contents}
+ #pakketten .plan-comparison .plan{grid-row:span 11;grid-column:auto;order:0;padding:20px 10px}
+ #pakketten .plan-comparison .plan-benefits{grid-row:span 4}
+ #pakketten .plan-comparison .plan-price strong{font-size:clamp(23px,1.58vw,30px)}
+ #pakketten .plan-comparison .plan h3{font-size:21px}
+ #pakketten .plan-comparison .plan>.btn{padding-inline:6px}
+}
+@media(min-width:761px) and (max-width:1000px){
+ #pakketten .purchase-row{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
 @media(max-width:760px){
- #pakketten .rental-row,#pakketten .purchase-row{grid-auto-flow:column;grid-auto-columns:min(85%,310px);grid-template-columns:none;overflow-x:auto;scroll-snap-type:x mandatory}
- #pakketten .plans>.plan{scroll-snap-align:start}
- #pakketten .rental-row>.plan{display:grid;grid-template-rows:subgrid;grid-row:span 8;grid-column:auto}
+ #pakketten .plan-comparison .plans{grid-template-columns:1fr;margin:0}
+ #pakketten .plan-comparison .plan{display:flex;flex-direction:column;grid-column:auto;grid-row:auto;padding:22px;margin:0 0 18px}
+ #pakketten .plan-comparison .plan-benefits{display:flex;flex-direction:column}
+ #pakketten .plan-comparison .plan-price strong{font-size:32px}
+ #pakketten .purchase-support{order:-1}
+ #pakketten .plan-benefits>ul{order:-2}
 }
-#pakketten .purchase-row .blackbox-extra b{display:inline-block}
+#pakketten .plan-benefits>:is(.purchase-device,.entry-purchase-device,.essential-photo){min-width:0;max-width:100%}
+#pakketten .plan-benefits>.purchase-device{align-self:center;height:auto;margin-block:0;aspect-ratio:1879/1363}
+@media(min-width:1510px) and (max-width:1750px){
+ #pakketten .purchase-row :is(.blackbox-extra,.essential-info){padding:12px 8px}
+ #pakketten .purchase-row .blackbox-extra p{font-size:12px}
+ #pakketten .plan-comparison .plan>.btn{font-size:12px}
+}
