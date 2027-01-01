@@ -13,11 +13,8 @@
 #pakketten .purchase-row .plan-benefits{display:flex;flex-direction:column}
 #pakketten .purchase-row .plan-benefits>ul{margin-bottom:16px}
 #pakketten .purchase-row .plan-benefits .purchase-support{margin-top:0}
-#pakketten .purchase-row .plan-benefits .blackbox-extra{margin-bottom:14px}
 #pakketten .purchase-row .plan-benefits>:is(.purchase-device,.entry-purchase-device,.essential-photo){margin:auto auto 18px;width:min(100%,240px);height:188px;object-fit:contain;flex:none}
 #pakketten .purchase-row .essential-photo{border-radius:14px}
-#hapos-essential .essential-info{font-size:.875rem;line-height:1.5;margin:10px 0 20px}
-#hapos-essential .essential-info p{margin:4px 0 10px}
 #hapos-essential .plan-total strong{color:#07695a;font-size:1.08rem}
 #pakketten .purchase-row .btn{white-space:normal}
 @media(max-width:1120px){#pakketten .rental-row{grid-template-columns:repeat(2,minmax(0,1fr))}}
@@ -33,3 +30,27 @@
  #pakketten .plans{row-gap:0}
  #pakketten .plans .btn{align-self:stretch}
 }
+
+/* Compare the four hardware packages on shared baselines. */
+#pakketten .rental-row{grid-template-columns:repeat(3,minmax(0,1fr))}
+#pakketten .purchase-row{grid-template-columns:repeat(4,minmax(0,1fr));scroll-margin-top:145px}
+#pakketten .purchase-row>.plan{display:grid;grid-template-rows:subgrid;grid-row:span 11;row-gap:0;padding:20px 14px;min-width:0}
+#pakketten .purchase-row .plan-price strong{font-size:clamp(23px,2.25vw,32px)}
+#pakketten .purchase-row .plan-benefits{display:grid;grid-template-rows:subgrid;grid-row:span 4;grid-template-columns:minmax(0,1fr);row-gap:0}
+#pakketten .purchase-row .plan-benefits>ul{grid-row:1}
+#pakketten .purchase-row .purchase-support{grid-row:2;margin:0 0 16px}
+#pakketten .purchase-row :is(.blackbox-extra,.essential-info){grid-row:3;align-self:stretch;margin:0 0 16px;padding:14px;background:white;border:1px solid #c5d9e5;border-radius:10px;font-size:13px;line-height:1.55;color:#173e63}
+#pakketten .purchase-row :is(.blackbox-extra,.essential-info) p{font-size:13px;line-height:1.5;margin:5px 0 0;color:#41596b}
+#pakketten .purchase-row .blackbox-extra b{color:#07695a}
+#pakketten .purchase-row .plan-benefits>:is(.purchase-device,.entry-purchase-device,.essential-photo){grid-row:4;justify-self:center}
+@media(max-width:1040px){
+ #pakketten .purchase-row{grid-template-columns:repeat(4,minmax(246px,1fr))}
+ #pakketten .purchase-row{overflow-x:auto;scroll-snap-type:x proximity;padding-bottom:10px}
+ #pakketten .purchase-row>.plan{scroll-snap-align:start}
+}
+@media(max-width:760px){
+ #pakketten .rental-row,#pakketten .purchase-row{grid-auto-flow:column;grid-auto-columns:min(85%,310px);grid-template-columns:none;overflow-x:auto;scroll-snap-type:x mandatory}
+ #pakketten .plans>.plan{scroll-snap-align:start}
+ #pakketten .rental-row>.plan{display:grid;grid-template-rows:subgrid;grid-row:span 8;grid-column:auto}
+}
+#pakketten .purchase-row .blackbox-extra b{display:inline-block}
