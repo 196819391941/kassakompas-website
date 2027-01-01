@@ -4,18 +4,18 @@
     "name": "Complete HAPOS-kassa",
     "category": "Kassasystemen",
     "image": "/assets/prijzen/android-kassa.png",
-    "summary": "Een complete opstelling voor horeca of retail, inclusief lifetime kassamodulelicentie en installatie.",
+    "summary": "Falcon met 11-inch touchscreen, Epson-bonprinter, geldlade en lifetime kassamodulelicentie.",
     "features": [
       "Falcon 11-inch touchscreenkassa",
       "Epson TM-88-bonprinter en automatische geldlade",
       "Lifetime kassamodulelicentie",
-      "Installatie en instructie inbegrepen"
+      "Installatie en instructie ter plaatse optioneel"
     ],
     "variants": [
       {
         "id": "retail",
         "label": "Retail",
-        "once": 219500,
+        "once": 179500,
         "month": 0,
         "year": 0,
         "notes": ""
@@ -23,14 +23,14 @@
       {
         "id": "horeca",
         "label": "Horeca — inclusief blackbox",
-        "once": 219500,
+        "once": 179500,
         "month": 1000,
         "year": 0,
         "notes": "FDM 2.0-blackbox inbegrepen bij horeca. Lifetime garantie / blackboxverzekering: €10 per maand. Support 24/7 in regie."
       }
     ],
     "badge": "Compleet pakket",
-    "note": "Illustratieve opstelling, zoals op onze prijzenpagina. Bij horeca komt €10 per maand voor de lifetime garantie / blackboxverzekering bij de eenmalige prijs."
+    "note": "Bij horeca komt €10 per maand voor de lifetime garantie / blackboxverzekering bij de eenmalige prijs."
   },
   {
     "id": "lifetime-licentie",
@@ -92,28 +92,29 @@
   },
   {
     "id": "premium-kassabundel",
-    "name": "Premium kassabundel",
+    "name": "HAPOS Essential",
     "category": "Kassasystemen",
-    "image": "/assets/prijzen/android-kassa.png",
-    "summary": "Een verzorgde kassaopstelling met een slank touchscreen en een LCD-scherm voor je klant.",
+    "image": "/assets/prijzen/hapos-essential-gks-2.webp",
+    "summary": "Tablet met lifetime Basis-kassalicentie, bon- en afrekenprinter, geldlade en FDM GKS 2.0. Geen vaste maandkosten.",
     "features": [
-      "Touchscreen in slanke uitvoering",
-      "Groter LCD-klantenscherm aan de achterkant inbegrepen",
-      "Bonprinter, scanner en afsluitbare geldlade",
-      "Softwarelicentie en installatie afzonderlijk"
+      "Touchscreen tablet",
+      "Lifetime Basis-kassalicentie",
+      "Bon- en afrekenprinter en geldlade",
+      "FDM GKS 2.0-blackbox",
+      "Gratis gekoppelde betaalapp"
     ],
     "variants": [
       {
-        "id": "koop",
-        "label": "Aankoop hardwarebundel",
-        "once": 129500,
+        "id": "essential",
+        "label": "Basis-kassalicentie",
+        "once": 125000,
         "month": 0,
         "year": 0,
         "notes": ""
       }
     ],
     "badge": "",
-    "note": "Illustratief hardwarebeeld uit de aangeleverde HAPOS-documentatie. De uiteindelijke samenstelling bevestigen we vóór bestelling."
+    "note": "Support 7/7 in regie. Je betaalt voor de bestede tijd."
   },
   {
     "id": "huur-kassabundel",
@@ -482,10 +483,18 @@
         "month": 0,
         "year": 0,
         "notes": ""
+      },
+      {
+        "id": "hapos-service",
+        "label": "Instructie en koppeling betaalapp inbegrepen",
+        "once": 40000,
+        "month": 0,
+        "year": 0,
+        "notes": ""
       }
     ],
     "badge": "",
-    "note": "Illustratieve foto bij onze installatieservice. Afspraak, locatie en scope worden vooraf bevestigd. Bij de complete HAPOS-kassa van €2.195 zijn installatie en instructie al inbegrepen."
+    "note": "Illustratieve foto bij onze installatieservice. Afspraak, locatie en scope worden vooraf bevestigd."
   },
   {
     "id": "labelprinter",

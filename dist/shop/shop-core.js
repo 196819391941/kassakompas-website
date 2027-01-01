@@ -3,12 +3,13 @@ export const catalogue=products;
 export const VAT=21;
 export const money=cents=>new Intl.NumberFormat('nl-BE',{style:'currency',currency:'EUR'}).format(cents/100);
 export function bundleOptions(id){
- if(['kassabundel','premium-kassabundel'].includes(id))return {installation:true,extra:false,licenses:[['retail-maandlicentie','maand'],['retail-jaarlicentie','jaar'],['lifetime-licentie','retail'],['lifetime-licentie','horeca']]};
+ if(id==='premium-kassabundel')return {installation:true,service:true,licenses:[]};
+ if(id==='kassabundel')return {installation:true,extra:false,licenses:[['retail-maandlicentie','maand'],['retail-jaarlicentie','jaar'],['lifetime-licentie','retail'],['lifetime-licentie','horeca']]};
  if(id==='huur-kassabundel')return {installation:true,extra:true,licenses:[['extra-kassalicentie','maand'],['extra-kassalicentie','jaar'],['lifetime-licentie','retail'],['lifetime-licentie','horeca']]};
- if(id==='hapos-compleet')return {installation:false,extra:true,licenses:[['extra-kassalicentie','maand'],['extra-kassalicentie','jaar']]};
+ if(id==='hapos-compleet')return {installation:true,service:true,extra:true,licenses:[['extra-kassalicentie','maand'],['extra-kassalicentie','jaar']]};
  return null;
 }
-function validAddons(product,addons){const options=bundleOptions(product);if(!options||!Array.isArray(addons))return [];const allowed=options.licenses.concat(options.installation?[['installatie','eenmalig']]:[]),seen=new Set();let license=false;
+function validAddons(product,addons){const options=bundleOptions(product);if(!options||!Array.isArray(addons))return [];const allowed=options.licenses.concat(options.installation?[['installatie',options.service?'hapos-service':'eenmalig']]:[]),seen=new Set();let license=false;
  return addons.filter(a=>{if(!a||!allowed.some(([p,v])=>a.product===p&&a.variant===v)||seen.has(a.product))return false;if(a.product!=='installatie'){if(license)return false;license=true;}seen.add(a.product);return true;}).map(a=>({product:a.product,variant:a.variant})).sort((a,b)=>a.product.localeCompare(b.product));
 }
 export function cartKey(row){return row.product+':'+row.variant+':'+(row.addons||[]).map(a=>a.product+'/'+a.variant).join(',');}
