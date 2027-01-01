@@ -66,6 +66,13 @@ function resetDownloads() {
   status.textContent = '';
 }
 
+function showMonthlyCost() {
+  const insurance = form.elements.blackbox.checked ? 1300 * order.quantity : 0;
+  const label = {nl:'Per maand excl. btw',fr:'Par mois HTVA',en:'Monthly excl. VAT'}[language];
+  form.querySelector('output').value = label + ': ' + euro(order.month) +
+    (insurance ? ' + ' + euro(insurance) + ' = ' + euro(order.month + insurance) : '');
+}
+
 function init() {
   section = document.createElement('section');
   section.className = 'dish-order order-summary';
@@ -73,7 +80,7 @@ function init() {
     <form><div class="dish-order-fields">${fields.map(([name, autocomplete, max], i) => `
     <label class="field">${copy.labels[i]}<input name="${name}" type="${name === 'email' || name === 'phone' ? autocomplete : 'text'}"
       autocomplete="${autocomplete}" maxlength="${max}" ${name === 'bic' ? '' : 'required'}></label>`).join('')}</div>
-    <p><label><input type="checkbox" name="blackbox"> ${copy.blackbox}</label></p>
+    <p><label><input type="checkbox" name="blackbox"> ${copy.blackbox}</label><br><output aria-live="polite"></output></p>
     <button class="button primary" type="submit">${copy.create}</button></form>
     <p role="status"></p><div class="dish-order-results" hidden></div>`;
   form = section.querySelector('form');
@@ -81,6 +88,7 @@ function init() {
   status = section.querySelector('[role="status"]');
   totals = section.querySelector('dl');
   form.addEventListener('input', () => {
+    showMonthlyCost();
     form.elements.iban.setCustomValidity('');
     resetDownloads();
   });
@@ -149,6 +157,7 @@ export function renderDishOrder(target, rows) {
     net: sum.net + row.variantInfo.once * row.quantity,
     month: sum.month + row.variantInfo.month * row.quantity,
   }), {quantity:0, net:0, month:0});
+  showMonthlyCost();
   const {total, deposit, remaining} = amounts(order.net);
   totals.innerHTML = [total, deposit, remaining].map((value, i) =>
     `<div><dt>${copy.amounts[i]}</dt><dd>${euro(value)}</dd></div>`).join('');

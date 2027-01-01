@@ -169,7 +169,7 @@ export const products = [
     "name": "Kassalicentie",
     "category": "Licenties",
     "image": "/shop/assets/kassakompas-softwaredoos.webp",
-    "summary": "Kassasoftware voor je retail- of horecazaak, met maandelijkse afrekening.",
+    "summary": "Basis-kassasoftware voor je retail- of horecazaak, met maandelijkse afrekening.",
     "features": [
       "Eén kassalicentie",
       "Maandelijkse afrekening",
@@ -180,7 +180,7 @@ export const products = [
         "id": "maand",
         "label": "Per maand",
         "once": 0,
-        "month": 2900,
+        "month": 2185,
         "year": 0,
         "notes": ""
       }
