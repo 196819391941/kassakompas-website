@@ -1,0 +1,35 @@
+#gks-prices .mode{display:flex;align-items:center;gap:16px;margin:26px 0 12px;font-size:1.15rem}
+#gks-prices .mode:after{content:"";flex:1;height:1px;background:#cbdde8}
+#gks-prices .gks-grid{grid-template-columns:repeat(2,minmax(0,1fr));margin:0;gap:0 16px}
+#gks-prices .gks-grid article{display:grid;grid-template-rows:subgrid;grid-row:span 3;align-items:start;color:#10395c;background:white}
+#gks-prices .gks-grid article strong{color:#07695a}
+#gks-prices .gks-grid.buying{grid-template-columns:repeat(3,minmax(0,1fr))}
+#gks-prices .buying article{grid-row:span 4}
+#gks-prices .buying strong{margin-bottom:4px}
+#gks-prices .monthly{font-size:.96rem;font-weight:650;line-height:1.4;margin-bottom:16px}
+#pakketten .rental-row{grid-template-columns:repeat(4,minmax(0,1fr))}
+#pakketten .purchase-row{grid-template-columns:repeat(3,minmax(0,1fr));margin-top:16px}
+#pakketten .purchase-row .plan{grid-column:auto;order:0}
+#pakketten .purchase-row .plan-benefits{display:flex;flex-direction:column}
+#pakketten .purchase-row .plan-benefits>ul{margin-bottom:16px}
+#pakketten .purchase-row .plan-benefits .purchase-support{margin-top:0}
+#pakketten .purchase-row .plan-benefits .blackbox-extra{margin-bottom:14px}
+#pakketten .purchase-row .plan-benefits>:is(.purchase-device,.entry-purchase-device,.essential-photo){margin:auto auto 18px;width:min(100%,240px);height:188px;object-fit:contain;flex:none}
+#pakketten .purchase-row .essential-photo{border-radius:14px}
+#hapos-essential .essential-info{font-size:.875rem;line-height:1.5;margin:10px 0 20px}
+#hapos-essential .essential-info p{margin:4px 0 10px}
+#hapos-essential .plan-total strong{color:#07695a;font-size:1.08rem}
+#pakketten .purchase-row .btn{white-space:normal}
+@media(max-width:1120px){#pakketten .rental-row{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(min-width:761px) and (max-width:1020px){
+ #pakketten .purchase-row .plan,#gks-prices .buying article{padding:16px}
+ #pakketten .purchase-row .plan-price strong{font-size:clamp(23px,3vw,30px)}
+ #pakketten .purchase-row .plan{overflow-wrap:anywhere}
+}
+@media(max-width:760px){
+ #gks-prices .gks-grid,#gks-prices .gks-grid.buying,#pakketten .purchase-row,#pakketten .rental-row{grid-template-columns:1fr}
+ #gks-prices .gks-grid article{display:block;grid-row:auto;margin-bottom:12px}
+ #pakketten .plans>.plan{display:flex;flex-direction:column;margin:0 0 18px}
+ #pakketten .plans{row-gap:0}
+ #pakketten .plans .btn{align-self:stretch}
+}
