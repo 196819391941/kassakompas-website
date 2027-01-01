@@ -158,8 +158,26 @@ if (copy) {
   document.body.append(floatingTrigger);
   let revealed = false;
   const inlineVisible = new Set();
+  const footer = document.querySelector('footer');
+  let footerVisible = false;
+  function checkFooter() {
+    footerVisible = footer.getBoundingClientRect().top <= window.innerHeight;
+    updateFloatingTrigger();
+  }
+  if (footer) {
+    checkFooter();
+    if ('IntersectionObserver' in window) {
+      new IntersectionObserver(entries => {
+        footerVisible = entries[entries.length - 1].isIntersecting;
+        updateFloatingTrigger();
+      }).observe(footer);
+    } else {
+      window.addEventListener('scroll', checkFooter, { passive: true });
+      window.addEventListener('resize', checkFooter);
+    }
+  }
   function updateFloatingTrigger() {
-    const visible = revealed && inlineVisible.size === 0;
+    const visible = revealed && !footerVisible && inlineVisible.size === 0;
     floatingTrigger.classList.toggle('is-visible', visible);
     floatingTrigger.inert = !visible;
   }
