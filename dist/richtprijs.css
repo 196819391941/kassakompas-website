@@ -137,3 +137,19 @@ html[data-language-page="prijzen/index.html"] .request-rail .request-demo {
   .estimate-dialog .estimate-qty label{flex-basis:100%}
   .estimate-qty>div{margin:0 auto}
 }
+
+/* Keep cookie preferences clear of the floating estimate button. */
+footer #kk-settings:not([hidden]) {
+  display: block;
+  width: fit-content;
+  margin-left: auto !important;
+  margin-right: max(16px, env(safe-area-inset-right)) !important;
+}
+@media (max-width: 380px) {
+  footer #kk-settings:not([hidden]) {
+    margin-bottom: calc(88px + env(safe-area-inset-bottom)) !important;
+  }
+  body:has(.request-rail) footer #kk-settings:not([hidden]) {
+    margin-bottom: calc(154px + env(safe-area-inset-bottom)) !important;
+  }
+}
