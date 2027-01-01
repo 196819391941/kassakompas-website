@@ -193,7 +193,7 @@
     "name": "Jaarlicentie",
     "category": "Licenties",
     "image": "/shop/assets/kassakompas-softwaredoos.webp",
-    "summary": "Kies een jaarlicentie voor je retail- of horecazaak en betaal het jaarbedrag in één keer.",
+    "summary": "Basis-kassalicentie voor retail of horeca. Je betaalt € 228 vooraf voor 12 maanden, omgerekend € 19 per maand.",
     "features": [
       "Eén kassalicentie",
       "Jaarbedrag ineens",
@@ -205,7 +205,7 @@
         "label": "Per jaar",
         "once": 0,
         "month": 0,
-        "year": 24800,
+        "year": 22800,
         "notes": ""
       }
     ],
