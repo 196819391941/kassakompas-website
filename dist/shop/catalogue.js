@@ -287,11 +287,11 @@ export const products = [
     "name": "HAPOS Essential",
     "category": "Kassasystemen",
     "image": "/assets/prijzen/hapos-essential-gks-2.webp",
-    "summary": "Tablet met lifetime Basis-kassalicentie, bon- en afrekenprinter, geldlade en FDM GKS 2.0. Gratis betaalapp inbegrepen. Geen vaste maandkosten.",
+    "summary": "Tablet met lifetime Basis-kassalicentie, afrekenprinter, geldlade en FDM GKS 2.0. Gratis betaalapp inbegrepen. Geen vaste maandkosten.",
     "features": [
       "Touchscreen tablet",
       "Lifetime Basis-kassalicentie",
-      "Bon- en afrekenprinter en geldlade",
+      "Afrekenprinter en geldlade",
       "FDM GKS 2.0-blackbox",
       "Gratis betaalapp"
     ],
